@@ -2487,6 +2487,14 @@
     "lat": 46.94809,
     "lon": 7.44744
   },
+  "aff:albert-ludwigs-universität freiburg": {
+    "display_name": "University of Freiburg",
+    "ror": "https://ror.org/0245cg223",
+    "country": "DE",
+    "city": "Freiburg im Breisgau",
+    "lat": 47.9959,
+    "lon": 7.85222
+  },
   "aff:albert-ludwigs-universität freiburg, germany": {
     "display_name": "",
     "ror": null,
@@ -14174,6 +14182,14 @@
     "city": "Bologna",
     "lat": 44.49381,
     "lon": 11.33875
+  },
+  "aff:cy cergy paris université, cnrs": {
+    "display_name": "CY Cergy Paris Université",
+    "ror": "https://ror.org/043htjv09",
+    "country": "FR",
+    "city": "Cergy-Pontoise",
+    "lat": 49.03894,
+    "lon": 2.07805
   },
   "aff:cy cergy paris université, sorbonne université, observatoire de paris, psl university, cnrs, lerma, f-95000, cergy, france": {
     "display_name": "CY Cergy Paris Université",
@@ -29350,6 +29366,14 @@
     "city": "Asansol",
     "lat": 23.68333,
     "lon": 86.98333
+  },
+  "aff:department of physics, bar-ilan university": {
+    "display_name": "Bar-Ilan University",
+    "ror": "https://ror.org/03kgsv495",
+    "country": "IL",
+    "city": "Ramat Gan",
+    "lat": 32.08227,
+    "lon": 34.81065
   },
   "aff:department of physics, bar-ilan university, ramat gan 52900, israel": {
     "display_name": "Bar-Ilan University",
@@ -51615,6 +51639,14 @@
     "lat": 55.75204,
     "lon": 37.61781
   },
+  "aff:institute of astronomy, university of cambridge, madingley road, cambridge cb30ha, united kingdom": {
+    "display_name": "Institute of Astronomy",
+    "ror": "https://ror.org/01whksa54",
+    "country": "RU",
+    "city": "Moscow",
+    "lat": 55.75204,
+    "lon": 37.61781
+  },
   "aff:institute of astronomy, university of cambridge, madingley road, cambridge, cb3 0ha, uk": {
     "display_name": "Institute of Astronomy",
     "ror": "https://ror.org/01whksa54",
@@ -54128,6 +54160,14 @@
     "lon": 15.97798
   },
   "aff:institute of physics, laboratory for galaxy evolution, epfl, observatoire de sauverny, chemin pegasi 51, ch-1290 versoix, switzerland": {
+    "display_name": "Institute of Physics",
+    "ror": "https://ror.org/03c59nw07",
+    "country": "HR",
+    "city": "Zagreb",
+    "lat": 45.81444,
+    "lon": 15.97798
+  },
+  "aff:institute of physics, laboratory of astrophysics": {
     "display_name": "Institute of Physics",
     "ror": "https://ror.org/03c59nw07",
     "country": "HR",
@@ -64119,6 +64159,14 @@
     "lat": 48.85341,
     "lon": 2.3488
   },
+  "aff:lira, observatoire de paris, université psl, sorbonne": {
+    "display_name": "Observatoire de Paris",
+    "ror": "https://ror.org/029nkcm90",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
+  },
   "aff:lira, observatoire de paris, université psl, sorbonne université, cnrs, 61 avenue de l’observatoire, 75014 paris, france": {
     "display_name": "Observatoire de Paris",
     "ror": "https://ror.org/029nkcm90",
@@ -64912,6 +64960,14 @@
     "lon": 13.19321
   },
   "aff:lund observatory, division of astrophysics, department of physics, lund university, box 43, 221 00 lund, sweden": {
+    "display_name": "Lund University",
+    "ror": "https://ror.org/012a77v79",
+    "country": "SE",
+    "city": "Lund",
+    "lat": 55.70584,
+    "lon": 13.19321
+  },
+  "aff:lund observatory, division of astrophysics, department of physics, lund university, box 43, 22100 lund, sweden": {
     "display_name": "Lund University",
     "ror": "https://ror.org/012a77v79",
     "country": "SE",
@@ -75719,6 +75775,14 @@
     "lat": 54.97328,
     "lon": -1.61396
   },
+  "aff:research software engineering group, nuit, newcastle university, newcastle-upon-tyne, ne1 7ru, united kingdom": {
+    "display_name": "Newcastle University",
+    "ror": "https://ror.org/01kj2bm70",
+    "country": "GB",
+    "city": "Newcastle upon Tyne",
+    "lat": 54.97328,
+    "lon": -1.61396
+  },
   "aff:research software engineering, newcastle university, newcastle upon tyne, ne4 5tg, england, united kingdom": {
     "display_name": "Newcastle University",
     "ror": "https://ror.org/01kj2bm70",
@@ -86087,6 +86151,14 @@
     "lat": 32.08088,
     "lon": 34.78057
   },
+  "aff:tel aviv university, tel aviv 6997801, israel": {
+    "display_name": "Tel Aviv University",
+    "ror": "https://ror.org/04mhzgx49",
+    "country": "IL",
+    "city": "Tel Aviv",
+    "lat": 32.08088,
+    "lon": 34.78057
+  },
   "aff:tel aviv university, tel aviv, israel": {
     "display_name": "Tel Aviv University",
     "ror": "https://ror.org/04mhzgx49",
@@ -89335,6 +89407,14 @@
     "lat": 51.50853,
     "lon": -0.12574
   },
+  "aff:university college london, holmbury st mary": {
+    "display_name": "University College London",
+    "ror": "https://ror.org/02jx3x895",
+    "country": "GB",
+    "city": "London",
+    "lat": 51.50853,
+    "lon": -0.12574
+  },
   "aff:university college london, london wc1e 6bt, united kingdom": {
     "display_name": "University College London",
     "ror": "https://ror.org/02jx3x895",
@@ -90624,6 +90704,14 @@
     "lon": 0.11667
   },
   "aff:university of cambridge, cambridge, united kingdom": {
+    "display_name": "University of Cambridge",
+    "ror": "https://ror.org/013meh722",
+    "country": "GB",
+    "city": "Cambridge",
+    "lat": 52.2,
+    "lon": 0.11667
+  },
+  "aff:university of cambridge, jj thomson avenue": {
     "display_name": "University of Cambridge",
     "ror": "https://ror.org/013meh722",
     "country": "GB",
@@ -96839,6 +96927,14 @@
     "lat": 43.70313,
     "lon": 7.26608
   },
+  "aff:université de bordeaux, cnrs": {
+    "display_name": "Université de Bordeaux",
+    "ror": "https://ror.org/057qpr032",
+    "country": "FR",
+    "city": "Bordeaux",
+    "lat": 44.84124,
+    "lon": -0.58046
+  },
   "aff:université de bordeaux, cnrs, lp2i bordeaux, gradignan, france": {
     "display_name": "Université de Bordeaux",
     "ror": "https://ror.org/057qpr032",
@@ -97048,6 +97144,14 @@
     "lon": 7.74553
   },
   "aff:université de strasbourg, cnrs, observatoire astronomique de strasbourg, umr 7550, f-67000 strasbourg, france": {
+    "display_name": "Université de Strasbourg",
+    "ror": "https://ror.org/00pg6eq24",
+    "country": "FR",
+    "city": "Strasbourg",
+    "lat": 48.58392,
+    "lon": 7.74553
+  },
+  "aff:université de strasbourg, cnrs, umr 7550": {
     "display_name": "Université de Strasbourg",
     "ror": "https://ror.org/00pg6eq24",
     "country": "FR",
@@ -97783,6 +97887,14 @@
     "lat": 48.85341,
     "lon": 2.3488
   },
+  "aff:université psl, sorbonne université": {
+    "display_name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
+  },
   "aff:université rennes, cnrs, ipr (institut de physique de rennes) - umr 6251, 35000 rennes, france": {
     "display_name": "",
     "ror": null,
@@ -97822,6 +97934,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:université, université paris cité, cy cergy paris": {
+    "display_name": "Université Paris Cité",
+    "ror": "https://ror.org/05f82e368",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
   },
   "aff:universit’e lyon 1, ens de lyon, cnrs, centre de recherche astrophysique de lyon umr5574, 69230 saint genis-laval, france": {
     "display_name": "",
