@@ -19919,6 +19919,14 @@
     "lat": 29.76328,
     "lon": -95.36327
   },
+  "aff:department of chemistry, rice university, houston, texas 77005, usa": {
+    "display_name": "Rice University",
+    "ror": "https://ror.org/008zs3103",
+    "country": "US",
+    "city": "Houston",
+    "lat": 29.76328,
+    "lon": -95.36327
+  },
   "aff:department of chemistry, sapienza university of rome, p.le aldo moro 5, 00185 rome, italy": {
     "display_name": "Sapienza University of Rome",
     "ror": "https://ror.org/02be6w209",
@@ -23942,6 +23950,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:department of mathematics and computer science and department of physics, freie universität berlin, berlin, germany": {
+    "display_name": "Freie Universität Berlin",
+    "ror": "https://ror.org/046ak2485",
+    "country": "DE",
+    "city": "Berlin",
+    "lat": 52.52437,
+    "lon": 13.41053
   },
   "aff:department of mathematics and computer science “ulisse dini”, university of florence, florence, italy": {
     "display_name": "University of Florence",
@@ -80495,6 +80511,14 @@
     "lat": 53.33306,
     "lon": -6.24889
   },
+  "aff:school of mathematical sciences, institute of natural sciences and moe-lsc, shanghai jiao tong university, shanghai, china": {
+    "display_name": "Shanghai Jiao Tong University",
+    "ror": "https://ror.org/0220qvk04",
+    "country": "CN",
+    "city": "Shanghai",
+    "lat": 31.22222,
+    "lon": 121.45806
+  },
   "aff:school of mathematical sciences, institute of natural sciences, and moe-lsc, shanghai jiao tong university, shanghai, 200240, china": {
     "display_name": "Institute of Natural Sciences",
     "ror": "https://ror.org/02y22ws83",
@@ -80558,6 +80582,14 @@
     "city": "Tel Aviv",
     "lat": 32.08088,
     "lon": 34.78057
+  },
+  "aff:school of mathematical sciences, tongji university, shanghai, china": {
+    "display_name": "Tongji University",
+    "ror": "https://ror.org/03rc6as71",
+    "country": "CN",
+    "city": "Shanghai",
+    "lat": 31.22221946716309,
+    "lon": 121.45806121826172
   },
   "aff:school of mathematical sciences, university of chinese academy of sciences, beijing 100049, china": {
     "display_name": "University of Chinese Academy of Sciences",
