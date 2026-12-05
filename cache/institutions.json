@@ -31303,6 +31303,14 @@
     "lat": 42.3751,
     "lon": -71.10561
   },
+  "aff:department of physics, kavli institute for astrophysics and space research, massachusetts institute of technology, cambridge, ma 02139, usa7{7} canadian institute for theoretical astrophysics, university": {
+    "display_name": "Massachusetts Institute of Technology",
+    "ror": "https://ror.org/042nb2s44",
+    "country": "US",
+    "city": "Cambridge",
+    "lat": 42.3751,
+    "lon": -71.10561
+  },
   "aff:department of physics, keio university, yokohama, kanagawa, 223-8522, japan": {
     "display_name": "Keio University",
     "ror": "https://ror.org/02kn6nx58",
@@ -32584,6 +32592,14 @@
     "lon": null
   },
   "aff:department of physics, the university of texas at dallas, 800 w. campbell rd., richardson, tx 75080, usa": {
+    "display_name": "The University of Texas at Dallas",
+    "ror": "https://ror.org/049emcs32",
+    "country": "US",
+    "city": "Richardson",
+    "lat": 32.94818,
+    "lon": -96.72972
+  },
+  "aff:department of physics, the university of texas at dallas, richardson, texas 75080, usa": {
     "display_name": "The University of Texas at Dallas",
     "ror": "https://ror.org/049emcs32",
     "country": "US",
@@ -62238,6 +62254,14 @@
     "city": "Tokyo",
     "lat": 35.6895,
     "lon": 139.69171
+  },
+  "aff:kavli institute for the physics and mathematics of the universe, the university of tokyo, 5-1-5 kashiwanoha, kashiwa, 277-8583, chiba, japan": {
+    "display_name": "Kavli Institute for the Physics and Mathematics of the Universe",
+    "ror": "https://ror.org/02chw6z69",
+    "country": "JP",
+    "city": "Kashiwa",
+    "lat": 35.86224,
+    "lon": 139.97732
   },
   "aff:kavli institute for theoretical physics, university of california santa barbara, santa barbara, california 93106, usa": {
     "display_name": "Kavli Institute for Theoretical Physics",
@@ -92247,6 +92271,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:university of bath, bath, uk": {
+    "display_name": "University of Bath",
+    "ror": "https://ror.org/002h8g185",
+    "country": "GB",
+    "city": "Bath",
+    "lat": 51.3751,
+    "lon": -2.36172
+  },
   "aff:university of bayreuth": {
     "display_name": "University of Bayreuth",
     "ror": "https://ror.org/0234wmv40",
@@ -109550,6 +109582,14 @@
     "city": "Tokyo",
     "lat": 35.6895,
     "lon": 139.69171
+  },
+  "https://openalex.org/I4405287749": {
+    "display_name": "Shield AI (United States)",
+    "ror": "https://ror.org/001mfz119",
+    "country": "US",
+    "city": "San Diego",
+    "lat": 32.71571,
+    "lon": -117.16472
   },
   "https://openalex.org/I4405287792": {
     "display_name": "Ciela Institute",
