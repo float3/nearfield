@@ -45943,6 +45943,14 @@
     "lat": 41.673641204833984,
     "lon": -88.0017318725586
   },
+  "aff:higher school of economics, faculty of mathematics, 119048, moscow, russia": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:higher school of modern mathematics, moscow institute of physics and technology, moscow, russia": {
     "display_name": "Moscow Institute of Physics and Technology",
     "ror": "https://ror.org/00v0z9322",
@@ -99895,6 +99903,14 @@
     "lat": 48.85341,
     "lon": 2.3488
   },
+  "aff:université paris cité, imj-prg, 75013, paris": {
+    "display_name": "Université Paris Cité",
+    "ror": "https://ror.org/05f82e368",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
+  },
   "aff:université paris cité, institut de physique du globe de paris, cnrs, f-75005 paris, france": {
     "display_name": "Université Paris Cité",
     "ror": "https://ror.org/05f82e368",
@@ -109607,6 +109623,14 @@
     "lat": 43.70643,
     "lon": -79.39864
   },
+  "https://openalex.org/I4405288009": {
+    "display_name": "SmartSat CRC",
+    "ror": "https://ror.org/00a88v051",
+    "country": "AU",
+    "city": "Adelaide",
+    "lat": -34.92866,
+    "lon": 138.59863
+  },
   "https://openalex.org/I4405288132": {
     "display_name": "FUJIFILM Corporation (Japan)",
     "ror": "https://ror.org/00e85m167",
@@ -109647,6 +109671,14 @@
     "lat": 19.07283,
     "lon": 72.88261
   },
+  "https://openalex.org/I4405290249": {
+    "display_name": "TD Asset Management Inc. (Canada)",
+    "ror": "https://ror.org/02mpt2t45",
+    "country": "CA",
+    "city": "Toronto",
+    "lat": 43.70643,
+    "lon": -79.39864
+  },
   "https://openalex.org/I4405290666": {
     "display_name": "Städtisches Krankenhaus Kiel",
     "ror": "https://ror.org/032ry4109",
@@ -109654,6 +109686,14 @@
     "city": "Kiel",
     "lat": 54.32133,
     "lon": 10.13489
+  },
+  "https://openalex.org/I4405290827": {
+    "display_name": "Perplexity AI (United States)",
+    "ror": "https://ror.org/038gk5b58",
+    "country": "US",
+    "city": "San Francisco",
+    "lat": 37.77493,
+    "lon": -122.41942
   },
   "https://openalex.org/I4405291588": {
     "display_name": "Venturus Centro de Inovação Tecnológica",
@@ -109687,6 +109727,14 @@
     "lat": 45.50884,
     "lon": -73.58781
   },
+  "https://openalex.org/I4405292047": {
+    "display_name": "Michael Smith Laboratories",
+    "ror": "https://ror.org/04knzhp14",
+    "country": "CA",
+    "city": "Vancouver",
+    "lat": 49.24966,
+    "lon": -123.11934
+  },
   "https://openalex.org/I4405292435": {
     "display_name": "Centre for Astrophysics",
     "ror": "https://ror.org/051gy0q22",
@@ -109702,6 +109750,14 @@
     "city": "Brasília",
     "lat": -15.77972,
     "lon": -47.92972
+  },
+  "https://openalex.org/I4405293159": {
+    "display_name": "GenieUs Genomics (Australia)",
+    "ror": "https://ror.org/05t39ay30",
+    "country": "AU",
+    "city": "Sydney",
+    "lat": -33.86785,
+    "lon": 151.20732
   },
   "https://openalex.org/I44445938": {
     "display_name": "Shandong Jianzhu University",
