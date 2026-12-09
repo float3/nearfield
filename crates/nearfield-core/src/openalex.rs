@@ -67,18 +67,33 @@ impl InstitutionRecord {
 }
 
 // --- wire types ---------------------------------------------------------
+//
+// OpenAlex writes an empty field as `null` as often as it leaves it out, and
+// `#[serde(default)]` only covers leaving it out. An author with no known
+// institution comes back as `"last_known_institutions": null`; read as a
+// failure, a dozen of those in a row tripped the throttle guard and ended
+// every day's lookups with nearly all of the allowance unspent.
+
+/// Read `null` as the type's default, as a missing field already is.
+fn null_as_default<'de, D, T>(d: D) -> Result<T, D::Error>
+where
+    D: serde::Deserializer<'de>,
+    T: Default + Deserialize<'de>,
+{
+    Ok(Option::<T>::deserialize(d)?.unwrap_or_default())
+}
 
 #[derive(Deserialize)]
 struct AuthorsResponse {
-    #[serde(default)]
+    #[serde(default, deserialize_with = "null_as_default")]
     results: Vec<AuthorHit>,
 }
 
 #[derive(Deserialize)]
 struct AuthorHit {
-    #[serde(default)]
+    #[serde(default, deserialize_with = "null_as_default")]
     works_count: u32,
-    #[serde(default)]
+    #[serde(default, deserialize_with = "null_as_default")]
     last_known_institutions: Vec<InstitutionRef>,
 }
 
@@ -89,7 +104,7 @@ struct InstitutionRef {
 
 #[derive(Deserialize)]
 struct InstitutionResponse {
-    #[serde(default)]
+    #[serde(default, deserialize_with = "null_as_default")]
     display_name: String,
     ror: Option<String>,
     geo: Option<Geo>,
@@ -97,7 +112,7 @@ struct InstitutionResponse {
 
 #[derive(Deserialize)]
 struct InstitutionsResponse {
-    #[serde(default)]
+    #[serde(default, deserialize_with = "null_as_default")]
     results: Vec<InstitutionResponse>,
 }
 
@@ -317,7 +332,7 @@ impl OpenAlex {
         {
             Ok(r) => r,
             Err(e) => {
-                tracing::warn!(id, error = %e, "institution lookup failed");
+                tracing::warn!(id, error = format!("{e:#}"), "institution lookup failed");
                 if is_rate_limited(&e) {
                     self.note_rate_limited();
                 } else {
@@ -387,7 +402,7 @@ impl OpenAlex {
         {
             Ok(r) => r,
             Err(e) => {
-                tracing::warn!(name, error = %e, "author lookup failed");
+                tracing::warn!(name, error = format!("{e:#}"), "author lookup failed");
                 if is_rate_limited(&e) {
                     self.note_rate_limited();
                 } else {
@@ -504,7 +519,7 @@ impl OpenAlex {
         {
             Ok(r) => r,
             Err(e) => {
-                tracing::warn!(raw = %aff.raw, error = %e, "affiliation lookup failed");
+                tracing::warn!(raw = %aff.raw, error = format!("{e:#}"), "affiliation lookup failed");
                 if is_rate_limited(&e) {
                     self.note_rate_limited();
                 } else {
@@ -570,6 +585,20 @@ impl OpenAlex {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn null_fields_read_as_empty() {
+        let r: AuthorsResponse = serde_json::from_str(
+            r#"{"results": [{"display_name": "X", "works_count": null, "last_known_institutions": null}]}"#,
+        )
+        .unwrap();
+        assert_eq!(r.results[0].works_count, 0);
+        assert!(r.results[0].last_known_institutions.is_empty());
+        let r: AuthorsResponse = serde_json::from_str(r#"{"results": null}"#).unwrap();
+        assert!(r.results.is_empty());
+        let r: AuthorsResponse = serde_json::from_str("{}").unwrap();
+        assert!(r.results.is_empty());
+    }
 
     #[test]
     fn names_normalise_for_caching() {
