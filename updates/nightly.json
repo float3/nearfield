@@ -1,6 +1,12 @@
 {
-  "version": "0.1.2+nightly.20261209.c33a2a3",
+  "version": "0.1.2+nightly.20261209.aa4ca41",
   "notes": "nightly build",
-  "url": "https://github.com/float3/nearfield/releases/download/nightly/nearfield-nightly.apk",
-  "pub_date": "2026-12-09T14:12:52Z"
+  "url": "https://github.com/float3/nearfield/releases/download/nightly/nearfield-nightly-arm64-v8a.apk",
+  "urls": {
+    "arm64-v8a": "https://github.com/float3/nearfield/releases/download/nightly/nearfield-nightly-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/float3/nearfield/releases/download/nightly/nearfield-nightly-armeabi-v7a.apk",
+    "x86": "https://github.com/float3/nearfield/releases/download/nightly/nearfield-nightly-x86.apk",
+    "x86_64": "https://github.com/float3/nearfield/releases/download/nightly/nearfield-nightly-x86_64.apk"
+  },
+  "pub_date": "2026-12-09T15:23:56Z"
 }
