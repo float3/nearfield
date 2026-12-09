@@ -111,11 +111,14 @@ cp "$ROOT/scripts/inject-keep.pro" "$GEN/app/proguard-nearfield.pro"
 #    gen/android/app/tauri.properties from the config on every run, so writing
 #    that file beforehand did nothing: every nightly shipped as 0.1.2 with
 #    versionCode 1002. A config override is what the build reads.
-#    Universal APK so it runs on any phone.
-npx tauri android build --apk --config \
+#    One APK per ABI, each about a quarter of the universal one. They share a
+#    versionCode: a phone only ever installs its own ABI's APK, and the app
+#    asks for that one by name.
+OUT="$ROOT/app/src-tauri/gen/android/app/build/outputs/apk"
+rm -rf "$OUT"
+npx tauri android build --apk --split-per-abi --config \
   "{\"version\":\"$VERSION\",\"bundle\":{\"android\":{\"versionCode\":$VERSION_CODE}}}"
 
-OUT="$ROOT/app/src-tauri/gen/android/app/build/outputs/apk/universal/release"
 echo
 echo "APK(s) in $OUT:"
-ls -la "$OUT" | grep -i apk || true
+find "$OUT" -name '*.apk' -exec ls -la {} +

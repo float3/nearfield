@@ -5,7 +5,8 @@ name: apk
 #             APK (and nightly as a fallback), published as a rolling
 #             prerelease under one tag
 #   stable  — built when you push a v* tag, published as a normal release
-# The app polls updates/<channel>.json and offers whatever is newer than itself.
+# Each build is one APK per ABI. The app polls updates/<channel>.json and
+# offers whatever is newer than itself; on nightly, that includes stable.
 on:
   push:
     branches: [main]
@@ -157,23 +158,36 @@ jobs:
           echo "using NDK at $NDK_HOME"
           bash scripts/build-apk.sh
 
-      - name: Name the artifact
+      # Named by the ABI inside each APK, not by gradle's output folders,
+      # whose names Tauri has changed before.
+      - name: Name the artifacts
         if: ${{ steps.churn.outputs.skip != 'true' }}
-        id: artifact
         run: |
-          SRC=app/src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release.apk
-          OUT="nearfield-${{ steps.meta.outputs.channel }}.apk"
-          cp "$SRC" "$OUT"
-          echo "path=$OUT" >> "$GITHUB_OUTPUT"
-          ls -la "$OUT"
+          CHANNEL="${{ steps.meta.outputs.channel }}"
+          mkdir -p out
+          while IFS= read -r apk; do
+            abis=$(unzip -Z1 "$apk" 'lib/*' | cut -d/ -f2 | sort -u)
+            if [[ $(wc -w <<<"$abis") != 1 ]]; then
+              echo "::error::$apk holds ABIs '$abis', not exactly one"
+              exit 1
+            fi
+            cp "$apk" "out/nearfield-$CHANNEL-$abis.apk"
+          done < <(find app/src-tauri/gen/android/app/build/outputs/apk -name '*.apk')
+          ls -la out
+          for abi in arm64-v8a armeabi-v7a x86 x86_64; do
+            if [[ ! -f "out/nearfield-$CHANNEL-$abi.apk" ]]; then
+              echo "::error::no APK for $abi"
+              exit 1
+            fi
+          done
 
       - uses: actions/upload-artifact@v7
         if: ${{ steps.churn.outputs.skip != 'true' }}
         with:
-          name: ${{ steps.artifact.outputs.path }}
-          path: ${{ steps.artifact.outputs.path }}
+          name: nearfield-${{ steps.meta.outputs.channel }}
+          path: out/*.apk
 
-      # Nightly uses one rolling tag so the download URL never changes.
+      # Nightly uses one rolling tag so the download URLs never change.
       - name: Publish the release
         if: ${{ steps.churn.outputs.skip != 'true' }}
         env:
@@ -181,22 +195,23 @@ jobs:
         run: |
           CHANNEL="${{ steps.meta.outputs.channel }}"
           VERSION="${{ steps.meta.outputs.version }}"
+          NOTES="Sideload the APK for your phone's ABI; almost every phone is arm64-v8a. Android will ask you to confirm the install."
           if [[ "$CHANNEL" == "nightly" ]]; then
             TAG=nightly
             gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
-            gh release create "$TAG" "${{ steps.artifact.outputs.path }}" \
+            gh release create "$TAG" out/*.apk \
               --title "Nightly $VERSION" \
-              --notes "Automated nightly build of $VERSION. Sideload and Android will ask you to confirm the install." \
+              --notes "Automated nightly build of $VERSION. $NOTES" \
               --prerelease
           else
             TAG="${GITHUB_REF_NAME:-v$VERSION}"
-            # A rebuild of the same tag replaces the APK of the release it made.
+            # A rebuild of the same tag replaces the APKs of the release it made.
             if gh release view "$TAG" >/dev/null 2>&1; then
-              gh release upload "$TAG" "${{ steps.artifact.outputs.path }}" --clobber
+              gh release upload "$TAG" out/*.apk --clobber
             else
-              gh release create "$TAG" "${{ steps.artifact.outputs.path }}" \
+              gh release create "$TAG" out/*.apk \
                 --title "Nearfield $VERSION" \
-                --notes "Stable release $VERSION." \
+                --notes "Stable release $VERSION. $NOTES" \
                 --verify-tag
             fi
           fi
@@ -219,11 +234,20 @@ jobs:
             git fetch origin "$BRANCH"
             git reset --hard "origin/$BRANCH"
             mkdir -p updates
+            # `url` is for builds from before split APKs, which read nothing
+            # else; they were universal, and almost every phone is arm64.
+            BASE_URL="https://github.com/${{ github.repository }}/releases/download/$TAG/nearfield-$CHANNEL"
             cat > "updates/$CHANNEL.json" <<EOF
           {
             "version": "$VERSION",
             "notes": "$CHANNEL build",
-            "url": "https://github.com/${{ github.repository }}/releases/download/$TAG/nearfield-$CHANNEL.apk",
+            "url": "$BASE_URL-arm64-v8a.apk",
+            "urls": {
+              "arm64-v8a": "$BASE_URL-arm64-v8a.apk",
+              "armeabi-v7a": "$BASE_URL-armeabi-v7a.apk",
+              "x86": "$BASE_URL-x86.apk",
+              "x86_64": "$BASE_URL-x86_64.apk"
+            },
             "pub_date": "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
           }
           EOF

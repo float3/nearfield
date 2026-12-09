@@ -1005,6 +1005,12 @@ async function offerUpdate(): Promise<void> {
   const info = await appInfo();
   if (info) {
     el("version").textContent = `Nearfield ${info.version} · ${info.channel} channel`;
+    // Without a stored choice the channel is the build's own, and the nightly
+    // channel offers stable releases too: installing one would quietly move
+    // a nightly user onto stable. Remembering the build's channel prevents it.
+    if (!activeChannel() && (info.channel === "stable" || info.channel === "nightly")) {
+      localStorage.setItem(CHANNEL_KEY, info.channel);
+    }
   }
   let update;
   try {

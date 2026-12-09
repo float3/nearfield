@@ -309,11 +309,37 @@ struct Manifest {
     version: String,
     #[serde(default)]
     notes: String,
-    /// Direct link to the APK asset on the GitHub release.
+    /// An APK any phone can install: the universal build in manifests from
+    /// before split APKs, the arm64 one since, for builds that predate `urls`.
     url: String,
+    /// One APK per ABI (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`), each a
+    /// quarter of the universal one's size.
+    #[serde(default)]
+    urls: std::collections::BTreeMap<String, String>,
     #[serde(default)]
     pub_date: String,
 }
+
+impl Manifest {
+    /// The APK for the ABI this build runs as, which is the phone's: an
+    /// installed split APK only ever carries the phone's own ABI.
+    fn url_for_this_phone(&self) -> &str {
+        self.urls.get(ABI).unwrap_or(&self.url)
+    }
+}
+
+/// The ABI this build was compiled for, in Android's naming.
+const ABI: &str = if cfg!(target_arch = "aarch64") {
+    "arm64-v8a"
+} else if cfg!(target_arch = "arm") {
+    "armeabi-v7a"
+} else if cfg!(target_arch = "x86_64") {
+    "x86_64"
+} else if cfg!(target_arch = "x86") {
+    "x86"
+} else {
+    "unknown"
+};
 
 #[derive(serde::Serialize)]
 struct UpdateInfo {
@@ -323,12 +349,25 @@ struct UpdateInfo {
     pub_date: String,
 }
 
+async fn fetch_manifest(state: &AppState, channel: &str) -> Result<Manifest, String> {
+    let url = format!("{UPDATE_BASE}/{channel}.json");
+    let body = state
+        .http
+        .get_text(&url)
+        .await
+        .map_err(|e| format!("could not reach the update channel: {e}"))?;
+    serde_json::from_str(&body).map_err(|e| format!("bad update manifest: {e}"))
+}
+
 /// Is there a newer build on this channel?
+///
+/// Nightly means the newest build there is, so it also offers a stable
+/// release that is newer than the last nightly. Stable offers only stable.
 ///
 /// `Ok(None)` means "up to date", which is the common case and not an error.
 /// The official Tauri updater is desktop-only (its dependencies are gated to
 /// `cfg(not(target_os = "android"))`), so this is a deliberate hand-rolled
-/// check. Installing is still Android's decision: we hand the APK URL to the
+/// check. Installing is still Android's decision: we hand the APK to the
 /// system, which always asks the user to confirm.
 #[tauri::command]
 async fn check_update(
@@ -343,27 +382,34 @@ async fn check_update(
         Some("nightly") => "nightly",
         Some(other) => return Err(format!("unknown channel: {other}")),
     };
-    let url = format!("{UPDATE_BASE}/{channel}.json");
-    let body = state
-        .http
-        .get_text(&url)
-        .await
-        .map_err(|e| format!("could not reach the update channel: {e}"))?;
-    let m: Manifest =
-        serde_json::from_str(&body).map_err(|e| format!("bad update manifest: {e}"))?;
-
-    // Switching channels should offer the other channel's build even when it
-    // is not strictly newer — moving from nightly back to stable is a
-    // downgrade by version but is what the user asked for.
-    let switching = channel != CHANNEL;
-    if switching || nearfield_core::version::is_newer(&m.version, VERSION) {
-        if m.version == VERSION {
-            return Ok(None);
+    let m = if channel == "nightly" {
+        let nightly = fetch_manifest(&state, "nightly").await?;
+        // The stable channel is only a candidate; failing to read it must not
+        // hide the nightly.
+        match fetch_manifest(&state, "stable").await {
+            Ok(stable) if nearfield_core::version::is_newer(&stable.version, &nightly.version) => {
+                stable
+            }
+            _ => nightly,
         }
+    } else {
+        fetch_manifest(&state, channel).await?
+    };
+
+    if m.version == VERSION {
+        return Ok(None);
+    }
+    // Moving from a nightly build to stable is offered even though stable is
+    // older by version, because it is what the user asked for. Moving to
+    // nightly never needs that: the newest build is never older than this one
+    // unless this one is newer than everything, and then there is nothing to
+    // offer.
+    let to_stable = channel == "stable" && CHANNEL != "stable";
+    if to_stable || nearfield_core::version::is_newer(&m.version, VERSION) {
         Ok(Some(UpdateInfo {
+            url: m.url_for_this_phone().to_string(),
             version: m.version,
             notes: m.notes,
-            url: m.url,
             pub_date: m.pub_date,
         }))
     } else {
@@ -373,32 +419,24 @@ async fn check_update(
 
 /// Download an update and hand it to Android's installer.
 ///
-/// The old flow opened the APK's URL in a browser: you left the app, waited
-/// in the notification shade, and tapped to find the download again. This
-/// fetches it in place, reporting progress, and then starts the installer
-/// directly. Android still asks you to confirm — that part is not ours to
-/// skip — but nothing else leaves the app.
-///
-/// The file lands in the cache directory because that is what the bundled
-/// FileProvider exposes; see `install::install_apk`.
+/// The download goes through Android's DownloadManager (see
+/// `install::enqueue`), so switching to another app or locking the phone does
+/// not interrupt it. While the app runs it reports progress; once the file is
+/// there, it waits for the app to be in front again, because Android ignores
+/// an installer started from the background. Android still asks you to
+/// confirm the install; that part is not ours to skip.
 #[tauri::command]
 async fn download_and_install(
     app: tauri::AppHandle,
-    state: tauri::State<'_, AppState>,
     url: String,
     version: String,
 ) -> Result<(), String> {
-    use futures_util::StreamExt;
-
     if !cfg!(target_os = "android") {
         return Err("installing an APK only applies on Android".into());
     }
     if !url.starts_with("https://github.com/") {
         return Err(format!("refusing to install from {url}"));
     }
-
-    let dir = state.cache_dir.join("updates");
-    std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
     let safe: String = version
         .chars()
         .map(|c| {
@@ -409,40 +447,31 @@ async fn download_and_install(
             }
         })
         .collect();
-    let path = dir.join(format!("nearfield-{safe}.apk"));
-    let tmp = path.with_extension("apk.part");
 
-    let resp = state
-        .http
-        .client()
-        .get(&url)
-        .send()
-        .await
-        .map_err(|e| format!("could not start the download: {e}"))?
-        .error_for_status()
-        .map_err(|e| format!("the download was refused: {e}"))?;
-
-    let total = resp.content_length().unwrap_or(0);
-    let mut out = std::fs::File::create(&tmp).map_err(|e| e.to_string())?;
-    let mut done: u64 = 0;
-    let mut last_emit = 0u64;
-    let mut stream = resp.bytes_stream();
-
-    while let Some(chunk) = stream.next().await {
-        let chunk = chunk.map_err(|e| format!("the download stalled: {e}"))?;
-        use std::io::Write;
-        out.write_all(&chunk).map_err(|e| e.to_string())?;
-        done += chunk.len() as u64;
-        if total == 0 || done - last_emit > total / 100 {
-            last_emit = done;
-            let _ = app.emit("update-progress", (done, total));
+    let (id, path) = install::enqueue(
+        &url,
+        &format!("nearfield-{safe}.apk"),
+        &format!("Nearfield {version}"),
+    )?;
+    let mut size = 0;
+    loop {
+        match install::poll(id)? {
+            install::Progress::Running { done, total } => {
+                size = total;
+                let _ = app.emit("update-progress", (done, total));
+            }
+            install::Progress::Done => break,
+            install::Progress::Failed(why) => return Err(why),
         }
+        tokio::time::sleep(Duration::from_millis(500)).await;
     }
-    drop(out);
-    std::fs::rename(&tmp, &path).map_err(|e| e.to_string())?;
-    let _ = app.emit("update-progress", (total.max(done), total.max(done)));
+    let size = std::fs::metadata(&path).map(|m| m.len()).unwrap_or(size);
+    let _ = app.emit("update-progress", (size, size));
 
-    crate::install::install_apk(&path)
+    while !install::in_foreground() {
+        tokio::time::sleep(Duration::from_millis(500)).await;
+    }
+    install::install_apk(&path)
 }
 
 /// Look up a place name for the origin picker.
@@ -513,6 +542,25 @@ mod tests {
             located: 1,
             nearest_km: None,
         }
+    }
+
+    #[test]
+    fn a_phone_gets_its_own_abis_apk_or_the_old_universal_one() {
+        let old: Manifest = serde_json::from_str(
+            r#"{"version": "0.1.2", "url": "https://github.com/x/universal.apk"}"#,
+        )
+        .unwrap();
+        assert_eq!(
+            old.url_for_this_phone(),
+            "https://github.com/x/universal.apk"
+        );
+
+        let split: Manifest = serde_json::from_str(&format!(
+            r#"{{"version": "0.1.3", "url": "https://github.com/x/arm64.apk",
+                "urls": {{"{ABI}": "https://github.com/x/mine.apk"}}}}"#
+        ))
+        .unwrap();
+        assert_eq!(split.url_for_this_phone(), "https://github.com/x/mine.apk");
     }
 
     #[test]

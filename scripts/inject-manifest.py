@@ -9,9 +9,11 @@ Two entries:
 
 - REQUEST_INSTALL_PACKAGES, without which starting the package installer from
   inside the app is refused on Android 8 and later.
-- A FileProvider over the cache's `updates/` folder, authority
+- A FileProvider over the `updates/` folder of the app's external files,
+  where DownloadManager saves an update, authority
   `<applicationId>.fileprovider`, which is how the installer is handed the
-  downloaded APK: Android refuses a `file://` URI. Tauri's Android library
+  downloaded APK: Android refuses a `file://` URI. The cache's `updates/`
+  folder, where builds before DownloadManager saved it, stays covered too. Tauri's Android library
   declares no provider of its own, so without this one `getUriForFile` fails.
 
 Usage: inject-manifest.py <path-to-AndroidManifest.xml>
@@ -39,6 +41,7 @@ PROVIDER = f"""        <provider
 
 PATHS = """<?xml version="1.0" encoding="utf-8"?>
 <paths>
+    <external-files-path name="downloads" path="updates/" />
     <cache-path name="updates" path="updates/" />
 </paths>
 """
