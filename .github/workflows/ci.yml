@@ -71,6 +71,21 @@ jobs:
         working-directory: app
         run: npm ci
 
+      # `tauri android build` refuses to run when the npm packages and the
+      # Rust crates are on different minor releases. Dependabot bumps the two
+      # sides in separate pull requests, so catch the split here, not in the
+      # apk workflow after the merge.
+      - name: Tauri npm and Rust versions match
+        working-directory: app
+        run: |
+          npm_minor=$(node -p "require('./node_modules/@tauri-apps/api/package.json').version.split('.').slice(0,2).join('.')")
+          rust_minor=$(awk '/^name = "tauri"$/ { getline; split($3, v, "\""); split(v[2], p, "."); print p[1] "." p[2] }' src-tauri/Cargo.lock)
+          echo "@tauri-apps/api $npm_minor, tauri crate $rust_minor"
+          if [ "$npm_minor" != "$rust_minor" ]; then
+            echo "::error::@tauri-apps/api is $npm_minor but the tauri crate is $rust_minor. Bump the other side in this pull request."
+            exit 1
+          fi
+
       # `build` is `tsc --noEmit && vite build`, so this type-checks too. The
       # Tauri crate's build script also needs the built frontend to exist.
       - name: Type-check and build the frontend
