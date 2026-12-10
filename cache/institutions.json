@@ -13839,6 +13839,14 @@
     "lat": 30.58333,
     "lon": 114.26667
   },
+  "aff:coburg university of applied sciences and arts": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:coburg university of applied sciences and arts, germany 2\\quad{}^{2}amd, germany": {
     "display_name": "",
     "ror": null,
@@ -75471,6 +75479,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:meta reality labs carnegie mellon universityhttps://facebookresearch.github.io/loopmap/": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:meteorological institute, lmu munich": {
     "display_name": "",
     "ror": null,
@@ -117679,6 +117695,14 @@
     "lat": 43.70643,
     "lon": -79.39864
   },
+  "https://openalex.org/I4405289875": {
+    "display_name": "Victorian Institute of Technology",
+    "ror": "https://ror.org/02884pq91",
+    "country": "AU",
+    "city": "Melbourne",
+    "lat": -37.814,
+    "lon": 144.96332
+  },
   "https://openalex.org/I4405289886": {
     "display_name": "Manulife Financial Corporation (Canada)",
     "ror": "https://ror.org/028fnsr43",
@@ -117703,6 +117727,14 @@
     "lat": 19.07283,
     "lon": 72.88261
   },
+  "https://openalex.org/I4405290222": {
+    "display_name": "Linke & Linke Surveys (Australia)",
+    "ror": "https://ror.org/02ksj6730",
+    "country": "AU",
+    "city": "Botany",
+    "lat": -33.94599,
+    "lon": 151.19591
+  },
   "https://openalex.org/I4405290249": {
     "display_name": "TD Asset Management Inc. (Canada)",
     "ror": "https://ror.org/02mpt2t45",
@@ -117710,6 +117742,14 @@
     "city": "Toronto",
     "lat": 43.70643,
     "lon": -79.39864
+  },
+  "https://openalex.org/I4405290321": {
+    "display_name": "TUM Klinikum",
+    "ror": "https://ror.org/02ps4xr82",
+    "country": "DE",
+    "city": "Munich",
+    "lat": 48.13743,
+    "lon": 11.57549
   },
   "https://openalex.org/I4405290666": {
     "display_name": "Städtisches Krankenhaus Kiel",
@@ -117790,6 +117830,14 @@
     "city": "Toowoomba",
     "lat": -27.56056,
     "lon": 151.95386
+  },
+  "https://openalex.org/I4405292760": {
+    "display_name": "Tech3Lab",
+    "ror": "https://ror.org/05cdrzp86",
+    "country": "CA",
+    "city": "Montreal",
+    "lat": 45.50884,
+    "lon": -73.58781
   },
   "https://openalex.org/I4405293139": {
     "display_name": "Instituto Serzedello Corrêa",
