@@ -5711,6 +5711,14 @@
     "lat": -33.86785,
     "lon": 151.20732
   },
+  "aff:australian centre for field roboticsthe university of sydney, australialdow6610@uni.sydney.edu.au; mehala.balamurali@sydney.edu.au": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:australian institute for machine learning (aiml)": {
     "display_name": "",
     "ror": null,
@@ -10920,6 +10928,14 @@
     "lon": null
   },
   "aff:center for statistics, department of finance": {
+    "display_name": "Department of Finance",
+    "ror": "https://ror.org/02yv9pn14",
+    "country": "GB",
+    "city": "Belfast",
+    "lat": 54.633941650390625,
+    "lon": -5.860629081726074
+  },
+  "aff:center for statistics, department of finance, copenhagen business school, copenhagen, denmark": {
     "display_name": "Department of Finance",
     "ror": "https://ror.org/02yv9pn14",
     "country": "GB",
@@ -24222,6 +24238,14 @@
     "city": "Gothenburg",
     "lat": 57.70716,
     "lon": 11.96679
+  },
+  "aff:department of electrical engineering, eindhoven university of technology": {
+    "display_name": "Eindhoven University of Technology",
+    "ror": "https://ror.org/02c2kyt77",
+    "country": "NL",
+    "city": "Eindhoven",
+    "lat": 51.44083,
+    "lon": 5.47778
   },
   "aff:department of electrical engineering, media and computer science": {
     "display_name": "",
@@ -51639,6 +51663,14 @@
     "lat": 30.96895980834961,
     "lon": 76.52694702148438
   },
+  "aff:indian institute of technology, hyderabad, india": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:indian institute of technology, madras, india and": {
     "display_name": "",
     "ror": null,
@@ -56279,6 +56311,14 @@
     "lat": 49.00937,
     "lon": 8.40444
   },
+  "aff:institute for quantum materials and technologies, karlsruhe institute of technology, 76344 eggenstein-leopoldshafen, germany": {
+    "display_name": "Karlsruhe Institute of Technology",
+    "ror": "https://ror.org/04t3en479",
+    "country": "DE",
+    "city": "Karlsruhe",
+    "lat": 49.00937,
+    "lon": 8.40444
+  },
   "aff:institute for quantum materials and technologies, karlsruhe institute of technology, kaiserstr. 12, 76131 karlsruhe, germany": {
     "display_name": "Karlsruhe Institute of Technology",
     "ror": "https://ror.org/04t3en479",
@@ -56550,6 +56590,14 @@
     "city": "Stuttgart",
     "lat": 48.78232,
     "lon": 9.17702
+  },
+  "aff:institute for theoretical condensed matter physics, karlsruhe institute of technology, 76131 karlsruhe, germany": {
+    "display_name": "Karlsruhe Institute of Technology",
+    "ror": "https://ror.org/04t3en479",
+    "country": "DE",
+    "city": "Karlsruhe",
+    "lat": 49.00937,
+    "lon": 8.40444
   },
   "aff:institute for theoretical particle physics and cosmology (ttk), rwth aachen university, 52056 aachen, germany": {
     "display_name": "RWTH Aachen University",
@@ -56871,6 +56919,14 @@
     "lat": 47.36667,
     "lon": 8.55
   },
+  "aff:institute for theoretical physics, utrecht university, 3584cc utrecht, the netherlands": {
+    "display_name": "Institute for Theoretical Physics",
+    "ror": "https://ror.org/025en1p25",
+    "country": "CH",
+    "city": "Zurich",
+    "lat": 47.36667,
+    "lon": 8.55
+  },
   "aff:institute for theoretical physics, vienna university of technology (tu wien), vienna a-1040, austria": {
     "display_name": "Institute for Theoretical Physics",
     "ror": "https://ror.org/025en1p25",
@@ -57096,6 +57152,14 @@
     "lon": null
   },
   "aff:institute of applied analysis, ulm university, helmholtzstrasse 18, 89081 ulm, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:institute of applied mathematics (ifam) and cluster of": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -58094,6 +58158,14 @@
     "city": "Graz",
     "lat": 47.06733,
     "lon": 15.44197
+  },
+  "aff:institute of communications and navigation": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:institute of computational and modeling science, national tsing hua university, hsinchu 30013, taiwan": {
     "display_name": "National Tsing Hua University",
@@ -61136,6 +61208,14 @@
     "lon": 9.99302
   },
   "aff:institute of software technology, department of high-performance computing, german aerospace center, cologne, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:institute of software technology, dlr, linder höhe, 51147 cologne, germany": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -69623,6 +69703,14 @@
     "lat": 48.85341,
     "lon": 2.3488
   },
+  "aff:laboratoire de physique théorique et modélisation, cnrs umr 8089, cy cergy paris université": {
+    "display_name": "Laboratoire de Physique Théorique et Modélisation",
+    "ror": "https://ror.org/05nhcdk38",
+    "country": "FR",
+    "city": "Pontoise",
+    "lat": 49.05,
+    "lon": 2.1
+  },
   "aff:laboratoire de physique théorique et modélisation, cnrs umr 8089, cy cergy paris université, cergy-pontoise, france": {
     "display_name": "Laboratoire de Physique Théorique et Modélisation",
     "ror": "https://ror.org/05nhcdk38",
@@ -70590,6 +70678,14 @@
     "city": "Madrid",
     "lat": 40.4165,
     "lon": -3.70256
+  },
+  "aff:last affiliation: university of west bohemia, pilsen, czech republic": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:latmos (laboratoire atmosphères, milieux, observations spatiales), université paris-saclay, france": {
     "display_name": "Université Paris-Saclay",
@@ -86207,6 +86303,14 @@
     "lat": 21.0245,
     "lon": 105.84117
   },
+  "aff:school of aerospace, mechanical and mechatronic engineering": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:school of applied and engineering physics, cornell university, ithaca, ny 14853, usa": {
     "display_name": "Cornell University",
     "ror": "https://ror.org/05bnh6r87",
@@ -99888,6 +99992,14 @@
     "lon": -0.12574
   },
   "aff:university drive nw": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:university hannover, welfengarten 1, 30167 hannover, germany ()": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -118743,6 +118855,14 @@
     "lat": 35.86224,
     "lon": 139.97732
   },
+  "https://openalex.org/I4405287038": {
+    "display_name": "Research Center for Advanced Science and Technology, The University of Tokyo",
+    "ror": "https://ror.org/03xzehp18",
+    "country": "JP",
+    "city": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.69171
+  },
   "https://openalex.org/I4405287075": {
     "display_name": "AUMOVIO (Germany)",
     "ror": "https://ror.org/041vevk40",
@@ -118839,6 +118959,14 @@
     "lat": 35.6895,
     "lon": 139.69171
   },
+  "https://openalex.org/I4405287743": {
+    "display_name": "Meakins-Christie Laboratories",
+    "ror": "https://ror.org/001c9ay63",
+    "country": "CA",
+    "city": "Montreal",
+    "lat": 45.50884,
+    "lon": -73.58781
+  },
   "https://openalex.org/I4405287749": {
     "display_name": "Shield AI (United States)",
     "ror": "https://ror.org/001mfz119",
@@ -118894,6 +119022,14 @@
     "city": "Toronto",
     "lat": 43.70643,
     "lon": -79.39864
+  },
+  "https://openalex.org/I4405289425": {
+    "display_name": "University of Toronto Mississauga",
+    "ror": "https://ror.org/01rd8cw73",
+    "country": "CA",
+    "city": "Mississauga",
+    "lat": 43.5789,
+    "lon": -79.6583
   },
   "https://openalex.org/I4405289875": {
     "display_name": "Victorian Institute of Technology",
