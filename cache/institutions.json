@@ -27807,6 +27807,14 @@
     "lat": 48.13743,
     "lon": 11.57549
   },
+  "aff:department of mathematics, technical university of munich, garching, germany, and numerical methods in plasma physics, max planck institute for plasma physics, garching, germany (; corresponding author)": {
+    "display_name": "Technical University of Munich",
+    "ror": "https://ror.org/02kkvpp62",
+    "country": "DE",
+    "city": "Munich",
+    "lat": 48.13743,
+    "lon": 11.57549
+  },
   "aff:department of mathematics, technical university of munich, munich, germany": {
     "display_name": "Technical University of Munich",
     "ror": "https://ror.org/02kkvpp62",
@@ -40447,6 +40455,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:dipartimento di fisica e astronomia, university of bologna": {
+    "display_name": "University of Bologna",
+    "ror": "https://ror.org/01111rn36",
+    "country": "IT",
+    "city": "Bologna",
+    "lat": 44.49381,
+    "lon": 11.33875
+  },
   "aff:dipartimento di fisica e astronomia, università degli studi di bologna, via gobetti 93/2, 40129 bologna, italy": {
     "display_name": "",
     "ror": null,
@@ -41336,6 +41352,14 @@
     "lon": null
   },
   "aff:dipartimento di scienze statistiche, università di padova, padova, italy": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:dipartimento di studi linguistici e letterari, university of padova": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -99183,6 +99207,14 @@
     "lat": 35.88808,
     "lon": -106.30697
   },
+  "aff:theoretical division, los alamos national laboratory, los alamos, nm, usa": {
+    "display_name": "Los Alamos National Laboratory",
+    "ror": "https://ror.org/01e41cf67",
+    "country": "US",
+    "city": "Los Alamos",
+    "lat": 35.88808,
+    "lon": -106.30697
+  },
   "aff:theoretical materials physics, q-mat, university of liège, liège, belgium": {
     "display_name": "University of Liège",
     "ror": "https://ror.org/00afp2z80",
@@ -120615,6 +120647,14 @@
     "lat": 35.65,
     "lon": 139.73333
   },
+  "https://openalex.org/I4405289037": {
+    "display_name": "Ideon Technologies (Canada)",
+    "ror": "https://ror.org/01bfyrp82",
+    "country": "CA",
+    "city": "Vancouver",
+    "lat": 49.24966,
+    "lon": -123.11934
+  },
   "https://openalex.org/I4405289061": {
     "display_name": "Denovo Sciences",
     "ror": "https://ror.org/01c57ax14",
@@ -120718,6 +120758,14 @@
     "city": "San Francisco",
     "lat": 37.77493,
     "lon": -122.41942
+  },
+  "https://openalex.org/I4405291408": {
+    "display_name": "Scotiabank (Canada)",
+    "ror": "https://ror.org/03wddqj20",
+    "country": "CA",
+    "city": "Toronto",
+    "lat": 43.70643,
+    "lon": -79.39864
   },
   "https://openalex.org/I4405291588": {
     "display_name": "Venturus Centro de Inovação Tecnológica",
