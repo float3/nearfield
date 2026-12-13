@@ -43679,6 +43679,22 @@
     "lat": null,
     "lon": null
   },
+  "aff:erasmus school of economics": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:erasmus university rotterdam": {
+    "display_name": "Erasmus University Rotterdam",
+    "ror": "https://ror.org/057w15z03",
+    "country": "NL",
+    "city": "Rotterdam",
+    "lat": 51.9225,
+    "lon": 4.47917
+  },
   "aff:eresearch office, university of the western cape": {
     "display_name": "University of the Western Cape",
     "ror": "https://ror.org/00h2vm590",
@@ -65438,6 +65454,14 @@
     "city": "Heidelberg",
     "lat": 49.40768,
     "lon": 8.69079
+  },
+  "aff:interdisciplinary center for scientific computing, ruprecht-karls-university heidelberg, im neuenheimer feld 205, 69120 heidelberg, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:interdisciplinary center for theoretical physics and information sciences, fudan university, shanghai 200433, china": {
     "display_name": "Fudan University",
@@ -93311,6 +93335,14 @@
     "lat": 46.05108,
     "lon": 14.50513
   },
+  "aff:smart automation and robotics, university of applied sciences upper austria, wels, austria": {
+    "display_name": "University of Applied Sciences Upper Austria",
+    "ror": "https://ror.org/03jqp6d56",
+    "country": "AT",
+    "city": "Wels",
+    "lat": 48.16667,
+    "lon": 14.03333
+  },
   "aff:smart materials unit, luxembourg institute of science and technology, esch/alzette, luxembourg": {
     "display_name": "Luxembourg Institute of Science and Technology",
     "ror": "https://ror.org/01t178j62",
@@ -98462,6 +98494,14 @@
     "city": "Beijing",
     "lat": 39.9075,
     "lon": 116.39723
+  },
+  "aff:the key laboratory of intelligent perception and human-machine collaboration - shanghaitech university, ministry of education, china": {
+    "display_name": "Ministry of Education",
+    "ror": "https://ror.org/04fp2d244",
+    "country": "MV",
+    "city": "Malé",
+    "lat": 4.178575038909912,
+    "lon": 73.51287841796875
   },
   "aff:the mcwilliams center for cosmology & astrophysics, department of physics, carnegie mellon university, pittsburgh, pa 15213, usa": {
     "display_name": "Carnegie Mellon University",
@@ -109871,6 +109911,14 @@
     "lat": 47.75205,
     "lon": 7.32866
   },
+  "aff:université de haute-alsace, f-68100 mulhouse, france": {
+    "display_name": "Université de Haute-Alsace",
+    "ror": "https://ror.org/04k8k6n84",
+    "country": "FR",
+    "city": "Mulhouse",
+    "lat": 47.75205,
+    "lon": 7.32866
+  },
   "aff:université de la côte d’azur, observatoire de la côte d’azur, cnrs, laboratoire lagrange, bd de l’observatoire, cs 34229, 06304 nice cedex 4, france": {
     "display_name": "Observatoire de la Côte d’Azur",
     "ror": "https://ror.org/039fj2469",
@@ -109928,6 +109976,14 @@
     "lon": 6.18496
   },
   "aff:université de lorraine, cnrs, cran, f-54000 nancy, france": {
+    "display_name": "Université de Lorraine",
+    "ror": "https://ror.org/04vfs2w97",
+    "country": "FR",
+    "city": "Nancy",
+    "lat": 48.68439,
+    "lon": 6.18496
+  },
+  "aff:université de lorraine, cnrs, inria, iecl, f-54000 nancy, france": {
     "display_name": "Université de Lorraine",
     "ror": "https://ror.org/04vfs2w97",
     "country": "FR",
