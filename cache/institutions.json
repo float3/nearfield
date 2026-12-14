@@ -18695,6 +18695,14 @@
     "lat": 42.35843,
     "lon": -71.05977
   },
+  "aff:department of astronomy, boston university, boston, ma 02215, usa": {
+    "display_name": "Boston University",
+    "ror": "https://ror.org/05qwgg493",
+    "country": "US",
+    "city": "Boston",
+    "lat": 42.35843,
+    "lon": -71.05977
+  },
   "aff:department of astronomy, california institute of technology": {
     "display_name": "California Institute of Technology",
     "ror": "https://ror.org/05dxps055",
@@ -18783,6 +18791,14 @@
     "lat": 34.14778,
     "lon": -118.14452
   },
+  "aff:department of astronomy, columbia university, 550 west 120th street, new york, ny 10027, usa": {
+    "display_name": "Columbia University",
+    "ror": "https://ror.org/00hj8s172",
+    "country": "US",
+    "city": "New York",
+    "lat": 40.71427,
+    "lon": -74.00597
+  },
   "aff:department of astronomy, columbia university, new york, ny 10027, usa": {
     "display_name": "Columbia University",
     "ror": "https://ror.org/00hj8s172",
@@ -18814,6 +18830,14 @@
     "city": "Ithaca",
     "lat": 42.44063,
     "lon": -76.49661
+  },
+  "aff:department of astronomy, eötvös university, pf. 32, 1518, budapest, hungary": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:department of astronomy, faculty of mathematics, university of belgrade, studentski trg 16, 11000 belgrade, serbia": {
     "display_name": "University of Belgrade",
@@ -29815,6 +29839,14 @@
     "lat": 33.57786,
     "lon": -101.85517
   },
+  "aff:department of physics & astronomy, the university of western ontario, london, on n6a 3k7, canada": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of physics & astronomy, tufts astronomy, 574 boston avenue, medford, ma, usa": {
     "display_name": "",
     "ror": null,
@@ -30503,6 +30535,14 @@
     "lat": 57.70716,
     "lon": 11.96679
   },
+  "aff:department of physics and astronomy, chalmers university of technology, 412 96, gothenburg, sweden": {
+    "display_name": "Chalmers University of Technology",
+    "ror": "https://ror.org/040wg7k59",
+    "country": "SE",
+    "city": "Gothenburg",
+    "lat": 57.70716,
+    "lon": 11.96679
+  },
   "aff:department of physics and astronomy, chalmers university of technology, gothenburg, sweden": {
     "display_name": "Chalmers University of Technology",
     "ror": "https://ror.org/040wg7k59",
@@ -31142,6 +31182,14 @@
     "city": "London",
     "lat": 51.50853,
     "lon": -0.12574
+  },
+  "aff:department of physics and astronomy, rice university, 6100 main street, houston, tx 77005, usa": {
+    "display_name": "Rice University",
+    "ror": "https://ror.org/008zs3103",
+    "country": "US",
+    "city": "Houston",
+    "lat": 29.76328,
+    "lon": -95.36327
   },
   "aff:department of physics and astronomy, rice university, 6100 main street, ms-108, houston, tx 77005, usa": {
     "display_name": "Rice University",
@@ -34391,6 +34439,14 @@
     "lat": 51.50853,
     "lon": -0.12574
   },
+  "aff:department of physics, imperial college london, exhibition road, london sw7 2az, uk": {
+    "display_name": "Imperial College London",
+    "ror": "https://ror.org/041kmwe10",
+    "country": "GB",
+    "city": "London",
+    "lat": 51.50853,
+    "lon": -0.12574
+  },
   "aff:department of physics, imperial college london, prince consort road, sw7 2az, london, uk": {
     "display_name": "Imperial College London",
     "ror": "https://ror.org/041kmwe10",
@@ -34944,6 +35000,14 @@
     "lon": -71.10561
   },
   "aff:department of physics, maynooth university": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:department of physics, maynooth university, maynooth, co kildare, ireland": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -50479,6 +50543,14 @@
     "lat": 51.71905,
     "lon": 8.75439
   },
+  "aff:heliophysics science division, nasa goddard space flight center, greenbelt, md 20771, usa": {
+    "display_name": "Heliophysics Science Division",
+    "ror": "https://ror.org/03myraf72",
+    "country": "US",
+    "city": "Greenbelt",
+    "lat": 39.00455,
+    "lon": -76.87553
+  },
   "aff:helmholtz centre for infection research, 38124 braunschweig, germany": {
     "display_name": "Helmholtz Centre for Infection Research",
     "ror": "https://ror.org/03d0p2685",
@@ -51450,6 +51522,14 @@
   "aff:hun-ren alfréd rényi institute of mathematics, reáltanoda utca 13–15., h-1053 budapest, hungary": {
     "display_name": "HUN-REN Alfréd Rényi Institute of Mathematics",
     "ror": "https://ror.org/03vw74f64",
+    "country": "HU",
+    "city": "Budapest",
+    "lat": 47.49835,
+    "lon": 19.04045
+  },
+  "aff:hun-ren research centre for astronomy and earth sciences, konkoly observatory, mta centre of excellence, konkoly thege miklós út 15-17., h-1121 budapest, hungary": {
+    "display_name": "HUN-REN Research Centre for Astronomy and Earth Sciences",
+    "ror": "https://ror.org/036wvs663",
     "country": "HU",
     "city": "Budapest",
     "lat": 47.49835,
@@ -56246,6 +56326,14 @@
     "city": "Zurich",
     "lat": 47.36667,
     "lon": 8.55
+  },
+  "aff:institute for earth and space exploration (iesx), the university of western ontario, 7134 perth drive, london, on n6a 5b7, canada": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:institute for earth observation, eurac research, bolzano, italy": {
     "display_name": "Eurac Research",
@@ -86391,6 +86479,14 @@
     "lat": 41.66394,
     "lon": -83.55521
   },
+  "aff:river laboratory, northeastern university, boston, ma, usa": {
+    "display_name": "Northeastern University",
+    "ror": "https://ror.org/04t5xt781",
+    "country": "US",
+    "city": "Boston",
+    "lat": 42.35843,
+    "lon": -71.05977
+  },
   "aff:rmit university, australia": {
     "display_name": "RMIT University",
     "ror": "https://ror.org/04ttjf776",
@@ -98119,6 +98215,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:the catholic university of america, washington, dc 20064, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:the center for astrophysics and space science (cass), nyuad research institute, new york university abu dhabi, po box 129188, abu dhabi, uae": {
     "display_name": "New York University Abu Dhabi",
     "ror": "https://ror.org/00e5k0821",
@@ -98254,6 +98358,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:the hakubi center for advanced research, kyoto university, kyoto, 606-8501, japan": {
+    "display_name": "Kyoto University",
+    "ror": "https://ror.org/02kpeqv85",
+    "country": "JP",
+    "city": "Kyoto",
+    "lat": 35.02107,
+    "lon": 135.75385
   },
   "aff:the hakubi center for advanced research, kyoto university, yoshida ushinomiyacho, sakyo-ku, kyoto 606-8501, japan": {
     "display_name": "Kyoto University",
@@ -120822,6 +120934,14 @@
     "city": "Toronto",
     "lat": 43.70643,
     "lon": -79.39864
+  },
+  "https://openalex.org/I4405291536": {
+    "display_name": "Aurecon Group (Australia)",
+    "ror": "https://ror.org/0410kjr76",
+    "country": "AU",
+    "city": "Melbourne",
+    "lat": -37.814,
+    "lon": 144.96332
   },
   "https://openalex.org/I4405291588": {
     "display_name": "Venturus Centro de Inovação Tecnológica",
