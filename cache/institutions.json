@@ -7087,6 +7087,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:biophysics program, university of maryland, college park, md, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:bioquant / heidelberg university, inf 267, heidelberg, germany": {
     "display_name": "",
     "ror": null,
@@ -11070,6 +11078,14 @@
     "city": "Villigen",
     "lat": 47.52682,
     "lon": 8.21486
+  },
+  "aff:center for scientific high performance computing, saarland university, germany": {
+    "display_name": "Saarland University",
+    "ror": "https://ror.org/01jdpyv68",
+    "country": "DE",
+    "city": "Saarbrücken",
+    "lat": 49.23262,
+    "lon": 7.00982
   },
   "aff:center for soft nanoscience (son), university of münster, münster, germany": {
     "display_name": "University of Münster",
@@ -15518,6 +15534,14 @@
     "city": "Beijing",
     "lat": 39.9075,
     "lon": 116.39723
+  },
+  "aff:computer science and ai laboratory, massachusetts institute of technology, boston, ma, usa": {
+    "display_name": "Massachusetts Institute of Technology",
+    "ror": "https://ror.org/042nb2s44",
+    "country": "US",
+    "city": "Cambridge",
+    "lat": 42.3751,
+    "lon": -71.10561
   },
   "aff:computer science and applications laboratory": {
     "display_name": "Laboratoire Lorrain de Recherche en Informatique et ses Applications",
@@ -22199,6 +22223,14 @@
     "lat": 51.50853,
     "lon": -0.12574
   },
+  "aff:department of chemistry, indian institute of technology (bhu), varanasi, india": {
+    "display_name": "Indian Institute of Technology BHU",
+    "ror": "https://ror.org/01kh5gc44",
+    "country": "IN",
+    "city": "Varanasi",
+    "lat": 25.31668,
+    "lon": 83.01041
+  },
   "aff:department of chemistry, indian institute of technology bombay, mumbai 400076, india": {
     "display_name": "Indian Institute of Technology Bombay",
     "ror": "https://ror.org/02qyf5152",
@@ -22358,6 +22390,14 @@
     "city": "Vancouver",
     "lat": 49.24966,
     "lon": -123.11934
+  },
+  "aff:department of chemistry, university of colorado boulder, boulder, colorado 80309, usa": {
+    "display_name": "University of Colorado Boulder",
+    "ror": "https://ror.org/02ttsq026",
+    "country": "US",
+    "city": "Boulder",
+    "lat": 40.01499,
+    "lon": -105.27055
   },
   "aff:department of chemistry, university of fribourg, chemin de musee 9, fribourg, 1700, switzerland": {
     "display_name": "University of Fribourg",
@@ -28519,6 +28559,14 @@
     "lat": 44.49381,
     "lon": 11.33875
   },
+  "aff:department of mathematics, university of british columbia, 1984 mathematics road, vancouver, british columbia v6t 1z2, canada": {
+    "display_name": "University of British Columbia",
+    "ror": "https://ror.org/03rmrcq20",
+    "country": "CA",
+    "city": "Vancouver",
+    "lat": 49.24966,
+    "lon": -123.11934
+  },
   "aff:department of mathematics, university of british columbia, vancouver, v6t 1z2, bc, canada": {
     "display_name": "University of British Columbia",
     "ror": "https://ror.org/03rmrcq20",
@@ -29190,6 +29238,14 @@
     "city": "Ankara",
     "lat": 39.91986846923828,
     "lon": 32.854270935058594
+  },
+  "aff:department of mechanical engineering, carnegie mellon university, pittsburgh, pennsylvania 15213, usa": {
+    "display_name": "Carnegie Mellon University",
+    "ror": "https://ror.org/05x2bcf33",
+    "country": "US",
+    "city": "Pittsburgh",
+    "lat": 40.44062,
+    "lon": -79.99589
   },
   "aff:department of mechanical engineering, chair of aerodynamics and fluid mechanics, technical university of munich, boltzmannstraße 15": {
     "display_name": "Technical University of Munich",
@@ -30038,6 +30094,14 @@
     "city": "Stanford",
     "lat": 37.42411,
     "lon": -122.16608
+  },
+  "aff:department of pharmacy, university of santiago de compostela, santiago de compostela": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:department of philosophy & illc, amsterdam, netherlands": {
     "display_name": "",
@@ -34824,6 +34888,14 @@
     "lon": 139.69171
   },
   "aff:department of physics, graduate school of science, the university of tokyo, 7-3-1, hongo, bunkyo-ku, tokyo 113-0033, japan": {
+    "display_name": "The University of Tokyo",
+    "ror": "https://ror.org/057zh3y96",
+    "country": "JP",
+    "city": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.69171
+  },
+  "aff:department of physics, graduate school of science, the university of tokyo, japan": {
     "display_name": "The University of Tokyo",
     "ror": "https://ror.org/057zh3y96",
     "country": "JP",
@@ -50639,6 +50711,14 @@
     "lat": 46.20222,
     "lon": 6.14569
   },
+  "aff:group of computational hematology and genomics, health research institute of santiago, santiago de compostela": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:group on language, audio & music (glam), imperial college london, uk": {
     "display_name": "Imperial College London",
     "ror": "https://ror.org/041kmwe10",
@@ -51600,6 +51680,14 @@
     "lon": 8.69079
   },
   "aff:heidelberg university, heidelberg, germany 2university of bayreuth, bayreuth, germany": {
+    "display_name": "Heidelberg University",
+    "ror": "https://ror.org/038t36y30",
+    "country": "DE",
+    "city": "Heidelberg",
+    "lat": 49.40768,
+    "lon": 8.69079
+  },
+  "aff:heidelberg university, institute for theoretical physics, philosophenweg 16, 69120 heidelberg, germany": {
     "display_name": "Heidelberg University",
     "ror": "https://ror.org/038t36y30",
     "country": "DE",
@@ -59159,6 +59247,14 @@
     "lat": 47.36667,
     "lon": 8.55
   },
+  "aff:institute for theoretical physics, ku leuven, celestijnenlaan 200d, 3001 leuven, belgium": {
+    "display_name": "Institute for Theoretical Physics",
+    "ror": "https://ror.org/025en1p25",
+    "country": "CH",
+    "city": "Zurich",
+    "lat": 47.36667,
+    "lon": 8.55
+  },
   "aff:institute for theoretical physics, rwth aachen university, d-52062 aachen, germany": {
     "display_name": "Institute for Theoretical Physics",
     "ror": "https://ror.org/025en1p25",
@@ -60494,6 +60590,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:institute of chemistry and center for computing in engineering and sciences, universidade estadual de campinas (unicamp), 13083-861 campinas, são paulo, brazil": {
+    "display_name": "Universidade Estadual de Campinas (UNICAMP)",
+    "ror": "https://ror.org/04wffgt70",
+    "country": "BR",
+    "city": "Campinas",
+    "lat": -22.90556,
+    "lon": -47.06083
   },
   "aff:institute of chemistry, johannes gutenberg university mainz, germany": {
     "display_name": "Institute of Chemistry",
@@ -61839,6 +61943,14 @@
     "lat": 28.4601,
     "lon": 77.02635
   },
+  "aff:institute of mathematics, epfl, lausanne switzerland": {
+    "display_name": "Institute of Mathematics",
+    "ror": "https://ror.org/05qshcp02",
+    "country": "IN",
+    "city": "Gurugram",
+    "lat": 28.4601,
+    "lon": 77.02635
+  },
   "aff:institute of mathematics, epfl, lausanne, and psi center for scientific computing, theory and data, villigen psi, switzerland (laura.grigori@epfl.ch)": {
     "display_name": "Institute of Mathematics",
     "ror": "https://ror.org/05qshcp02",
@@ -63072,6 +63184,14 @@
     "lon": 15.97798
   },
   "aff:institute of physics, johannes gutenberg university mainz, germany": {
+    "display_name": "Institute of Physics",
+    "ror": "https://ror.org/03c59nw07",
+    "country": "HR",
+    "city": "Zagreb",
+    "lat": 45.81444,
+    "lon": 15.97798
+  },
+  "aff:institute of physics, johannes gutenberg university mainz, staudingerweg 7-9, 55128 mainz, germany": {
     "display_name": "Institute of Physics",
     "ror": "https://ror.org/03c59nw07",
     "country": "HR",
@@ -79454,6 +79574,14 @@
     "city": "Montreal",
     "lat": 45.50884,
     "lon": -73.58781
+  },
+  "aff:medical research council laboratory of molecular biology, cambridge cb2 0qh, united kingdom": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:medical university of białystok": {
     "display_name": "Medical University of Białystok",
@@ -106678,6 +106806,14 @@
     "city": "Chicago",
     "lat": 41.85003,
     "lon": -87.65005
+  },
+  "aff:university of illinois urbana champaign, usa": {
+    "display_name": "University of Illinois Urbana-Champaign",
+    "ror": "https://ror.org/047426m28",
+    "country": "US",
+    "city": "Urbana",
+    "lat": 40.11059,
+    "lon": -88.20727
   },
   "aff:university of illinois urbana-champaign": {
     "display_name": "University of Illinois Urbana-Champaign",
