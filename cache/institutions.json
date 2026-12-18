@@ -3415,6 +3415,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:alma mater studiorum, universitá di bologna, dipartimento di fisica e astronomia (difa), via gobetti 93/2, 40129 bologna, italy": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:alma mater studiorum—università di bologna, dipartimento di fisica e astronomia “augusto righi,” via gobetti 93/2, i-40129 bologna, italy": {
     "display_name": "",
     "ror": null,
@@ -5679,6 +5687,14 @@
     "lat": 51.50853,
     "lon": -0.12574
   },
+  "aff:astronomy, university of kent, canterbury ct2 7nh, uk": {
+    "display_name": "University of Kent",
+    "ror": "https://ror.org/00xkeyj56",
+    "country": "GB",
+    "city": "Canterbury",
+    "lat": 51.27904,
+    "lon": 1.07992
+  },
   "aff:astroparticle physics group, tu dortmund university, germany": {
     "display_name": "TU Dortmund University",
     "ror": "https://ror.org/01k97gp34",
@@ -7774,6 +7790,14 @@
     "city": "Sherbrooke",
     "lat": 45.40008163452149,
     "lon": -71.89907836914062
+  },
+  "aff:björn w. schuller is with chi – chair of health informatics, technical university of munich, germany, and also with glam – group on language, audio & music, imperial college london, u.k. (e-mail: schuller@tum.de)": {
+    "display_name": "Technical University of Munich",
+    "ror": "https://ror.org/02kkvpp62",
+    "country": "DE",
+    "city": "Munich",
+    "lat": 48.13743,
+    "lon": 11.57549
   },
   "aff:björn w. schuller is with the chair of health informatics, technical university of munich, munich 81675, germany, and also with the group on language, audio and music, imperial college london, london sw7 2az, uk (e-mail: schuller@tum.de)": {
     "display_name": "Technical University of Munich",
@@ -12792,6 +12816,14 @@
     "lon": 144.96332
   },
   "aff:centre for astrophysics and planetary science, racah institute of physics, the hebrew university, jerusalem, 91904, israel": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:centre for astrophysics and planetary science, school of physics and": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -105751,6 +105783,14 @@
     "lat": 32.22174,
     "lon": -110.92648
   },
+  "aff:steward observatory, university of arizona, 933 n. cherry ave., tucson, az 85721-0065, usa": {
+    "display_name": "University of Arizona",
+    "ror": "https://ror.org/03m2x1q45",
+    "country": "US",
+    "city": "Tucson",
+    "lat": 32.22174,
+    "lon": -110.92648
+  },
   "aff:steward observatory, university of arizona, 933 n. cherry avenue, tucson, az 85719, usa": {
     "display_name": "University of Arizona",
     "ror": "https://ror.org/03m2x1q45",
@@ -106255,6 +106295,14 @@
     "lat": 55.86515,
     "lon": -4.25763
   },
+  "aff:supa, school of physics and astronomy, university of st andrews, north": {
+    "display_name": "University of St Andrews",
+    "ror": "https://ror.org/02wn5qz54",
+    "country": "GB",
+    "city": "St Andrews",
+    "lat": 56.33871,
+    "lon": -2.79902
+  },
   "aff:supa, school of physics and astronomy, university of st andrews, north haugh, ky16 9ss, st andrews, uk": {
     "display_name": "University of St Andrews",
     "ror": "https://ror.org/02wn5qz54",
@@ -106286,6 +106334,14 @@
     "city": "St Andrews",
     "lat": 56.33871,
     "lon": -2.79902
+  },
+  "aff:supa, school of science and engineering, university of dundee, nethergate dd1 4hn, dundee, uk": {
+    "display_name": "University of Dundee",
+    "ror": "https://ror.org/03h2bxq36",
+    "country": "GB",
+    "city": "Dundee",
+    "lat": 56.46913,
+    "lon": -2.97489
   },
   "aff:supa, university of glasgow, glasgow g12 8qq, uk": {
     "display_name": "University of Glasgow",
