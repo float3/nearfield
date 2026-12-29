@@ -581,11 +581,24 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "a. kaheni": {
+    "institution_ids": [
+      "https://openalex.org/I97626857",
+      "https://openalex.org/I71715416"
+    ],
+    "works_count": 15
+  },
   "a. kasianchuk": {
     "institution_ids": [
       "https://openalex.org/I67031392"
     ],
     "works_count": 8
+  },
+  "a. klemenc": {
+    "institution_ids": [
+      "https://openalex.org/I145847075"
+    ],
+    "works_count": 149
   },
   "a. koberinski": {
     "institution_ids": [
@@ -996,6 +1009,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "a. starrs": {
+    "institution_ids": [
+      "https://openalex.org/I4210105654"
+    ],
+    "works_count": 43
+  },
   "a. suarez mascareno": {
     "institution_ids": [
       "https://openalex.org/I158438070",
@@ -1291,6 +1310,12 @@
       "https://openalex.org/I39555362"
     ],
     "works_count": 19
+  },
+  "aakash namboodiri": {
+    "institution_ids": [
+      "https://openalex.org/I74973139"
+    ],
+    "works_count": 1
   },
   "aakash oza": {
     "institution_ids": [
@@ -1853,6 +1878,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "abakar a. mahamat": {
+    "institution_ids": [
+      "https://openalex.org/I154526488"
+    ],
+    "works_count": 19
+  },
   "abanoub abdelmalak": {
     "institution_ids": [
       "https://openalex.org/I4210112663"
@@ -1923,7 +1954,15 @@
     ],
     "works_count": 9
   },
+  "abdelaziz khatera": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "abdelghani maddi (gemass)": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "abdelhadi aouaichiaa": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -2058,6 +2097,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "abdoul majid ousseini thiombiano": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "abdukhomid nurmatov": {
     "institution_ids": [
       "https://openalex.org/I71920554"
@@ -2073,6 +2116,12 @@
       "https://openalex.org/I24511612"
     ],
     "works_count": 6
+  },
+  "abdul kareem ansari": {
+    "institution_ids": [
+      "https://openalex.org/I2276074"
+    ],
+    "works_count": 2
   },
   "abdul rehman antall": {
     "institution_ids": [
@@ -2482,9 +2531,19 @@
     ],
     "works_count": 1
   },
+  "abhinava de": {
+    "institution_ids": [
+      "https://openalex.org/I59270414"
+    ],
+    "works_count": 5
+  },
   "abhinay dhamankar": {
     "institution_ids": [],
     "works_count": 3
+  },
+  "abhinaya sai tanmai guduru": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "abhineet nayyar": {
     "institution_ids": [],
@@ -2571,6 +2630,10 @@
       "https://openalex.org/I132153292"
     ],
     "works_count": 30
+  },
+  "abhisekh bajgain": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "abhishek barali": {
     "institution_ids": [
@@ -2714,6 +2777,10 @@
     ],
     "works_count": 20
   },
+  "abin timilsina": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "abinaya kumar": {
     "institution_ids": [
       "https://openalex.org/I4210120115"
@@ -2742,11 +2809,22 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "abishek thirunavukkarasu": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "abitha thankaraj": {
     "institution_ids": [
       "https://openalex.org/I74973139"
     ],
     "works_count": 7
+  },
+  "abivishaq balasubramanian": {
+    "institution_ids": [
+      "https://openalex.org/I130701444",
+      "https://openalex.org/I74973139"
+    ],
+    "works_count": 4
   },
   "abner haguit poza": {
     "institution_ids": [],
@@ -3164,6 +3242,12 @@
     ],
     "works_count": 7
   },
+  "adam lehavi": {
+    "institution_ids": [
+      "https://openalex.org/I1174212"
+    ],
+    "works_count": 6
+  },
   "adam mainz": {
     "institution_ids": [
       "https://openalex.org/I1291425158"
@@ -3193,6 +3277,13 @@
   "adam mousley": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "adam nice": {
+    "institution_ids": [
+      "https://openalex.org/I26805570",
+      "https://openalex.org/I4387152863"
+    ],
+    "works_count": 1
   },
   "adam niedzialkowski": {
     "institution_ids": [],
@@ -3272,6 +3363,10 @@
       "https://openalex.org/I95457486"
     ],
     "works_count": 16
+  },
+  "adam s. rowell": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "adam saros": {
     "institution_ids": [],
@@ -3456,6 +3551,10 @@
   "adekunle oyewumi ojewande": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "adel laoui": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "adel medjabri": {
     "institution_ids": [],
@@ -3646,6 +3745,12 @@
   "adiel avigad": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "adil ashique": {
+    "institution_ids": [
+      "https://openalex.org/I11880225"
+    ],
+    "works_count": 1
   },
   "adil asif": {
     "institution_ids": [
@@ -4135,6 +4240,12 @@
     ],
     "works_count": 2
   },
+  "adrian cunningham": {
+    "institution_ids": [
+      "https://openalex.org/I1293226324"
+    ],
+    "works_count": 59
+  },
   "adrian de valois-franklin": {
     "institution_ids": [],
     "works_count": 5
@@ -4236,6 +4347,12 @@
       "https://openalex.org/I194028371"
     ],
     "works_count": 3
+  },
+  "adrian sanchez-freire": {
+    "institution_ids": [
+      "https://openalex.org/I169108374"
+    ],
+    "works_count": 2
   },
   "adrian schlosser": {
     "institution_ids": [
@@ -4381,6 +4498,12 @@
       "https://openalex.org/I2738502077"
     ],
     "works_count": 3
+  },
+  "adrien venot marco": {
+    "institution_ids": [
+      "https://openalex.org/I47508984"
+    ],
+    "works_count": 1
   },
   "adrienne deganutti": {
     "institution_ids": [
@@ -4881,6 +5004,10 @@
       "https://openalex.org/I66946132"
     ],
     "works_count": 153
+  },
+  "ahmad burak ercan": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "ahmad darkhalil": {
     "institution_ids": [
@@ -6000,6 +6127,10 @@
     ],
     "works_count": 1
   },
+  "akhilesh raja": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "akhlak mahmood": {
     "institution_ids": [
       "https://openalex.org/I130701444",
@@ -6111,6 +6242,10 @@
   "akira tatsuya shigemori": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "akira van de groenendaal": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "akira zhao": {
     "institution_ids": [
@@ -6503,6 +6638,10 @@
     ],
     "works_count": 6
   },
+  "alan buckser": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "alan chávez obregón": {
     "institution_ids": [],
     "works_count": 1
@@ -6654,6 +6793,10 @@
     ],
     "works_count": 20
   },
+  "alastair mackinlay": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "alastair t. gardiner": {
     "institution_ids": [
       "https://openalex.org/I7882870"
@@ -6774,6 +6917,14 @@
     ],
     "works_count": 1
   },
+  "albert meng": {
+    "institution_ids": [
+      "https://openalex.org/I91136226",
+      "https://openalex.org/I4210130547",
+      "https://openalex.org/I2801759359"
+    ],
+    "works_count": 376
+  },
   "albert moreno català": {
     "institution_ids": [
       "https://openalex.org/I9617848"
@@ -6785,6 +6936,12 @@
       "https://openalex.org/I4210116741"
     ],
     "works_count": 8
+  },
+  "albert podusenko": {
+    "institution_ids": [
+      "https://openalex.org/I83019370"
+    ],
+    "works_count": 18
   },
   "albert pumarola": {
     "institution_ids": [
@@ -6902,6 +7059,12 @@
       "https://openalex.org/I145847075"
     ],
     "works_count": 3
+  },
+  "alberto gonzalez-manzano": {
+    "institution_ids": [
+      "https://openalex.org/I80606768"
+    ],
+    "works_count": 1
   },
   "alberto krone-martins": {
     "institution_ids": [
@@ -7151,6 +7314,10 @@
     ],
     "works_count": 1
   },
+  "aldrich zhijun pan": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "aldry albuquerque": {
     "institution_ids": [],
     "works_count": 1
@@ -7394,6 +7561,10 @@
       "https://openalex.org/I111149068"
     ],
     "works_count": 3
+  },
+  "alejandro miguel illescas gimenez": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "alejandro moreno arcas": {
     "institution_ids": [
@@ -7688,6 +7859,12 @@
   "aleksei karaborchev": {
     "institution_ids": [
       "https://openalex.org/I107639228"
+    ],
+    "works_count": 2
+  },
+  "aleksei kobzev": {
+    "institution_ids": [
+      "https://openalex.org/I118501908"
     ],
     "works_count": 2
   },
@@ -8455,6 +8632,12 @@
     ],
     "works_count": 1
   },
+  "alex martinelli": {
+    "institution_ids": [
+      "https://openalex.org/I71267560"
+    ],
+    "works_count": 3
+  },
   "alex martí guiu": {
     "institution_ids": [
       "https://openalex.org/I35440088"
@@ -8588,6 +8771,12 @@
   "alex wolitzky": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "alex xi": {
+    "institution_ids": [
+      "https://openalex.org/I66946132"
+    ],
+    "works_count": 2
   },
   "alex yarmula": {
     "institution_ids": [],
@@ -8727,6 +8916,12 @@
   "alexander duyck": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "alexander e. patkowski": {
+    "institution_ids": [
+      "https://openalex.org/I4210142152"
+    ],
+    "works_count": 62
   },
   "alexander favela": {
     "institution_ids": [],
@@ -9050,6 +9245,14 @@
     ],
     "works_count": 1
   },
+  "alexander pfeffer": {
+    "institution_ids": [
+      "https://openalex.org/I12097938",
+      "https://openalex.org/I28792581",
+      "https://openalex.org/I5388228"
+    ],
+    "works_count": 2
+  },
   "alexander phillip graening": {
     "institution_ids": [],
     "works_count": 0
@@ -9135,6 +9338,12 @@
       "https://openalex.org/I153845743"
     ],
     "works_count": 6
+  },
+  "alexander skrypek": {
+    "institution_ids": [
+      "https://openalex.org/I78577930"
+    ],
+    "works_count": 1
   },
   "alexander slamen": {
     "institution_ids": [],
@@ -9686,7 +9895,17 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "alexandyr t card": {
+    "institution_ids": [
+      "https://openalex.org/I162714631"
+    ],
+    "works_count": 3
+  },
   "alexandyr t. card": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "alexei baideriakov": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -9697,6 +9916,13 @@
   "alexei lupanov": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "alexei tsygvintsev": {
+    "institution_ids": [
+      "https://openalex.org/I113428412",
+      "https://openalex.org/I4210160577"
+    ],
+    "works_count": 43
   },
   "alexei zacharov": {
     "institution_ids": [],
@@ -10697,6 +10923,10 @@
     "institution_ids": [],
     "works_count": 7
   },
+  "alina tomkevich": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "alina zaieva": {
     "institution_ids": [],
     "works_count": 1
@@ -11005,6 +11235,12 @@
       "https://openalex.org/I2699952"
     ],
     "works_count": 13
+  },
+  "allan v. c. quadros": {
+    "institution_ids": [
+      "https://openalex.org/I11874761"
+    ],
+    "works_count": 16
   },
   "allan vanzandt": {
     "institution_ids": [],
@@ -11714,6 +11950,10 @@
     ],
     "works_count": 3
   },
+  "amangeldina fariza zhandosovna": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "amani aifi": {
     "institution_ids": [],
     "works_count": 0
@@ -11737,6 +11977,12 @@
   "amanuel s. gebreyesus": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "amar amouri": {
+    "institution_ids": [
+      "https://openalex.org/I2613432"
+    ],
+    "works_count": 13
   },
   "amar pandya": {
     "institution_ids": [],
@@ -11964,6 +12210,10 @@
     ],
     "works_count": 2
   },
+  "amber eikenberry": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "amber he wei": {
     "institution_ids": [],
     "works_count": 0
@@ -12008,6 +12258,10 @@
       "https://openalex.org/I2802731016"
     ],
     "works_count": 5
+  },
+  "amdjed mokhtari": {
+    "institution_ids": [],
+    "works_count": 6
   },
   "amedeo giacovelli": {
     "institution_ids": [],
@@ -12091,6 +12345,10 @@
   "amelie sims": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "amena ranginwala": {
+    "institution_ids": [],
+    "works_count": 6
   },
   "ameneh tohidi": {
     "institution_ids": [
@@ -12614,6 +12872,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "amirmahdi zeighami": {
+    "institution_ids": [
+      "https://openalex.org/I133529467"
+    ],
+    "works_count": 1
+  },
   "amirmehdi sharifzad": {
     "institution_ids": [],
     "works_count": 0
@@ -12709,6 +12973,10 @@
       "https://openalex.org/I4401726839"
     ],
     "works_count": 13
+  },
+  "amit kumar acharya": {
+    "institution_ids": [],
+    "works_count": 3
   },
   "amit kumar sinhababu": {
     "institution_ids": [
@@ -13444,6 +13712,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "anand sisodiya": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "anand v bodas": {
     "institution_ids": [
       "https://openalex.org/I1343180700"
@@ -14011,6 +14283,10 @@
     ],
     "works_count": 15
   },
+  "anderson r. r. marins": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "anderson toler": {
     "institution_ids": [],
     "works_count": 0
@@ -14130,6 +14406,12 @@
   "andre jonasson": {
     "institution_ids": [],
     "works_count": 8
+  },
+  "andre l. f. cancado": {
+    "institution_ids": [
+      "https://openalex.org/I150729083"
+    ],
+    "works_count": 28
   },
   "andre luiz elias melo": {
     "institution_ids": [],
@@ -14833,6 +15115,10 @@
       "https://openalex.org/I63966007"
     ],
     "works_count": 2
+  },
+  "andres chandia flores": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "andres f. gomez-bastidas": {
     "institution_ids": [
@@ -15816,6 +16102,10 @@
       "https://openalex.org/I165932596"
     ],
     "works_count": 19
+  },
+  "aneesh ukidve": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "aneesh vyas": {
     "institution_ids": [
@@ -17367,6 +17657,12 @@
     ],
     "works_count": 3
   },
+  "annapurna banik": {
+    "institution_ids": [
+      "https://openalex.org/I59270414"
+    ],
+    "works_count": 4
+  },
   "anne baczko": {
     "institution_ids": [
       "https://openalex.org/I4210158571",
@@ -17834,6 +18130,10 @@
       "https://openalex.org/I20089843"
     ],
     "works_count": 42
+  },
+  "anthony iannuzzi": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "anthony j. greenberg": {
     "institution_ids": [
@@ -19778,6 +20078,10 @@
     ],
     "works_count": 1
   },
+  "arian urdu": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "ariana azarbal": {
     "institution_ids": [
       "https://openalex.org/I27804330",
@@ -20321,6 +20625,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "armando arciniega": {
+    "institution_ids": [
+      "https://openalex.org/I4210164711"
+    ],
+    "works_count": 17
+  },
   "armando gutierrez terradillos": {
     "institution_ids": [
       "https://openalex.org/I204337017"
@@ -20407,6 +20717,13 @@
     "works_count": 3
   },
   "arnau barrera": {
+    "institution_ids": [
+      "https://openalex.org/I4387153096",
+      "https://openalex.org/I71999127"
+    ],
+    "works_count": 1
+  },
+  "arnau barrera-roy": {
     "institution_ids": [
       "https://openalex.org/I4387153096",
       "https://openalex.org/I71999127"
@@ -20863,6 +21180,12 @@
     ],
     "works_count": 10
   },
+  "arsheya bazaz": {
+    "institution_ids": [
+      "https://openalex.org/I8778637"
+    ],
+    "works_count": 1
+  },
   "arshi niyaz": {
     "institution_ids": [],
     "works_count": 3
@@ -20954,6 +21277,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "artem khapilov": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "artem komarichev": {
     "institution_ids": [
       "https://openalex.org/I125989756"
@@ -20987,6 +21314,10 @@
       "https://openalex.org/I118501908"
     ],
     "works_count": 3
+  },
+  "artem merinov": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "artem mikhailin": {
     "institution_ids": [
@@ -21103,6 +21434,10 @@
       "https://openalex.org/I69295118"
     ],
     "works_count": 1
+  },
+  "artemiy tarazanov": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "arth tak": {
     "institution_ids": [
@@ -21344,6 +21679,10 @@
     "works_count": 4
   },
   "artur brandolff": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "artur ishmaev": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -21910,6 +22249,10 @@
   "ashesh bati": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "ashesh kaji": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "ashfaq ur rahman ifty": {
     "institution_ids": [],
@@ -22726,6 +23069,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "athena r. devashish": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "athira gopal": {
     "institution_ids": [],
     "works_count": 9
@@ -23146,6 +23493,13 @@
     ],
     "works_count": 5
   },
+  "aurel neic": {
+    "institution_ids": [
+      "https://openalex.org/I202276237",
+      "https://openalex.org/I183935753"
+    ],
+    "works_count": 126
+  },
   "aurel rascanu": {
     "institution_ids": [
       "https://openalex.org/I138164181",
@@ -23428,6 +23782,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "ava azarshab": {
+    "institution_ids": [
+      "https://openalex.org/I108192572"
+    ],
+    "works_count": 1
+  },
   "ava biasotti": {
     "institution_ids": [],
     "works_count": 0
@@ -23485,6 +23845,10 @@
   "avas banerjee": {
     "institution_ids": [],
     "works_count": 4
+  },
+  "avdhesh mishra": {
+    "institution_ids": [],
+    "works_count": 2
   },
   "avdhesh singh chouhan": {
     "institution_ids": [],
@@ -23833,6 +24197,10 @@
     "institution_ids": [],
     "works_count": 4
   },
+  "ayana kuroki": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "ayane gomi": {
     "institution_ids": [
       "https://openalex.org/I51504820"
@@ -24109,6 +24477,12 @@
     "institution_ids": [],
     "works_count": 3
   },
+  "aytac sekmen": {
+    "institution_ids": [
+      "https://openalex.org/I201799495"
+    ],
+    "works_count": 1
+  },
   "aytek erdil": {
     "institution_ids": [
       "https://openalex.org/I241749"
@@ -24126,6 +24500,12 @@
       "https://openalex.org/I126826664"
     ],
     "works_count": 1
+  },
+  "ayub nur": {
+    "institution_ids": [
+      "https://openalex.org/I165932596"
+    ],
+    "works_count": 4
   },
   "ayush baran sen": {
     "institution_ids": [
@@ -24284,6 +24664,10 @@
     "works_count": 4
   },
   "azhar akhmetova": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "azhar aulia saputrac": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -24617,6 +25001,10 @@
       "https://openalex.org/I53110688"
     ],
     "works_count": 77
+  },
+  "b. shanta caoshun zhang": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "b. t. cleveland": {
     "institution_ids": [
@@ -25347,6 +25735,12 @@
     ],
     "works_count": 28
   },
+  "bar ezra gafniel": {
+    "institution_ids": [
+      "https://openalex.org/I124227911"
+    ],
+    "works_count": 2
+  },
   "bar segura": {
     "institution_ids": [
       "https://openalex.org/I124227911"
@@ -25825,6 +26219,10 @@
     ],
     "works_count": 3
   },
+  "bassam nuseibeh": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "bassant elsisi": {
     "institution_ids": [],
     "works_count": 0
@@ -26260,6 +26658,10 @@
     ],
     "works_count": 1
   },
+  "bekezhanova aidana armankyzy": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "bekim berisha": {
     "institution_ids": [
       "https://openalex.org/I4210123353"
@@ -26690,6 +27092,10 @@
       "https://openalex.org/I78577930"
     ],
     "works_count": 29
+  },
+  "benedikt schink": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "benedikt t. arnold": {
     "institution_ids": [
@@ -27882,6 +28288,10 @@
     ],
     "works_count": 3
   },
+  "beverly jin": {
+    "institution_ids": [],
+    "works_count": 3
+  },
   "beyhan karakas": {
     "institution_ids": [
       "https://openalex.org/I43439940"
@@ -28056,6 +28466,10 @@
     "works_count": 1
   },
   "bhaveenthan kajanikanth": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "bhavesh chamaria": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -28275,6 +28689,10 @@
     ],
     "works_count": 10
   },
+  "bibo fei": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "bidhan pandey": {
     "institution_ids": [
       "https://openalex.org/I146416000",
@@ -28291,6 +28709,12 @@
   "biel escola-rodrigo": {
     "institution_ids": [],
     "works_count": 7
+  },
+  "bihao cui": {
+    "institution_ids": [
+      "https://openalex.org/I62916508"
+    ],
+    "works_count": 2
   },
   "bijan nemati": {
     "institution_ids": [
@@ -28970,6 +29394,10 @@
       "https://openalex.org/I1311099166",
       "https://openalex.org/I84653119"
     ],
+    "works_count": 2
+  },
+  "bishram acharya": {
+    "institution_ids": [],
     "works_count": 2
   },
   "bishwash kc": {
@@ -30224,6 +30652,10 @@
     ],
     "works_count": 12
   },
+  "brendon choi": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "brendon tao": {
     "institution_ids": [],
     "works_count": 0
@@ -30828,6 +31260,14 @@
     ],
     "works_count": 15
   },
+  "bruno celiz": {
+    "institution_ids": [
+      "https://openalex.org/I151201029",
+      "https://openalex.org/I166401450",
+      "https://openalex.org/I4210089990"
+    ],
+    "works_count": 5
+  },
   "bruno claudino": {
     "institution_ids": [
       "https://openalex.org/I184840846"
@@ -30969,6 +31409,10 @@
       "https://openalex.org/I149919469"
     ],
     "works_count": 1
+  },
+  "bryan pat hoskins": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "bryan pichucho": {
     "institution_ids": [
@@ -31446,6 +31890,10 @@
     ],
     "works_count": 697
   },
+  "c. codovini": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "c. courde": {
     "institution_ids": [
       "https://openalex.org/I1294671590",
@@ -31777,6 +32225,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "caedan burcham": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "cael magner": {
     "institution_ids": [
       "https://openalex.org/I95457486"
@@ -32039,6 +32491,10 @@
       "https://openalex.org/I161318765"
     ],
     "works_count": 19
+  },
+  "callie reid": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "callum berger": {
     "institution_ids": [
@@ -32314,6 +32770,10 @@
   "camryn abrahamson": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "camryn blum": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "can balioglu": {
     "institution_ids": [
@@ -32735,6 +33195,12 @@
       "https://openalex.org/I75027704"
     ],
     "works_count": 8
+  },
+  "carla lebreton": {
+    "institution_ids": [
+      "https://openalex.org/I4210155862"
+    ],
+    "works_count": 1
   },
   "carla monferrato": {
     "institution_ids": [],
@@ -33447,6 +33913,12 @@
     ],
     "works_count": 5
   },
+  "casey oware": {
+    "institution_ids": [
+      "https://openalex.org/I4210165276"
+    ],
+    "works_count": 2
+  },
   "casey perdue": {
     "institution_ids": [],
     "works_count": 2
@@ -33462,6 +33934,10 @@
       "https://openalex.org/I51556381"
     ],
     "works_count": 3
+  },
+  "casimir kaminski": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "caspar wasle": {
     "institution_ids": [
@@ -33915,9 +34391,23 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "cesar magen": {
+    "institution_ids": [
+      "https://openalex.org/I255234318",
+      "https://openalex.org/I4210132055",
+      "https://openalex.org/I134820265"
+    ],
+    "works_count": 375
+  },
   "cesar maximiliano colmonero martinez": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "cesar o. diaz": {
+    "institution_ids": [
+      "https://openalex.org/I4210113595"
+    ],
+    "works_count": 36
   },
   "cesar pichon": {
     "institution_ids": [
@@ -34000,6 +34490,10 @@
   "chad shi": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "chadi abi fadel": {
+    "institution_ids": [],
+    "works_count": 4
   },
   "chaebin jeong": {
     "institution_ids": [
@@ -34172,6 +34666,10 @@
     "works_count": 1
   },
   "challapalli sri sathya dileep": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "chamara vishwajith": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -34578,6 +35076,30 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "chao-chin cheng": {
+    "institution_ids": [
+      "https://openalex.org/I90610280",
+      "https://openalex.org/I111950717",
+      "https://openalex.org/I108688024",
+      "https://openalex.org/I4210136793",
+      "https://openalex.org/I91807558",
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210165038",
+      "https://openalex.org/I139024713",
+      "https://openalex.org/I139660479",
+      "https://openalex.org/I168719708",
+      "https://openalex.org/I183816158",
+      "https://openalex.org/I4405254952",
+      "https://openalex.org/I80947539",
+      "https://openalex.org/I82880672",
+      "https://openalex.org/I177725633",
+      "https://openalex.org/I20231570",
+      "https://openalex.org/I37796252",
+      "https://openalex.org/I4210088164"
+    ],
+    "works_count": 1489
+  },
   "chaochao lu": {
     "institution_ids": [
       "https://openalex.org/I4391012619"
@@ -34858,6 +35380,12 @@
       "https://openalex.org/I71792333"
     ],
     "works_count": 1
+  },
+  "charles riou": {
+    "institution_ids": [
+      "https://openalex.org/I4387154544"
+    ],
+    "works_count": 47
   },
   "charles santhosam lourdu raja": {
     "institution_ids": [],
@@ -35268,6 +35796,12 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "cheng danping": {
+    "institution_ids": [
+      "https://openalex.org/I1284762954"
+    ],
+    "works_count": 3
+  },
   "cheng huang yean": {
     "institution_ids": [
       "https://openalex.org/I87354575"
@@ -35666,6 +36200,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "cheuk fung lau": {
+    "institution_ids": [
+      "https://openalex.org/I40120149"
+    ],
+    "works_count": 4
+  },
   "chi gui": {
     "institution_ids": [
       "https://openalex.org/I52158045"
@@ -35767,11 +36307,21 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "chibueze elesulam peter": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "chibueze praise onyenweaku": {
     "institution_ids": [
       "https://openalex.org/I197610006"
     ],
     "works_count": 2
+  },
+  "chidambaram gs": {
+    "institution_ids": [
+      "https://openalex.org/I110675161"
+    ],
+    "works_count": 1
   },
   "chidike vincent": {
     "institution_ids": [
@@ -35782,6 +36332,10 @@
   "chidiogo joy agboeke": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "chief hsieh": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "chieh-yen lin": {
     "institution_ids": [
@@ -36444,6 +36998,14 @@
     ],
     "works_count": 44
   },
+  "chris madrid": {
+    "institution_ids": [
+      "https://openalex.org/I12315562",
+      "https://openalex.org/I1314696892",
+      "https://openalex.org/I200719446"
+    ],
+    "works_count": 1192
+  },
   "chris ngo": {
     "institution_ids": [
       "https://openalex.org/I1297288678"
@@ -36593,6 +37155,13 @@
       "https://openalex.org/I884043246"
     ],
     "works_count": 179
+  },
+  "christian camilo silva villamil": {
+    "institution_ids": [
+      "https://openalex.org/I3045169105",
+      "https://openalex.org/I141883831"
+    ],
+    "works_count": 7
   },
   "christian celidonio": {
     "institution_ids": [],
@@ -37087,6 +37656,12 @@
     ],
     "works_count": 13
   },
+  "christoph huttner": {
+    "institution_ids": [
+      "https://openalex.org/I4210166741"
+    ],
+    "works_count": 2
+  },
   "christoph johannes weber": {
     "institution_ids": [],
     "works_count": 0
@@ -37179,6 +37754,12 @@
       "https://openalex.org/I4387155786"
     ],
     "works_count": 26
+  },
+  "christophe kosinski": {
+    "institution_ids": [
+      "https://openalex.org/I4210106256"
+    ],
+    "works_count": 49
   },
   "christophe marabotto": {
     "institution_ids": [
@@ -37624,6 +38205,12 @@
     ],
     "works_count": 5
   },
+  "chuangqi ma": {
+    "institution_ids": [
+      "https://openalex.org/I189210763"
+    ],
+    "works_count": 1
+  },
   "chuangyu ding": {
     "institution_ids": [],
     "works_count": 0
@@ -37761,6 +38348,14 @@
       "https://openalex.org/I47519274"
     ],
     "works_count": 193
+  },
+  "chung-shien brian wang": {
+    "institution_ids": [
+      "https://openalex.org/I4210120115",
+      "https://openalex.org/I4210151956",
+      "https://openalex.org/I887968799"
+    ],
+    "works_count": 5
   },
   "chungi min": {
     "institution_ids": [],
@@ -37912,6 +38507,13 @@
       "https://openalex.org/I32597200"
     ],
     "works_count": 4
+  },
+  "cihan kezer": {
+    "institution_ids": [
+      "https://openalex.org/I4405290321",
+      "https://openalex.org/I62916508"
+    ],
+    "works_count": 1
   },
   "cihangir celal palaci": {
     "institution_ids": [],
@@ -38374,6 +38976,12 @@
     ],
     "works_count": 192
   },
+  "claudio reis rodrigues": {
+    "institution_ids": [
+      "https://openalex.org/I221977067"
+    ],
+    "works_count": 291
+  },
   "claudio salvatore arcidiacono": {
     "institution_ids": [
       "https://openalex.org/I51783024",
@@ -38699,6 +39307,10 @@
   "cohen dickey": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "cola huang": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "colbren fujimoto": {
     "institution_ids": [],
@@ -39417,6 +40029,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "corey lunsford": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "corina gurau": {
     "institution_ids": [
       "https://openalex.org/I40120149"
@@ -39572,6 +40188,10 @@
       "https://openalex.org/I97018004"
     ],
     "works_count": 22
+  },
+  "cosimo curri": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "cosimo marconcini": {
     "institution_ids": [
@@ -40153,6 +40773,10 @@
     ],
     "works_count": 7
   },
+  "d. a. kodmon": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "d. a. patsouras": {
     "institution_ids": [],
     "works_count": 0
@@ -40275,6 +40899,16 @@
       "https://openalex.org/I4391768237"
     ],
     "works_count": 73
+  },
+  "d. d. durdiev": {
+    "institution_ids": [
+      "https://openalex.org/I1302269238",
+      "https://openalex.org/I3131790217",
+      "https://openalex.org/I1313323035",
+      "https://openalex.org/I4210131691",
+      "https://openalex.org/I31512782"
+    ],
+    "works_count": 185
   },
   "d. d. kulagin": {
     "institution_ids": [
@@ -41263,6 +41897,13 @@
     ],
     "works_count": 53
   },
+  "dan-tao yang": {
+    "institution_ids": [
+      "https://openalex.org/I76130692",
+      "https://openalex.org/I4391767789"
+    ],
+    "works_count": 7
+  },
   "dana barras franco": {
     "institution_ids": [],
     "works_count": 1
@@ -41565,6 +42206,12 @@
       "https://openalex.org/I227486990"
     ],
     "works_count": 6
+  },
+  "daniel bonkowsky": {
+    "institution_ids": [
+      "https://openalex.org/I36258959"
+    ],
+    "works_count": 1
   },
   "daniel bruwel": {
     "institution_ids": [],
@@ -41954,6 +42601,10 @@
     "works_count": 5
   },
   "daniel kulinsky": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "daniel kyte-zable": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -42541,6 +43192,10 @@
     ],
     "works_count": 8
   },
+  "daniela jermacane": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "daniela jimenez-pano": {
     "institution_ids": [
       "https://openalex.org/I39824353"
@@ -42583,6 +43238,10 @@
     ],
     "works_count": 2
   },
+  "daniela stauber": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "daniela stornaioulo": {
     "institution_ids": [],
     "works_count": 0
@@ -42608,6 +43267,15 @@
   "daniele cocozza": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "daniele da silva f. medeiros": {
+    "institution_ids": [
+      "https://openalex.org/I80849659",
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210115570",
+      "https://openalex.org/I4391768066"
+    ],
+    "works_count": 9
   },
   "daniele hamm": {
     "institution_ids": [
@@ -42728,6 +43396,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "daniil kuptsov": {
+    "institution_ids": [
+      "https://openalex.org/I916559398"
+    ],
+    "works_count": 1
+  },
   "daniil li": {
     "institution_ids": [],
     "works_count": 0
@@ -42807,6 +43481,12 @@
   "daniil v. novokreshenov": {
     "institution_ids": [
       "https://openalex.org/I137211346"
+    ],
+    "works_count": 1
+  },
+  "daniil verbitskii": {
+    "institution_ids": [
+      "https://openalex.org/I21203515"
     ],
     "works_count": 1
   },
@@ -42904,6 +43584,12 @@
       "https://openalex.org/I68106152"
     ],
     "works_count": 3
+  },
+  "danilo numeroso": {
+    "institution_ids": [
+      "https://openalex.org/I108290504"
+    ],
+    "works_count": 12
   },
   "danilo r. a. de almeida": {
     "institution_ids": [
@@ -43060,6 +43746,12 @@
   "dante ratchev": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "danthai sukkumnoed": {
+    "institution_ids": [
+      "https://openalex.org/I187531555"
+    ],
+    "works_count": 1
   },
   "danut-valentin dinu": {
     "institution_ids": [
@@ -43261,6 +43953,10 @@
     ],
     "works_count": 14
   },
+  "daria t. harabor": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "daria terentieva": {
     "institution_ids": [
       "https://openalex.org/I4210101453"
@@ -43360,6 +44056,12 @@
     ],
     "works_count": 1
   },
+  "dario stein": {
+    "institution_ids": [
+      "https://openalex.org/I145872427"
+    ],
+    "works_count": 21
+  },
   "dario vetrano": {
     "institution_ids": [
       "https://openalex.org/I160013858",
@@ -43435,6 +44137,12 @@
       "https://openalex.org/I90965887"
     ],
     "works_count": 10
+  },
+  "darlene roebuck": {
+    "institution_ids": [
+      "https://openalex.org/I72816309"
+    ],
+    "works_count": 1
   },
   "darlin soto-vásquez": {
     "institution_ids": [
@@ -44143,6 +44851,10 @@
     ],
     "works_count": 347
   },
+  "david glushkov": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "david gonzalez-alvaro": {
     "institution_ids": [
       "https://openalex.org/I88060688"
@@ -44238,6 +44950,12 @@
   "david ka-wai yung": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "david kahdian": {
+    "institution_ids": [
+      "https://openalex.org/I161318765"
+    ],
+    "works_count": 1
   },
   "david kebo": {
     "institution_ids": [
@@ -44762,6 +45480,13 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "davide gorbani": {
+    "institution_ids": [
+      "https://openalex.org/I30771326",
+      "https://openalex.org/I28407311"
+    ],
+    "works_count": 6
+  },
   "davide graziano": {
     "institution_ids": [],
     "works_count": 2
@@ -45145,6 +45870,10 @@
     "works_count": 0
   },
   "deema alyahya": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "deen parak": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -46221,6 +46950,10 @@
     ],
     "works_count": 1
   },
+  "dexmal team": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "deyang luorong": {
     "institution_ids": [],
     "works_count": 0
@@ -46492,6 +47225,12 @@
     ],
     "works_count": 19
   },
+  "diana maria avram": {
+    "institution_ids": [
+      "https://openalex.org/I93860229"
+    ],
+    "works_count": 16
+  },
   "diana montezuma": {
     "institution_ids": [
       "https://openalex.org/I4210103180",
@@ -46637,6 +47376,10 @@
     ],
     "works_count": 91
   },
+  "dico angelo": {
+    "institution_ids": [],
+    "works_count": 7
+  },
   "didac gil-rams": {
     "institution_ids": [
       "https://openalex.org/I4210122226"
@@ -46742,6 +47485,12 @@
     ],
     "works_count": 3
   },
+  "diego espadero": {
+    "institution_ids": [
+      "https://openalex.org/I184999862"
+    ],
+    "works_count": 1
+  },
   "diego f. hernandez porras": {
     "institution_ids": [
       "https://openalex.org/I162096671"
@@ -46791,6 +47540,12 @@
       "https://openalex.org/I180910786"
     ],
     "works_count": 6
+  },
+  "diego jose batista": {
+    "institution_ids": [
+      "https://openalex.org/I221977067"
+    ],
+    "works_count": 291
   },
   "diego leandro urturi": {
     "institution_ids": [
@@ -47088,6 +47843,10 @@
     ],
     "works_count": 4
   },
+  "dima gretsky": {
+    "institution_ids": [],
+    "works_count": 11
+  },
   "dimana pramatarova": {
     "institution_ids": [
       "https://openalex.org/I97018004"
@@ -47099,6 +47858,10 @@
       "https://openalex.org/I219193219"
     ],
     "works_count": 10
+  },
+  "dimitar vagalinski": {
+    "institution_ids": [],
+    "works_count": 3
   },
   "dimiter kramer": {
     "institution_ids": [],
@@ -47663,6 +48426,12 @@
     ],
     "works_count": 1
   },
+  "divya sai sindhuja vankineni": {
+    "institution_ids": [
+      "https://openalex.org/I188538660"
+    ],
+    "works_count": 1
+  },
   "divyaansh mertia": {
     "institution_ids": [
       "https://openalex.org/I154549908"
@@ -47817,6 +48586,10 @@
     ],
     "works_count": 1
   },
+  "dmitrii korotaev": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "dmitrii krokhalev": {
     "institution_ids": [],
     "works_count": 1
@@ -47956,6 +48729,10 @@
       "https://openalex.org/I2799613118"
     ],
     "works_count": 20
+  },
+  "dmitry kharlapenko": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "dmitry matov": {
     "institution_ids": [],
@@ -48964,6 +49741,12 @@
     ],
     "works_count": 343
   },
+  "douglas a. bowman": {
+    "institution_ids": [
+      "https://openalex.org/I859038795"
+    ],
+    "works_count": 301
+  },
   "douglas bowie": {
     "institution_ids": [
       "https://openalex.org/I138006243"
@@ -49463,6 +50246,66 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "dung t. t. duong": {
+    "institution_ids": [
+      "https://openalex.org/I4405263268",
+      "https://openalex.org/I123565023",
+      "https://openalex.org/I4387155935",
+      "https://openalex.org/I4210148201",
+      "https://openalex.org/I23582244",
+      "https://openalex.org/I4210102522",
+      "https://openalex.org/I181727666",
+      "https://openalex.org/I177233841",
+      "https://openalex.org/I4210104442",
+      "https://openalex.org/I170238339",
+      "https://openalex.org/I4210109591",
+      "https://openalex.org/I138622004",
+      "https://openalex.org/I4387153637",
+      "https://openalex.org/I4387930302",
+      "https://openalex.org/I4405262989",
+      "https://openalex.org/I4405276934",
+      "https://openalex.org/I4405277059",
+      "https://openalex.org/I4403386521",
+      "https://openalex.org/I4210115718",
+      "https://openalex.org/I4387155442",
+      "https://openalex.org/I4405277108",
+      "https://openalex.org/I187855631",
+      "https://openalex.org/I189643551",
+      "https://openalex.org/I4210117309",
+      "https://openalex.org/I4210134588",
+      "https://openalex.org/I45756140",
+      "https://openalex.org/I47265099",
+      "https://openalex.org/I67868205",
+      "https://openalex.org/I228151691",
+      "https://openalex.org/I1315456113",
+      "https://openalex.org/I1285420085",
+      "https://openalex.org/I12912129",
+      "https://openalex.org/I182526193",
+      "https://openalex.org/I257903683",
+      "https://openalex.org/I2802508454",
+      "https://openalex.org/I3129215250",
+      "https://openalex.org/I3129492623",
+      "https://openalex.org/I4210093468",
+      "https://openalex.org/I4210120242",
+      "https://openalex.org/I4210124651",
+      "https://openalex.org/I4210126982",
+      "https://openalex.org/I4210152634",
+      "https://openalex.org/I4210157573",
+      "https://openalex.org/I4210157643",
+      "https://openalex.org/I4387154701",
+      "https://openalex.org/I4391767725",
+      "https://openalex.org/I4405264089",
+      "https://openalex.org/I4405266294",
+      "https://openalex.org/I4405267218",
+      "https://openalex.org/I4405277133",
+      "https://openalex.org/I4405278169",
+      "https://openalex.org/I4405278218",
+      "https://openalex.org/I4405278265",
+      "https://openalex.org/I4405278301",
+      "https://openalex.org/I49382586"
+    ],
+    "works_count": 153
+  },
   "dung vo": {
     "institution_ids": [
       "https://openalex.org/I148261361"
@@ -49512,6 +50355,10 @@
     ],
     "works_count": 2
   },
+  "duoyao xu": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "duoyin li": {
     "institution_ids": [
       "https://openalex.org/I75689368"
@@ -49537,6 +50384,10 @@
   "durga sandeep saluru": {
     "institution_ids": [],
     "works_count": 3
+  },
+  "durga sankari s": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "durga sankari s.": {
     "institution_ids": [],
@@ -51034,6 +51885,22 @@
     "institution_ids": [],
     "works_count": 4
   },
+  "edward j. vigmond": {
+    "institution_ids": [
+      "https://openalex.org/I15057530",
+      "https://openalex.org/I4210086115",
+      "https://openalex.org/I4210166017",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I4210160189",
+      "https://openalex.org/I4210153807",
+      "https://openalex.org/I154526488",
+      "https://openalex.org/I3018323443",
+      "https://openalex.org/I4210120975",
+      "https://openalex.org/I4405256745",
+      "https://openalex.org/I4210133833"
+    ],
+    "works_count": 426
+  },
   "edward james young": {
     "institution_ids": [
       "https://openalex.org/I146655781",
@@ -51209,6 +52076,10 @@
   "efren aragon-perez": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "efstathia natalia rektsini": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "efstathios konstantinos chrontsios garitsis": {
     "institution_ids": [
@@ -51404,6 +52275,12 @@
       "https://openalex.org/I4210144876"
     ],
     "works_count": 848
+  },
+  "ehsan shaafi": {
+    "institution_ids": [
+      "https://openalex.org/I133529467"
+    ],
+    "works_count": 1
   },
   "ehsaneddin asgary": {
     "institution_ids": [
@@ -51623,6 +52500,12 @@
   "ekene achebe": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "ekhi azurmendi": {
+    "institution_ids": [
+      "https://openalex.org/I169108374"
+    ],
+    "works_count": 10
   },
   "ekin arikok": {
     "institution_ids": [],
@@ -51891,6 +52774,12 @@
       "https://openalex.org/I173112312"
     ],
     "works_count": 18
+  },
+  "elena roitberg": {
+    "institution_ids": [
+      "https://openalex.org/I174306211"
+    ],
+    "works_count": 17
   },
   "elena simoes": {
     "institution_ids": [
@@ -52191,6 +53080,18 @@
   "elias judin": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "elias kolleck": {
+    "institution_ids": [
+      "https://openalex.org/I35440088"
+    ],
+    "works_count": 1
+  },
+  "elias mende": {
+    "institution_ids": [
+      "https://openalex.org/I22465464"
+    ],
+    "works_count": 1
   },
   "elias naske": {
     "institution_ids": [
@@ -52836,6 +53737,10 @@
     ],
     "works_count": 48
   },
+  "elliot slusky": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "elliot vincent": {
     "institution_ids": [
       "https://openalex.org/I241749"
@@ -52952,6 +53857,12 @@
       "https://openalex.org/I865915315"
     ],
     "works_count": 13
+  },
+  "elmira ahmadinedamani": {
+    "institution_ids": [
+      "https://openalex.org/I115475287"
+    ],
+    "works_count": 3
   },
   "elmurat nigmatov": {
     "institution_ids": [],
@@ -53110,6 +54021,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "emaan heidari": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "emad el-haraty": {
     "institution_ids": [],
     "works_count": 1
@@ -53203,6 +54118,10 @@
       "https://openalex.org/I861853513"
     ],
     "works_count": 4
+  },
+  "emanuele n. spadaro": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "emanuele pavia": {
     "institution_ids": [
@@ -53317,6 +54236,10 @@
     ],
     "works_count": 5
   },
+  "emil f. awad": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "emil jørgensen njor": {
     "institution_ids": [],
     "works_count": 0
@@ -53421,6 +54344,12 @@
       "https://openalex.org/I193181351"
     ],
     "works_count": 3
+  },
+  "emiliano sequeira": {
+    "institution_ids": [
+      "https://openalex.org/I180910786"
+    ],
+    "works_count": 9
   },
   "emiliano tixi": {
     "institution_ids": [
@@ -53980,6 +54909,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "enbo shao": {
+    "institution_ids": [
+      "https://openalex.org/I4405256200"
+    ],
+    "works_count": 1
+  },
   "ender enes tan": {
     "institution_ids": [
       "https://openalex.org/I201799495"
@@ -54321,6 +55256,12 @@
     ],
     "works_count": 2
   },
+  "enzo vega": {
+    "institution_ids": [
+      "https://openalex.org/I184999862"
+    ],
+    "works_count": 2
+  },
   "eoghan o'keefe": {
     "institution_ids": [],
     "works_count": 0
@@ -54447,6 +55388,12 @@
       "https://openalex.org/I157773358"
     ],
     "works_count": 1
+  },
+  "erdem atak": {
+    "institution_ids": [
+      "https://openalex.org/I67581229"
+    ],
+    "works_count": 28
   },
   "erdem kemik": {
     "institution_ids": [],
@@ -54722,6 +55669,12 @@
   "eric minjun kim": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "eric nuertey coleman": {
+    "institution_ids": [
+      "https://openalex.org/I108290504"
+    ],
+    "works_count": 53
   },
   "eric onyame": {
     "institution_ids": [
@@ -55778,6 +56731,16 @@
     ],
     "works_count": 2
   },
+  "etienne vaillancourt": {
+    "institution_ids": [
+      "https://openalex.org/I45683168"
+    ],
+    "works_count": 1
+  },
+  "etienne walther": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "etiennette auffray": {
     "institution_ids": [
       "https://openalex.org/I67311998"
@@ -55825,6 +56788,10 @@
       "https://openalex.org/I2799905109"
     ],
     "works_count": 65
+  },
+  "eugene gilburg": {
+    "institution_ids": [],
+    "works_count": 5
   },
   "eugene golikov": {
     "institution_ids": [
@@ -56238,6 +57205,10 @@
     ],
     "works_count": 2
   },
+  "evander nana bosomefi eghan": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "evangelene stanley": {
     "institution_ids": [
       "https://openalex.org/I4210107735"
@@ -56369,6 +57340,10 @@
       "https://openalex.org/I118501908"
     ],
     "works_count": 1
+  },
+  "evgeny kolosov": {
+    "institution_ids": [],
+    "works_count": 3
   },
   "evgeny koshkin": {
     "institution_ids": [
@@ -57304,6 +58279,15 @@
     ],
     "works_count": 93
   },
+  "fabio donati": {
+    "institution_ids": [
+      "https://openalex.org/I138925566",
+      "https://openalex.org/I4210104335",
+      "https://openalex.org/I5124864",
+      "https://openalex.org/I4210110465"
+    ],
+    "works_count": 81
+  },
   "fabio hubel": {
     "institution_ids": [
       "https://openalex.org/I4210127875",
@@ -57858,6 +58842,10 @@
   "fangqing teng": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "fangqing wan": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "fangrui quan": {
     "institution_ids": [
@@ -59312,6 +60300,10 @@
     ],
     "works_count": 580
   },
+  "felipe ofugi hara": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "felipe pamboukian": {
     "institution_ids": [
       "https://openalex.org/I4405263078"
@@ -59668,6 +60660,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "fenghang guo": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "fengji jing": {
     "institution_ids": [],
     "works_count": 0
@@ -59923,6 +60919,12 @@
       "https://openalex.org/I5429594"
     ],
     "works_count": 3
+  },
+  "fernando edelstein": {
+    "institution_ids": [
+      "https://openalex.org/I135140700"
+    ],
+    "works_count": 1
   },
   "fernando f. migone": {
     "institution_ids": [
@@ -60202,6 +61204,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "filippo a. pretolani": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "filippo calavaro": {
     "institution_ids": [],
     "works_count": 0
@@ -60245,6 +61251,12 @@
       "https://openalex.org/I93860229"
     ],
     "works_count": 28
+  },
+  "filippo luca ferretti": {
+    "institution_ids": [
+      "https://openalex.org/I28407311"
+    ],
+    "works_count": 2
   },
   "filippo marri": {
     "institution_ids": [
@@ -60307,6 +61319,10 @@
     "works_count": 2
   },
   "finn boyer": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "finn chen": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -60549,6 +61565,12 @@
     ],
     "works_count": 4
   },
+  "floran kacaku": {
+    "institution_ids": [
+      "https://openalex.org/I45438204"
+    ],
+    "works_count": 3
+  },
   "florence clerc": {
     "institution_ids": [
       "https://openalex.org/I181647926",
@@ -60642,6 +61664,10 @@
     "works_count": 29
   },
   "florian fleckner": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "florian fuchs joakim bergdahl": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -61101,6 +62127,12 @@
     ],
     "works_count": 52
   },
+  "francesc gonzalez": {
+    "institution_ids": [
+      "https://openalex.org/I4210152826"
+    ],
+    "works_count": 154
+  },
   "francesc pedret": {
     "institution_ids": [
       "https://openalex.org/I9617848"
@@ -61378,6 +62410,12 @@
     ],
     "works_count": 7
   },
+  "francesco maria de collibus": {
+    "institution_ids": [
+      "https://openalex.org/I202697423"
+    ],
+    "works_count": 13
+  },
   "francesco maria guadagnuolo": {
     "institution_ids": [
       "https://openalex.org/I4405266748",
@@ -61460,6 +62498,12 @@
     ],
     "works_count": 499
   },
+  "francesco sheiban": {
+    "institution_ids": [
+      "https://openalex.org/I93860229"
+    ],
+    "works_count": 13
+  },
   "francesco teodori": {
     "institution_ids": [
       "https://openalex.org/I861853513"
@@ -61518,6 +62562,10 @@
       "https://openalex.org/I143302722"
     ],
     "works_count": 22
+  },
+  "francis liang": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "francis mccabe": {
     "institution_ids": [
@@ -62134,6 +63182,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "freddy tshibumbula kamba": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "frederic andriantseheno rakoto": {
     "institution_ids": [],
     "works_count": 0
@@ -62527,6 +63579,10 @@
     ],
     "works_count": 3
   },
+  "fuhuai liang": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "fulvia lima": {
     "institution_ids": [
       "https://openalex.org/I25112270"
@@ -62583,9 +63639,19 @@
     ],
     "works_count": 49
   },
+  "fun ken zhu": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "funda tan çalık": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "fuquan gan": {
+    "institution_ids": [
+      "https://openalex.org/I90610280"
+    ],
+    "works_count": 2
   },
   "furkan bagci": {
     "institution_ids": [
@@ -62728,6 +63794,15 @@
       "https://openalex.org/I888729015"
     ],
     "works_count": 5
+  },
+  "g. anglada-escude": {
+    "institution_ids": [
+      "https://openalex.org/I132487946",
+      "https://openalex.org/I4210092024",
+      "https://openalex.org/I134820265",
+      "https://openalex.org/I9617848"
+    ],
+    "works_count": 423
   },
   "g. anglada-escudé": {
     "institution_ids": [
@@ -63114,6 +64189,10 @@
     ],
     "works_count": 18
   },
+  "g. toupalas": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "g. v. carvalho": {
     "institution_ids": [
       "https://openalex.org/I76903346"
@@ -63213,6 +64292,12 @@
     ],
     "works_count": 2
   },
+  "gabriel araya": {
+    "institution_ids": [
+      "https://openalex.org/I221450849"
+    ],
+    "works_count": 32
+  },
   "gabriel azpitarte": {
     "institution_ids": [
       "https://openalex.org/I136199984"
@@ -63307,6 +64392,12 @@
   "gabriel esteban quinones morales": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "gabriel fernandes carvalho": {
+    "institution_ids": [
+      "https://openalex.org/I17974374"
+    ],
+    "works_count": 4
   },
   "gabriel ferns": {
     "institution_ids": [
@@ -64116,6 +65207,14 @@
     ],
     "works_count": 19
   },
+  "ganesh c. paul": {
+    "institution_ids": [
+      "https://openalex.org/I94509681",
+      "https://openalex.org/I200207707",
+      "https://openalex.org/I163389970"
+    ],
+    "works_count": 13
+  },
   "ganesh jawahar": {
     "institution_ids": [
       "https://openalex.org/I141945490",
@@ -64289,6 +65388,10 @@
       "https://openalex.org/I4210114974"
     ],
     "works_count": 14
+  },
+  "gari chua": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "garik livingston": {
     "institution_ids": [],
@@ -64774,6 +65877,10 @@
     ],
     "works_count": 10
   },
+  "gavin tincher": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "gavriel habib": {
     "institution_ids": [
       "https://openalex.org/I16391192"
@@ -65074,6 +66181,10 @@
     "works_count": 18
   },
   "genming cui": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "genmo team": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -65657,6 +66768,10 @@
     ],
     "works_count": 20
   },
+  "georgios kryptos chalkias": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "georgios levantinos": {
     "institution_ids": [
       "https://openalex.org/I32762134"
@@ -66127,6 +67242,10 @@
     ],
     "works_count": 67
   },
+  "ghulam hussain jianbo zhang": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "ghulam murtazab": {
     "institution_ids": [],
     "works_count": 1
@@ -66180,6 +67299,12 @@
   },
   "gia jung": {
     "institution_ids": [],
+    "works_count": 1
+  },
+  "gia nam vu": {
+    "institution_ids": [
+      "https://openalex.org/I94518387"
+    ],
     "works_count": 1
   },
   "gia thinh pham": {
@@ -66339,6 +67464,12 @@
   "giancarlo vercellino": {
     "institution_ids": [],
     "works_count": 20
+  },
+  "gianfranco doretto": {
+    "institution_ids": [
+      "https://openalex.org/I223532165"
+    ],
+    "works_count": 143
   },
   "gianfranco dumoulin bertucci": {
     "institution_ids": [],
@@ -67064,6 +68195,10 @@
     ],
     "works_count": 16
   },
+  "girish sunkadakatte chandrappa": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "girisha de silva": {
     "institution_ids": [
       "https://openalex.org/I4210153776"
@@ -67379,6 +68514,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "gjorgi kostadinovski": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "gladys jara-schulz": {
     "institution_ids": [
       "https://openalex.org/I114112103",
@@ -67403,6 +68542,14 @@
       "https://openalex.org/I4387155162"
     ],
     "works_count": 4
+  },
+  "gleb knyshev": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "gleb naumkin": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "gleb zarin": {
     "institution_ids": [],
@@ -67440,6 +68587,10 @@
     ],
     "works_count": 1
   },
+  "gloria f. bryant": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "gloria garcía cuenco": {
     "institution_ids": [
       "https://openalex.org/I15057530",
@@ -67449,6 +68600,12 @@
   },
   "gloria hwoang": {
     "institution_ids": [],
+    "works_count": 1
+  },
+  "gloria isedu": {
+    "institution_ids": [
+      "https://openalex.org/I4405259976"
+    ],
     "works_count": 1
   },
   "gloria isotton": {
@@ -67726,6 +68883,16 @@
       "https://openalex.org/I64189192"
     ],
     "works_count": 1
+  },
+  "gopesh kumar gupta": {
+    "institution_ids": [
+      "https://openalex.org/I59270414"
+    ],
+    "works_count": 1
+  },
+  "gopi balasingam": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "gopika praveen": {
     "institution_ids": [],
@@ -68523,6 +69690,10 @@
     ],
     "works_count": 2
   },
+  "guancen li": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "guanchen chu": {
     "institution_ids": [],
     "works_count": 0
@@ -68820,6 +69991,12 @@
       "https://openalex.org/I67900169"
     ],
     "works_count": 4
+  },
+  "guilherme b. lemos": {
+    "institution_ids": [
+      "https://openalex.org/I33501960"
+    ],
+    "works_count": 74
   },
   "guilherme dallmann lima": {
     "institution_ids": [
@@ -69227,6 +70404,10 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "guna sai chintada": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "gunanidhi ramakrishnan": {
     "institution_ids": [],
     "works_count": 0
@@ -69340,6 +70521,10 @@
     "works_count": 17
   },
   "guocheng dai (sichuan normal university)": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "guofang lyu": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -69509,6 +70694,10 @@
     "institution_ids": [
       "https://openalex.org/I74973139"
     ],
+    "works_count": 1
+  },
+  "gurucharan p": {
+    "institution_ids": [],
     "works_count": 1
   },
   "gurunathan angusamy": {
@@ -69684,6 +70873,10 @@
     ],
     "works_count": 1
   },
+  "guy haimovitz": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "guy harrop": {
     "institution_ids": [
       "https://openalex.org/I84884186"
@@ -69808,6 +71001,13 @@
   "gyandeep chetia": {
     "institution_ids": [
       "https://openalex.org/I68891433"
+    ],
+    "works_count": 1
+  },
+  "gyeonghyun cho": {
+    "institution_ids": [
+      "https://openalex.org/I193775966",
+      "https://openalex.org/I4405260051"
     ],
     "works_count": 1
   },
@@ -70268,6 +71468,10 @@
     "works_count": 4
   },
   "hadi al aithan": {
+    "institution_ids": [],
+    "works_count": 1
+  },
+  "hadi alsibassi": {
     "institution_ids": [],
     "works_count": 1
   },
@@ -71035,6 +72239,12 @@
     ],
     "works_count": 1
   },
+  "haiyi qiu": {
+    "institution_ids": [
+      "https://openalex.org/I76130692"
+    ],
+    "works_count": 10
+  },
   "haizen cho": {
     "institution_ids": [],
     "works_count": 0
@@ -71759,6 +72969,12 @@
     ],
     "works_count": 1
   },
+  "hamid attar": {
+    "institution_ids": [
+      "https://openalex.org/I47508984"
+    ],
+    "works_count": 16
+  },
   "hamid r. karbasian": {
     "institution_ids": [
       "https://openalex.org/I178169726",
@@ -71853,6 +73069,10 @@
   "hamudi naanaa": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "hamza bchir": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "hamza el mamry": {
     "institution_ids": [
@@ -72740,6 +73960,10 @@
       "https://openalex.org/I1325886976"
     ],
     "works_count": 5
+  },
+  "hanyang ding": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "hanyao li": {
     "institution_ids": [
@@ -73704,6 +74928,10 @@
     ],
     "works_count": 26
   },
+  "harris shikapande": {
+    "institution_ids": [],
+    "works_count": 3
+  },
   "harris sop nkuiate": {
     "institution_ids": [
       "https://openalex.org/I23923803"
@@ -74056,6 +75284,12 @@
     ],
     "works_count": 26
   },
+  "harukana maeda": {
+    "institution_ids": [
+      "https://openalex.org/I171494771"
+    ],
+    "works_count": 1
+  },
   "haruki oyama": {
     "institution_ids": [],
     "works_count": 0
@@ -74181,8 +75415,18 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "hashsmash research collective": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "hasindhi h. lokuge": {
     "institution_ids": [],
+    "works_count": 1
+  },
+  "hasini jasthi": {
+    "institution_ids": [
+      "https://openalex.org/I188017875"
+    ],
     "works_count": 1
   },
   "hasitha geekiyanage": {
@@ -74863,6 +76107,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "heling rui": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "helio m. gil": {
     "institution_ids": [
       "https://openalex.org/I183935753",
@@ -74927,6 +76175,10 @@
     "works_count": 0
   },
   "hem raj dadral najam ul hasan": {
+    "institution_ids": [],
+    "works_count": 1
+  },
+  "hemant kumar b k": {
     "institution_ids": [],
     "works_count": 1
   },
@@ -75059,6 +76311,10 @@
       "https://openalex.org/I87445476"
     ],
     "works_count": 1
+  },
+  "hengke chen": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "hengquan huang": {
     "institution_ids": [
@@ -75237,6 +76493,10 @@
       "https://openalex.org/I196349391"
     ],
     "works_count": 20
+  },
+  "henock mwanza lubukayi": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "henri doerks": {
     "institution_ids": [
@@ -75427,6 +76687,12 @@
   "henry hiscocks": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "henry howard-jenkins": {
+    "institution_ids": [
+      "https://openalex.org/I4210114444"
+    ],
+    "works_count": 19
   },
   "henry kenlay": {
     "institution_ids": [
@@ -76100,6 +77366,12 @@
     ],
     "works_count": 65
   },
+  "hiroaki kakuma": {
+    "institution_ids": [
+      "https://openalex.org/I60134161"
+    ],
+    "works_count": 6
+  },
   "hirokazu matsuyama": {
     "institution_ids": [
       "https://openalex.org/I4210134700"
@@ -76418,6 +77690,10 @@
       "https://openalex.org/I157358134"
     ],
     "works_count": 1
+  },
+  "hoang-thien-nga nguyen": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "hoaran sun": {
     "institution_ids": [],
@@ -76930,6 +78206,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "hongquan lyu": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "hongri tian": {
     "institution_ids": [
       "https://openalex.org/I4405261251"
@@ -76941,6 +78221,12 @@
       "https://openalex.org/I157485424"
     ],
     "works_count": 8
+  },
+  "hongru hua": {
+    "institution_ids": [
+      "https://openalex.org/I168337820"
+    ],
+    "works_count": 11
   },
   "hongru wang": {
     "institution_ids": [
@@ -77147,11 +78433,23 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "horacio leyva": {
+    "institution_ids": [
+      "https://openalex.org/I4061448"
+    ],
+    "works_count": 21
+  },
   "horatio q. x wong": {
     "institution_ids": [
       "https://openalex.org/I190082696"
     ],
     "works_count": 5
+  },
+  "horea moldovan": {
+    "institution_ids": [
+      "https://openalex.org/I158333966"
+    ],
+    "works_count": 3
   },
   "horea-alexandru caramizaru": {
     "institution_ids": [
@@ -77218,6 +78516,12 @@
       "https://openalex.org/I4210131673"
     ],
     "works_count": 27
+  },
+  "hossein moghim": {
+    "institution_ids": [
+      "https://openalex.org/I133529467"
+    ],
+    "works_count": 1
   },
   "hossein nick zinat matin": {
     "institution_ids": [
@@ -77371,6 +78675,10 @@
   "hriday meka": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "hrishabh bhowmik": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "hrishi sunder": {
     "institution_ids": [],
@@ -77568,6 +78876,12 @@
       "https://openalex.org/I33374188"
     ],
     "works_count": 2
+  },
+  "hsuan-yu shih": {
+    "institution_ids": [
+      "https://openalex.org/I4210091812"
+    ],
+    "works_count": 25
   },
   "hsueh-ti derek liu": {
     "institution_ids": [
@@ -78155,6 +79469,10 @@
     ],
     "works_count": 48
   },
+  "hugo lopes aand herve paulino": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "hugo m. martin": {
     "institution_ids": [
       "https://openalex.org/I1850255",
@@ -78447,6 +79765,10 @@
     ],
     "works_count": 4
   },
+  "hunar pasricha": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "hung gia pham": {
     "institution_ids": [
       "https://openalex.org/I177877127"
@@ -78464,6 +79786,62 @@
       "https://openalex.org/I25846049"
     ],
     "works_count": 8
+  },
+  "hung-han wu": {
+    "institution_ids": [
+      "https://openalex.org/I99065089",
+      "https://openalex.org/I153473198",
+      "https://openalex.org/I170215575",
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I5023651",
+      "https://openalex.org/I881766915",
+      "https://openalex.org/I172675005",
+      "https://openalex.org/I200769079",
+      "https://openalex.org/I4405256866",
+      "https://openalex.org/I139759216",
+      "https://openalex.org/I109173049",
+      "https://openalex.org/I116953780",
+      "https://openalex.org/I1174212",
+      "https://openalex.org/I126520041",
+      "https://openalex.org/I139660479",
+      "https://openalex.org/I143868143",
+      "https://openalex.org/I1456306",
+      "https://openalex.org/I149594827",
+      "https://openalex.org/I150229711",
+      "https://openalex.org/I156087764",
+      "https://openalex.org/I162868743",
+      "https://openalex.org/I165932596",
+      "https://openalex.org/I177739611",
+      "https://openalex.org/I183974707",
+      "https://openalex.org/I192455969",
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I24185976",
+      "https://openalex.org/I4210127509",
+      "https://openalex.org/I4210129459",
+      "https://openalex.org/I4210138186",
+      "https://openalex.org/I4210160019",
+      "https://openalex.org/I4210164802",
+      "https://openalex.org/I4210165038",
+      "https://openalex.org/I4387152797",
+      "https://openalex.org/I4391012619",
+      "https://openalex.org/I4394709157",
+      "https://openalex.org/I4401726856",
+      "https://openalex.org/I4401726934",
+      "https://openalex.org/I4401726980",
+      "https://openalex.org/I4405259049",
+      "https://openalex.org/I4405261251",
+      "https://openalex.org/I4405281475",
+      "https://openalex.org/I4405289425",
+      "https://openalex.org/I47720641",
+      "https://openalex.org/I71920554",
+      "https://openalex.org/I75900474",
+      "https://openalex.org/I76130692",
+      "https://openalex.org/I82880672",
+      "https://openalex.org/I889458895",
+      "https://openalex.org/I98251732",
+      "https://openalex.org/I99464096"
+    ],
+    "works_count": 91
   },
   "hung-yu tseng": {
     "institution_ids": [
@@ -78515,6 +79893,14 @@
       "https://openalex.org/I1290206253"
     ],
     "works_count": 1
+  },
+  "huohao zhang": {
+    "institution_ids": [
+      "https://openalex.org/I157773358",
+      "https://openalex.org/I126520041",
+      "https://openalex.org/I4210165038"
+    ],
+    "works_count": 41
   },
   "huqing shen": {
     "institution_ids": [],
@@ -79344,6 +80730,12 @@
     ],
     "works_count": 2
   },
+  "ian henriques": {
+    "institution_ids": [
+      "https://openalex.org/I20089843"
+    ],
+    "works_count": 1
+  },
   "ian jordy lopez diaz": {
     "institution_ids": [],
     "works_count": 0
@@ -79525,6 +80917,12 @@
       "https://openalex.org/I92446798"
     ],
     "works_count": 18
+  },
+  "ibrahim kirat": {
+    "institution_ids": [
+      "https://openalex.org/I48912391"
+    ],
+    "works_count": 17
   },
   "ibrahim najmuddin": {
     "institution_ids": [
@@ -79826,6 +81224,15 @@
       "https://openalex.org/I126596746"
     ],
     "works_count": 2
+  },
+  "ignacy w. chrzanowski": {
+    "institution_ids": [
+      "https://openalex.org/I4210086947",
+      "https://openalex.org/I4405293499",
+      "https://openalex.org/I59411706",
+      "https://openalex.org/I99542240"
+    ],
+    "works_count": 1
   },
   "ignasi guillen-mola": {
     "institution_ids": [
@@ -80423,6 +81830,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "ilya rogatov": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "ilya shiringovskiy": {
     "institution_ids": [
       "https://openalex.org/I172901346"
@@ -80463,6 +81874,12 @@
   "ilya zaychuk": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "ilyas dawoodjee": {
+    "institution_ids": [
+      "https://openalex.org/I46247651"
+    ],
+    "works_count": 6
   },
   "ilyas oulkadda": {
     "institution_ids": [],
@@ -80614,6 +82031,10 @@
     ],
     "works_count": 4
   },
+  "imrane zaakour": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "imène goumiri": {
     "institution_ids": [
       "https://openalex.org/I1282311441"
@@ -80637,6 +82058,12 @@
       "https://openalex.org/I100930933"
     ],
     "works_count": 215
+  },
+  "inaesh joshi": {
+    "institution_ids": [
+      "https://openalex.org/I98358874"
+    ],
+    "works_count": 1
   },
   "inajara endl": {
     "institution_ids": [],
@@ -80722,11 +82149,19 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "infynai kanon team": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "ing-haw cheng": {
     "institution_ids": [
       "https://openalex.org/I185261750"
     ],
     "works_count": 34
+  },
+  "inga nellina": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "inge hermsen": {
     "institution_ids": [
@@ -81320,6 +82755,12 @@
     ],
     "works_count": 62
   },
+  "irina l. sotskova": {
+    "institution_ids": [
+      "https://openalex.org/I45571689"
+    ],
+    "works_count": 3
+  },
   "irina lialikova": {
     "institution_ids": [],
     "works_count": 1
@@ -81798,6 +83239,10 @@
     ],
     "works_count": 1
   },
+  "isak olav sjøberg": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "isak wernroth": {
     "institution_ids": [
       "https://openalex.org/I102134673"
@@ -82023,6 +83468,10 @@
     ],
     "works_count": 1
   },
+  "isidro nieto banos": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "isiri amani withanawasam": {
     "institution_ids": [
       "https://openalex.org/I195740183"
@@ -82139,6 +83588,12 @@
   "issa nakatsuka": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "issac chen": {
+    "institution_ids": [
+      "https://openalex.org/I81020160"
+    ],
+    "works_count": 4
   },
   "issac liu": {
     "institution_ids": [
@@ -82452,6 +83907,10 @@
       "https://openalex.org/I51601045"
     ],
     "works_count": 129
+  },
+  "ivan gnilomedov": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "ivan grasimov": {
     "institution_ids": [],
@@ -83210,6 +84669,12 @@
       "https://openalex.org/I103531236"
     ],
     "works_count": 30
+  },
+  "j. elliot casal": {
+    "institution_ids": [
+      "https://openalex.org/I94658018"
+    ],
+    "works_count": 1
   },
   "j. enrique h. ramirez": {
     "institution_ids": [
@@ -84407,6 +85872,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "jacque wernicke": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "jacqueline stetson": {
     "institution_ids": [],
     "works_count": 2
@@ -84514,6 +85983,12 @@
       "https://openalex.org/I125749732"
     ],
     "works_count": 2
+  },
+  "jaderick p. pabico": {
+    "institution_ids": [
+      "https://openalex.org/I120108168"
+    ],
+    "works_count": 59
   },
   "jae jin bang": {
     "institution_ids": [
@@ -84855,6 +86330,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "jaise johnson": {
+    "institution_ids": [
+      "https://openalex.org/I59270414"
+    ],
+    "works_count": 1
+  },
   "jaisidh singh": {
     "institution_ids": [
       "https://openalex.org/I4405263145"
@@ -85031,6 +86512,12 @@
       "https://openalex.org/I34942010"
     ],
     "works_count": 1
+  },
+  "jakipov murat": {
+    "institution_ids": [
+      "https://openalex.org/I60559429"
+    ],
+    "works_count": 8
   },
   "jakob buhmann": {
     "institution_ids": [
@@ -85732,6 +87219,10 @@
     ],
     "works_count": 1
   },
+  "jan christian redlich": {
+    "institution_ids": [],
+    "works_count": 7
+  },
   "jan dempewolf": {
     "institution_ids": [
       "https://openalex.org/I66946132"
@@ -85753,6 +87244,10 @@
     "works_count": 66
   },
   "jan fopma": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "jan gabriel roth": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -87404,6 +88899,15 @@
     ],
     "works_count": 1000
   },
+  "jean tshibangu muabila": {
+    "institution_ids": [
+      "https://openalex.org/I277688954",
+      "https://openalex.org/I4390039377",
+      "https://openalex.org/I195731000",
+      "https://openalex.org/I4405291761"
+    ],
+    "works_count": 9
+  },
   "jean-baptiste billand": {
     "institution_ids": [
       "https://openalex.org/I1294671590",
@@ -87753,6 +89257,10 @@
     ],
     "works_count": 4
   },
+  "jed koh jin keat": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "jeeheok bang": {
     "institution_ids": [],
     "works_count": 0
@@ -87987,6 +89495,12 @@
       "https://openalex.org/I130438778"
     ],
     "works_count": 1
+  },
+  "jehad hussein": {
+    "institution_ids": [
+      "https://openalex.org/I160932699"
+    ],
+    "works_count": 36
   },
   "jehferson mello": {
     "institution_ids": [],
@@ -88401,6 +89915,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "jeremias shadbolt": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "jeremie gillet": {
     "institution_ids": [
       "https://openalex.org/I142637625"
@@ -88559,6 +90077,13 @@
     ],
     "works_count": 113
   },
+  "jeremy vachier": {
+    "institution_ids": [
+      "https://openalex.org/I4210143795",
+      "https://openalex.org/I105036370"
+    ],
+    "works_count": 22
+  },
   "jeremy wimmer": {
     "institution_ids": [],
     "works_count": 1
@@ -88656,6 +90181,12 @@
       "https://openalex.org/I4387154366"
     ],
     "works_count": 87
+  },
+  "jerred chen": {
+    "institution_ids": [
+      "https://openalex.org/I40120149"
+    ],
+    "works_count": 5
   },
   "jerrold huang": {
     "institution_ids": [
@@ -88804,6 +90335,13 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "jesse y. lior": {
+    "institution_ids": [
+      "https://openalex.org/I32971472",
+      "https://openalex.org/I4388482690"
+    ],
+    "works_count": 1
+  },
   "jessee roberts": {
     "institution_ids": [
       "https://openalex.org/I63920570"
@@ -88845,6 +90383,12 @@
   "jessica jia-en lee": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "jessica k. jiang": {
+    "institution_ids": [
+      "https://openalex.org/I122411786"
+    ],
+    "works_count": 37
   },
   "jessica kelley-derzon": {
     "institution_ids": [
@@ -89184,6 +90728,10 @@
   "jiabai xiong": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "jiabei sui": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "jiabing leng": {
     "institution_ids": [
@@ -90427,11 +91975,19 @@
     ],
     "works_count": 5
   },
+  "jianming weia": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "jianneng huang": {
     "institution_ids": [
       "https://openalex.org/I50760025"
     ],
     "works_count": 4
+  },
+  "jianquan wei": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "jianran yu": {
     "institution_ids": [
@@ -90726,6 +92282,13 @@
     ],
     "works_count": 1
   },
+  "jiao-hao shi": {
+    "institution_ids": [
+      "https://openalex.org/I2799997741",
+      "https://openalex.org/I4210090238"
+    ],
+    "works_count": 3
+  },
   "jiaoqi guo": {
     "institution_ids": [],
     "works_count": 1
@@ -90849,6 +92412,12 @@
       "https://openalex.org/I98834328"
     ],
     "works_count": 902
+  },
+  "jiashu pu": {
+    "institution_ids": [
+      "https://openalex.org/I4210091137"
+    ],
+    "works_count": 22
   },
   "jiashu zhang": {
     "institution_ids": [
@@ -91717,6 +93286,10 @@
     ],
     "works_count": 4
   },
+  "jigar prakash chandra thakkar": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "jignesh ammineni": {
     "institution_ids": [
       "https://openalex.org/I24603500"
@@ -91769,6 +93342,13 @@
       "https://openalex.org/I196699116"
     ],
     "works_count": 2
+  },
+  "jijun chi": {
+    "institution_ids": [
+      "https://openalex.org/I185261750",
+      "https://openalex.org/I177725633"
+    ],
+    "works_count": 9
   },
   "jik hur": {
     "institution_ids": [
@@ -92208,6 +93788,10 @@
     "institution_ids": [
       "https://openalex.org/I116953780"
     ],
+    "works_count": 1
+  },
+  "jingnan bai": {
+    "institution_ids": [],
     "works_count": 1
   },
   "jingni yuan": {
@@ -93400,6 +94984,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "jocelyn nembe": {
+    "institution_ids": [
+      "https://openalex.org/I3129570296"
+    ],
+    "works_count": 9
+  },
   "jocelyn qiaochu chen": {
     "institution_ids": [
       "https://openalex.org/I151746483",
@@ -93950,6 +95540,12 @@
     ],
     "works_count": 128
   },
+  "johannes de fine licht": {
+    "institution_ids": [
+      "https://openalex.org/I35440088"
+    ],
+    "works_count": 39
+  },
   "johannes f. loser": {
     "institution_ids": [],
     "works_count": 0
@@ -94257,6 +95853,13 @@
     "institution_ids": [],
     "works_count": 6
   },
+  "john feser": {
+    "institution_ids": [
+      "https://openalex.org/I63966007",
+      "https://openalex.org/I188592606"
+    ],
+    "works_count": 25
+  },
   "john h van drie": {
     "institution_ids": [
       "https://openalex.org/I4210119109",
@@ -94333,6 +95936,12 @@
     ],
     "works_count": 117
   },
+  "john l. davenport": {
+    "institution_ids": [
+      "https://openalex.org/I185103710"
+    ],
+    "works_count": 19
+  },
   "john lazarsfeld": {
     "institution_ids": [
       "https://openalex.org/I130701444",
@@ -94380,6 +95989,10 @@
     ],
     "works_count": 308
   },
+  "john makenga kadiata": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "john matos ascona": {
     "institution_ids": [
       "https://openalex.org/I3017928408"
@@ -94393,6 +96006,12 @@
   "john muenning": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "john o. \"femi\" abe": {
+    "institution_ids": [
+      "https://openalex.org/I137616099"
+    ],
+    "works_count": 23
   },
   "john paul gosling": {
     "institution_ids": [
@@ -94809,12 +96428,20 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "jonah noh": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "jonah powley": {
     "institution_ids": [
       "https://openalex.org/I241749",
       "https://openalex.org/I40120149"
     ],
     "works_count": 3
+  },
+  "jonah wonkyu yi": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "jonas alker": {
     "institution_ids": [],
@@ -95729,6 +97356,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "jordi hernandez gomez": {
+    "institution_ids": [
+      "https://openalex.org/I39063666"
+    ],
+    "works_count": 1
+  },
   "jordi janer": {
     "institution_ids": [
       "https://openalex.org/I170486558"
@@ -96318,6 +97951,12 @@
     ],
     "works_count": 158
   },
+  "jose matheus rocha": {
+    "institution_ids": [
+      "https://openalex.org/I52325"
+    ],
+    "works_count": 62
+  },
   "jose miguel lara rangel": {
     "institution_ids": [
       "https://openalex.org/I45129253"
@@ -96472,6 +98111,12 @@
       "https://openalex.org/I4210104735"
     ],
     "works_count": 88
+  },
+  "joseph abdou": {
+    "institution_ids": [
+      "https://openalex.org/I4210088826"
+    ],
+    "works_count": 48
   },
   "joseph ansel hoisington": {
     "institution_ids": [
@@ -97028,6 +98673,12 @@
     ],
     "works_count": 8
   },
+  "joshua pinckard": {
+    "institution_ids": [
+      "https://openalex.org/I103635307"
+    ],
+    "works_count": 9
+  },
   "joshua placidi": {
     "institution_ids": [
       "https://openalex.org/I98677209"
@@ -97222,6 +98873,10 @@
       "https://openalex.org/I27837315"
     ],
     "works_count": 1
+  },
+  "josyclesio l. silva": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "josé alamos": {
     "institution_ids": [
@@ -97877,6 +99532,12 @@
     ],
     "works_count": 11
   },
+  "juanjo rue": {
+    "institution_ids": [
+      "https://openalex.org/I6902469"
+    ],
+    "works_count": 66
+  },
   "juanning liang": {
     "institution_ids": [],
     "works_count": 0
@@ -98188,6 +99849,10 @@
     ],
     "works_count": 1
   },
+  "julia fellmeth": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "julia gontijo lopes": {
     "institution_ids": [
       "https://openalex.org/I57206974"
@@ -98389,6 +100054,12 @@
   "julian j. zirbel": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "julian jorge andrade guerreiro": {
+    "institution_ids": [
+      "https://openalex.org/I74801974"
+    ],
+    "works_count": 4
   },
   "julian juhi-lian ting": {
     "institution_ids": [
@@ -99095,6 +100766,10 @@
     ],
     "works_count": 1662
   },
+  "jun-chuan chiew": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "jun-hyeok ha": {
     "institution_ids": [
       "https://openalex.org/I35928602"
@@ -99267,6 +100942,12 @@
     ],
     "works_count": 3
   },
+  "junbiao zhou": {
+    "institution_ids": [
+      "https://openalex.org/I183067930"
+    ],
+    "works_count": 2
+  },
   "junbin ruan": {
     "institution_ids": [
       "https://openalex.org/I4210135985"
@@ -99406,6 +101087,13 @@
       "https://openalex.org/I87445476"
     ],
     "works_count": 109
+  },
+  "junhang wei": {
+    "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210112150"
+    ],
+    "works_count": 19
   },
   "junhao lie": {
     "institution_ids": [
@@ -99744,6 +101432,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "juris birznieks": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "juse manuel davila mancilla": {
     "institution_ids": [],
     "works_count": 0
@@ -99915,6 +101607,12 @@
       "https://openalex.org/I95549939"
     ],
     "works_count": 1
+  },
+  "justin sandefur": {
+    "institution_ids": [
+      "https://openalex.org/I909854389"
+    ],
+    "works_count": 301
   },
   "justin t. greene": {
     "institution_ids": [
@@ -101232,6 +102930,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "kaleemullah soomro": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "kali hamilton": {
     "institution_ids": [
       "https://openalex.org/I188538660"
@@ -101268,6 +102970,10 @@
     "institution_ids": [
       "https://openalex.org/I154425047"
     ],
+    "works_count": 1
+  },
+  "kalyan shandilya": {
+    "institution_ids": [],
     "works_count": 1
   },
   "kam man wu": {
@@ -102223,15 +103929,27 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "karthick krishna mahendran": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "karthik elamvazhuthi": {
     "institution_ids": [
       "https://openalex.org/I1343871089"
     ],
     "works_count": 56
   },
+  "karthik gaur": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "karthik gomadam rajagopal": {
     "institution_ids": [],
     "works_count": 3
+  },
+  "karthik hubli": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "karthik jeevanige": {
     "institution_ids": [],
@@ -103023,6 +104741,10 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "kaushik ningappa doddamani": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "kaustubh rao": {
     "institution_ids": [
       "https://openalex.org/I24603500"
@@ -103115,6 +104837,10 @@
     ],
     "works_count": 16
   },
+  "kavya saluja": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "kavya tayal": {
     "institution_ids": [
       "https://openalex.org/I201448701"
@@ -103198,6 +104924,14 @@
       "https://openalex.org/I34942010"
     ],
     "works_count": 6
+  },
+  "kayen mehta": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "kayla-marie torres": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "kaylee barbera": {
     "institution_ids": [],
@@ -103432,6 +105166,10 @@
   "keegan mosley": {
     "institution_ids": [],
     "works_count": 3
+  },
+  "keenan fiedler": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "keeni shruti": {
     "institution_ids": [
@@ -103700,6 +105438,12 @@
     ],
     "works_count": 2
   },
+  "kejin han": {
+    "institution_ids": [
+      "https://openalex.org/I4391767693"
+    ],
+    "works_count": 1
+  },
   "kejun fang": {
     "institution_ids": [],
     "works_count": 0
@@ -103852,6 +105596,13 @@
     ],
     "works_count": 9
   },
+  "kemar earl green": {
+    "institution_ids": [
+      "https://openalex.org/I145311948",
+      "https://openalex.org/I4210150714"
+    ],
+    "works_count": 48
+  },
   "kemin qiu": {
     "institution_ids": [],
     "works_count": 0
@@ -103997,6 +105748,13 @@
   "keni shi": {
     "institution_ids": [
       "https://openalex.org/I157773358"
+    ],
+    "works_count": 1
+  },
+  "kenian lin": {
+    "institution_ids": [
+      "https://openalex.org/I4392738278",
+      "https://openalex.org/I82880672"
     ],
     "works_count": 1
   },
@@ -104223,6 +105981,14 @@
       "https://openalex.org/I5996616"
     ],
     "works_count": 4
+  },
+  "kerwan morin": {
+    "institution_ids": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I196454796",
+      "https://openalex.org/I4210156113"
+    ],
+    "works_count": 3
   },
   "kesana jathin": {
     "institution_ids": [],
@@ -104945,6 +106711,10 @@
       "https://openalex.org/I4210113480"
     ],
     "works_count": 10
+  },
+  "khang vo thanh nguyen": {
+    "institution_ids": [],
+    "works_count": 11
   },
   "khanh an lay": {
     "institution_ids": [
@@ -107298,6 +109068,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "kristopher hatch": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "kristopher m. mcbrian": {
     "institution_ids": [],
     "works_count": 0
@@ -107986,6 +109760,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "kunze meng": {
+    "institution_ids": [
+      "https://openalex.org/I881766915"
+    ],
+    "works_count": 1
+  },
   "kuo gong": {
     "institution_ids": [
       "https://openalex.org/I202126657"
@@ -108095,6 +109875,10 @@
   "kushagreek basu": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "kushman goyal": {
+    "institution_ids": [],
+    "works_count": 3
   },
   "kuter bora": {
     "institution_ids": [
@@ -108559,6 +110343,10 @@
       "https://openalex.org/I40120149"
     ],
     "works_count": 17
+  },
+  "l. a. nutricati": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "l. a. squillante": {
     "institution_ids": [
@@ -109265,6 +111053,10 @@
     ],
     "works_count": 2
   },
+  "lama alsaif": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "lambda-humanoid team": {
     "institution_ids": [],
     "works_count": 0
@@ -109523,6 +111315,12 @@
     ],
     "works_count": 61
   },
+  "larry di": {
+    "institution_ids": [
+      "https://openalex.org/I157725225"
+    ],
+    "works_count": 203
+  },
   "larry f. leon": {
     "institution_ids": [
       "https://openalex.org/I1285764155"
@@ -109748,6 +111546,10 @@
       "https://openalex.org/I98834328"
     ],
     "works_count": 7
+  },
+  "latentverse team": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "latifa aya zekri": {
     "institution_ids": [
@@ -110162,6 +111964,12 @@
     ],
     "works_count": 2
   },
+  "laurent tchoualag": {
+    "institution_ids": [
+      "https://openalex.org/I178331978"
+    ],
+    "works_count": 10
+  },
   "laurent tournier": {
     "institution_ids": [
       "https://openalex.org/I29607241"
@@ -110371,6 +112179,10 @@
     ],
     "works_count": 12
   },
+  "lazizbek sadullaev": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "le danh vinh": {
     "institution_ids": [
       "https://openalex.org/I141445968"
@@ -110553,6 +112365,10 @@
   "leandro palma": {
     "institution_ids": [],
     "works_count": 432
+  },
+  "leandro weber tavares": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "leandro yu jin liang": {
     "institution_ids": [],
@@ -111219,6 +113035,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "leonard lochte-holtgreven": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "leonard pleiss": {
     "institution_ids": [
       "https://openalex.org/I241749",
@@ -111497,6 +113317,10 @@
     ],
     "works_count": 114
   },
+  "leontii shtokolenko": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "leopold bertholet": {
     "institution_ids": [],
     "works_count": 4
@@ -111527,6 +113351,10 @@
       "https://openalex.org/I160414472"
     ],
     "works_count": 95
+  },
+  "leopoldo villoni": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "lequn ge": {
     "institution_ids": [
@@ -111753,6 +113581,10 @@
     "institution_ids": [
       "https://openalex.org/I4210089985"
     ],
+    "works_count": 1
+  },
+  "levente akos pirint": {
+    "institution_ids": [],
     "works_count": 1
   },
   "levi boxell": {
@@ -112204,6 +114036,10 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "lhcb rich group": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "lheane marie dizon": {
     "institution_ids": [
       "https://openalex.org/I2250650973"
@@ -112474,6 +114310,10 @@
     ],
     "works_count": 5
   },
+  "lianzhi jin": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "liaoran xu": {
     "institution_ids": [
       "https://openalex.org/I66867065"
@@ -112585,6 +114425,10 @@
       "https://openalex.org/I4405279008"
     ],
     "works_count": 214
+  },
+  "ligia danielly rocha dos santos": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "liheng lai": {
     "institution_ids": [
@@ -113135,6 +114979,12 @@
     ],
     "works_count": 9
   },
+  "lingzhuo liu": {
+    "institution_ids": [
+      "https://openalex.org/I180726961"
+    ],
+    "works_count": 3
+  },
   "lingzi xing": {
     "institution_ids": [
       "https://openalex.org/I142263535"
@@ -113185,6 +115035,10 @@
   "lino merz": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "linruo wang": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "linseng zhang": {
     "institution_ids": [],
@@ -113303,6 +115157,12 @@
       "https://openalex.org/I95457486"
     ],
     "works_count": 4
+  },
+  "lionel ouya ndjansi": {
+    "institution_ids": [
+      "https://openalex.org/I178331978"
+    ],
+    "works_count": 5
   },
   "lior aharon": {
     "institution_ids": [
@@ -113735,6 +115595,10 @@
       "https://openalex.org/I97018004"
     ],
     "works_count": 8
+  },
+  "lloyd hangoma": {
+    "institution_ids": [],
+    "works_count": 3
   },
   "lloyd windrim": {
     "institution_ids": [
@@ -114633,6 +116497,16 @@
     ],
     "works_count": 3
   },
+  "lorenzo valzania": {
+    "institution_ids": [
+      "https://openalex.org/I2801195679",
+      "https://openalex.org/I29607241",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I2746051580",
+      "https://openalex.org/I39804081"
+    ],
+    "works_count": 42
+  },
   "lorenzo zacchini": {
     "institution_ids": [],
     "works_count": 0
@@ -114679,6 +116553,10 @@
     "works_count": 62
   },
   "lorri rao": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "lot e. van neerbos": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -115514,6 +117392,17 @@
     ],
     "works_count": 175
   },
+  "lucas berterottiere": {
+    "institution_ids": [
+      "https://openalex.org/I3019848993",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I4210099416",
+      "https://openalex.org/I198244214",
+      "https://openalex.org/I39804081",
+      "https://openalex.org/I4387155306"
+    ],
+    "works_count": 7
+  },
   "lucas bessai": {
     "institution_ids": [],
     "works_count": 1
@@ -115811,6 +117700,12 @@
       "https://openalex.org/I70931966"
     ],
     "works_count": 2
+  },
+  "lucas truax": {
+    "institution_ids": [
+      "https://openalex.org/I36343934"
+    ],
+    "works_count": 3
   },
   "lucas wetzel": {
     "institution_ids": [
@@ -116189,6 +118084,10 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "ludovic tagnon": {
+    "institution_ids": [],
+    "works_count": 10
+  },
   "ludovica genovese": {
     "institution_ids": [],
     "works_count": 1
@@ -116212,6 +118111,10 @@
       "https://openalex.org/I40120149"
     ],
     "works_count": 19
+  },
+  "ludvigs mikelsons": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "ludwic leonard": {
     "institution_ids": [
@@ -116523,6 +118426,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "luis park": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "luis peralt": {
     "institution_ids": [],
     "works_count": 0
@@ -116556,6 +118463,10 @@
     "works_count": 2
   },
   "luis villarroel casanova": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "luis vincent niederberger": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -116630,6 +118541,12 @@
       "https://openalex.org/I111979921"
     ],
     "works_count": 32
+  },
+  "luiz gustavo farah": {
+    "institution_ids": [
+      "https://openalex.org/I110200422"
+    ],
+    "works_count": 48
   },
   "luiz gustavo ferreira soares": {
     "institution_ids": [
@@ -116706,8 +118623,18 @@
     ],
     "works_count": 1
   },
+  "lukang yan": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "lukas amiet": {
     "institution_ids": [],
+    "works_count": 1
+  },
+  "lukas arana": {
+    "institution_ids": [
+      "https://openalex.org/I169108374"
+    ],
     "works_count": 1
   },
   "lukas arda": {
@@ -117183,6 +119110,12 @@
     ],
     "works_count": 12
   },
+  "lunjie gao": {
+    "institution_ids": [
+      "https://openalex.org/I82880672"
+    ],
+    "works_count": 1
+  },
   "lunting fan": {
     "institution_ids": [
       "https://openalex.org/I45928872"
@@ -117215,6 +119148,12 @@
       "https://openalex.org/I204983213"
     ],
     "works_count": 5
+  },
+  "luong dang ky": {
+    "institution_ids": [
+      "https://openalex.org/I4210137358"
+    ],
+    "works_count": 53
   },
   "luong minh doan": {
     "institution_ids": [
@@ -118639,6 +120578,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "maashi tomita": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "maaz malik": {
     "institution_ids": [
       "https://openalex.org/I4405253800"
@@ -118757,6 +120700,15 @@
     ],
     "works_count": 9
   },
+  "madalina petcu": {
+    "institution_ids": [
+      "https://openalex.org/I4387154170",
+      "https://openalex.org/I4405262991",
+      "https://openalex.org/I32881790",
+      "https://openalex.org/I1294671590"
+    ],
+    "works_count": 56
+  },
   "madaline r. marland": {
     "institution_ids": [
       "https://openalex.org/I145311948",
@@ -118792,6 +120744,10 @@
       "https://openalex.org/I63966007"
     ],
     "works_count": 28
+  },
+  "maddie gibbons": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "maddie oehler": {
     "institution_ids": [],
@@ -119652,6 +121608,13 @@
     ],
     "works_count": 2
   },
+  "mahtab nejati": {
+    "institution_ids": [
+      "https://openalex.org/I151746483",
+      "https://openalex.org/I168635309"
+    ],
+    "works_count": 10
+  },
   "mahul pandey": {
     "institution_ids": [
       "https://openalex.org/I124601658"
@@ -119704,6 +121667,12 @@
       "https://openalex.org/I76835614"
     ],
     "works_count": 1
+  },
+  "mai ichihara": {
+    "institution_ids": [
+      "https://openalex.org/I69740276"
+    ],
+    "works_count": 4
   },
   "mai pham quyen": {
     "institution_ids": [
@@ -120034,6 +122003,10 @@
     ],
     "works_count": 13
   },
+  "maksim a. kazanskii": {
+    "institution_ids": [],
+    "works_count": 13
+  },
   "maksim abraham": {
     "institution_ids": [],
     "works_count": 2
@@ -120261,6 +122234,10 @@
     ],
     "works_count": 1
   },
+  "maleke zribi": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "malik el hassani": {
     "institution_ids": [],
     "works_count": 0
@@ -120376,6 +122353,10 @@
       "https://openalex.org/I51532219"
     ],
     "works_count": 10
+  },
+  "mami kiriyama": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "mammad norouzi": {
     "institution_ids": [],
@@ -120763,6 +122744,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "mansi dodiya": {
+    "institution_ids": [
+      "https://openalex.org/I56404289"
+    ],
+    "works_count": 3
+  },
   "mansi krishnakant modi": {
     "institution_ids": [],
     "works_count": 0
@@ -120783,6 +122770,12 @@
   "mansoure giahi sabour": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "mansur bekimov": {
+    "institution_ids": [
+      "https://openalex.org/I1302269238"
+    ],
+    "works_count": 5
   },
   "mansur e. shomali": {
     "institution_ids": [
@@ -121076,6 +123069,20 @@
     ],
     "works_count": 1
   },
+  "maokai qing": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "maoke miao": {
+    "institution_ids": [
+      "https://openalex.org/I139024713",
+      "https://openalex.org/I150229711",
+      "https://openalex.org/I4391767659",
+      "https://openalex.org/I158842170",
+      "https://openalex.org/I170215575"
+    ],
+    "works_count": 249
+  },
   "maomin zhou": {
     "institution_ids": [
       "https://openalex.org/I4405270328"
@@ -121264,6 +123271,13 @@
       "https://openalex.org/I173498003"
     ],
     "works_count": 67
+  },
+  "marc noy": {
+    "institution_ids": [
+      "https://openalex.org/I9617848",
+      "https://openalex.org/I4210122226"
+    ],
+    "works_count": 184
   },
   "marc palyart": {
     "institution_ids": [
@@ -121801,6 +123815,13 @@
     ],
     "works_count": 1
   },
+  "marco gardina": {
+    "institution_ids": [
+      "https://openalex.org/I4210155236",
+      "https://openalex.org/I4210134310"
+    ],
+    "works_count": 16
+  },
   "marco gioiello": {
     "institution_ids": [],
     "works_count": 3
@@ -122095,6 +124116,13 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "marcos vinicius dias silveira": {
+    "institution_ids": [
+      "https://openalex.org/I80849659",
+      "https://openalex.org/I17974374"
+    ],
+    "works_count": 62
+  },
   "marcus c. klupar": {
     "institution_ids": [
       "https://openalex.org/I138006243"
@@ -122180,6 +124208,10 @@
   "marcus yearwood": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "mardhiat ajetunmobi": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "mardon hazratov": {
     "institution_ids": [
@@ -122759,6 +124791,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "maria priscila vargas fierro": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "maria rothvoss buchheimer": {
     "institution_ids": [
       "https://openalex.org/I130692619"
@@ -122853,6 +124889,12 @@
       "https://openalex.org/I12912129"
     ],
     "works_count": 11
+  },
+  "marialaura noce": {
+    "institution_ids": [
+      "https://openalex.org/I131729948"
+    ],
+    "works_count": 41
   },
   "marialore sulpizi": {
     "institution_ids": [
@@ -123338,6 +125380,12 @@
   "mario marquez-balduque": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "mario martinez vitutia": {
+    "institution_ids": [
+      "https://openalex.org/I232005693"
+    ],
+    "works_count": 1
   },
   "mario massimo": {
     "institution_ids": [
@@ -124630,6 +126678,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "martin hilgendorf": {
+    "institution_ids": [
+      "https://openalex.org/I136199984"
+    ],
+    "works_count": 37
+  },
   "martin hol\\v{c}\\'ak": {
     "institution_ids": [],
     "works_count": 0
@@ -125441,6 +127495,12 @@
     ],
     "works_count": 58
   },
+  "masoud hajian foroushani": {
+    "institution_ids": [
+      "https://openalex.org/I168635309"
+    ],
+    "works_count": 3
+  },
   "masoud hosseinidoost": {
     "institution_ids": [],
     "works_count": 1
@@ -125608,6 +127668,12 @@
   "matei anghel": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "matei demetrescu": {
+    "institution_ids": [
+      "https://openalex.org/I200332995"
+    ],
+    "works_count": 92
   },
   "matej dostal": {
     "institution_ids": [
@@ -126117,6 +128183,10 @@
     ],
     "works_count": 19
   },
+  "mathis ribordy": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "mathison knight": {
     "institution_ids": [
       "https://openalex.org/I141584323"
@@ -126248,6 +128318,12 @@
       "https://openalex.org/I154425047"
     ],
     "works_count": 4
+  },
+  "matin urdu": {
+    "institution_ids": [
+      "https://openalex.org/I4210108711"
+    ],
+    "works_count": 2
   },
   "matina trachana": {
     "institution_ids": [
@@ -127871,6 +129947,13 @@
     ],
     "works_count": 2
   },
+  "max holschneider": {
+    "institution_ids": [
+      "https://openalex.org/I4405268810",
+      "https://openalex.org/I63966007"
+    ],
+    "works_count": 3
+  },
   "max j. van horssen": {
     "institution_ids": [],
     "works_count": 0
@@ -128136,6 +130219,10 @@
     "institution_ids": [],
     "works_count": 3
   },
+  "maxim metalnikov": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "maxim osovsky (adam university": {
     "institution_ids": [],
     "works_count": 0
@@ -128153,6 +130240,12 @@
     ],
     "works_count": 45
   },
+  "maxim smolyakov": {
+    "institution_ids": [
+      "https://openalex.org/I63718949"
+    ],
+    "works_count": 2
+  },
   "maxim snoep": {
     "institution_ids": [
       "https://openalex.org/I83019370"
@@ -128165,6 +130258,10 @@
       "https://openalex.org/I2801160905"
     ],
     "works_count": 58
+  },
+  "maxim zaleskiy": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "maxime allard": {
     "institution_ids": [
@@ -128573,6 +130670,12 @@
     ],
     "works_count": 32
   },
+  "maximilien j. mackie": {
+    "institution_ids": [
+      "https://openalex.org/I40120149"
+    ],
+    "works_count": 3
+  },
   "maximilien levesque": {
     "institution_ids": [
       "https://openalex.org/I1294671590",
@@ -128655,6 +130758,10 @@
     "institution_ids": [
       "https://openalex.org/I157725225"
     ],
+    "works_count": 1
+  },
+  "maxwell ryder": {
+    "institution_ids": [],
     "works_count": 1
   },
   "maxwell siegel": {
@@ -128925,6 +131032,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "md aakib alam ansari": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "md abrar rafid siddique": {
     "institution_ids": [
       "https://openalex.org/I12315562"
@@ -129168,6 +131279,10 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "md sadman shahil": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "md safayat hossen": {
     "institution_ids": [
       "https://openalex.org/I894293524"
@@ -129179,6 +131294,10 @@
       "https://openalex.org/I4322298"
     ],
     "works_count": 18
+  },
+  "md shahnawaj alom limon": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "md shifat haider al amin": {
     "institution_ids": [
@@ -129348,6 +131467,10 @@
     ],
     "works_count": 1
   },
+  "md. nurul amin sarker": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "md. ramiz reza": {
     "institution_ids": [
       "https://openalex.org/I180765649"
@@ -129440,6 +131563,10 @@
     "institution_ids": [
       "https://openalex.org/I76198965"
     ],
+    "works_count": 1
+  },
+  "mechack kabanga ntolo": {
+    "institution_ids": [],
     "works_count": 1
   },
   "med team": {
@@ -130064,6 +132191,12 @@
     ],
     "works_count": 7
   },
+  "melika mehrvarz": {
+    "institution_ids": [
+      "https://openalex.org/I80543232"
+    ],
+    "works_count": 1
+  },
   "melika minnaar": {
     "institution_ids": [],
     "works_count": 0
@@ -130161,6 +132294,10 @@
       "https://openalex.org/I10052268"
     ],
     "works_count": 1
+  },
+  "melissa taliani": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "melissa wessel": {
     "institution_ids": [],
@@ -130437,6 +132574,10 @@
     ],
     "works_count": 61
   },
+  "merlin leuenberger": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "merlin phillips": {
     "institution_ids": [],
     "works_count": 0
@@ -130446,6 +132587,10 @@
       "https://openalex.org/I126307644"
     ],
     "works_count": 1
+  },
+  "merrick lei": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "merritt vassallo": {
     "institution_ids": [
@@ -131219,6 +133364,13 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "michael schmutz": {
+    "institution_ids": [
+      "https://openalex.org/I118564535",
+      "https://openalex.org/I1850255"
+    ],
+    "works_count": 17
+  },
   "michael shermer": {
     "institution_ids": [
       "https://openalex.org/I185071736"
@@ -131533,6 +133685,13 @@
       "https://openalex.org/I11923345"
     ],
     "works_count": 68
+  },
+  "michał olak": {
+    "institution_ids": [
+      "https://openalex.org/I4210087915",
+      "https://openalex.org/I4210127055"
+    ],
+    "works_count": 8
   },
   "michał pawlikowski": {
     "institution_ids": [
@@ -131929,6 +134088,12 @@
       "https://openalex.org/I141945490"
     ],
     "works_count": 204
+  },
+  "michiel wessels": {
+    "institution_ids": [
+      "https://openalex.org/I86501945"
+    ],
+    "works_count": 12
   },
   "michiel yzewyn": {
     "institution_ids": [
@@ -132547,6 +134712,12 @@
     ],
     "works_count": 11
   },
+  "mikhail chebunin": {
+    "institution_ids": [
+      "https://openalex.org/I196349391"
+    ],
+    "works_count": 22
+  },
   "mikhail dalinger": {
     "institution_ids": [
       "https://openalex.org/I118501908"
@@ -132584,6 +134755,10 @@
       "https://openalex.org/I2801160905"
     ],
     "works_count": 3
+  },
+  "mikhail gozman": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "mikhail gradov": {
     "institution_ids": [],
@@ -133583,6 +135758,12 @@
       "https://openalex.org/I102335020"
     ],
     "works_count": 1
+  },
+  "minh t. phan": {
+    "institution_ids": [
+      "https://openalex.org/I70931966"
+    ],
+    "works_count": 28
   },
   "minh ta tran nhat": {
     "institution_ids": [
@@ -134632,6 +136813,12 @@
     ],
     "works_count": 22
   },
+  "mohamed bouali": {
+    "institution_ids": [
+      "https://openalex.org/I162361429"
+    ],
+    "works_count": 179
+  },
   "mohamed el amine seddik": {
     "institution_ids": [
       "https://openalex.org/I177725633",
@@ -134947,6 +137134,10 @@
     ],
     "works_count": 19
   },
+  "mohammad ghasemi-noureyni": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "mohammad h. taghavi": {
     "institution_ids": [
       "https://openalex.org/I168635309"
@@ -134972,6 +137163,10 @@
       "https://openalex.org/I67009956"
     ],
     "works_count": 3
+  },
+  "mohammad hossein fazli": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "mohammad hossein momeni hamaneh": {
     "institution_ids": [
@@ -135188,6 +137383,12 @@
   "mohammad safiya (gitam university)": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "mohammad safwan mondal": {
+    "institution_ids": [
+      "https://openalex.org/I39422238"
+    ],
+    "works_count": 3
   },
   "mohammad sarhangzadeh": {
     "institution_ids": [
@@ -135485,6 +137686,10 @@
     ],
     "works_count": 3
   },
+  "mohammed rayyanul haque": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "mohammed sadra najafi": {
     "institution_ids": [],
     "works_count": 0
@@ -135650,6 +137855,12 @@
     ],
     "works_count": 94
   },
+  "mohsen esfandyari": {
+    "institution_ids": [
+      "https://openalex.org/I137902535"
+    ],
+    "works_count": 1
+  },
   "mohsen esfandyaridoulabi": {
     "institution_ids": [
       "https://openalex.org/I137902535"
@@ -135661,6 +137872,10 @@
       "https://openalex.org/I4210087596"
     ],
     "works_count": 52
+  },
+  "mohsen goshadehroo": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "mohsen iranmanesh": {
     "institution_ids": [
@@ -135681,6 +137896,10 @@
       "https://openalex.org/I4092182"
     ],
     "works_count": 2
+  },
+  "mohsena akter drishty": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "mohseu rashid subah": {
     "institution_ids": [
@@ -136523,6 +138742,10 @@
     ],
     "works_count": 59
   },
+  "mourad oudghir": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "moussa moussaoui": {
     "institution_ids": [
       "https://openalex.org/I3121676899"
@@ -136540,6 +138763,10 @@
       "https://openalex.org/I923003605"
     ],
     "works_count": 2
+  },
+  "mpd collaboration": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "mpho kgoadi": {
     "institution_ids": [
@@ -136603,6 +138830,10 @@
   "mst suraiya akter shefa": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "mst umma sumaia akter meem": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "mst. eshrat jahan esha": {
     "institution_ids": [
@@ -136863,6 +139094,12 @@
     "institution_ids": [],
     "works_count": 8
   },
+  "muhammad ibraheem siddiqui": {
+    "institution_ids": [
+      "https://openalex.org/I84524832"
+    ],
+    "works_count": 10
+  },
   "muhammad ibrahim chhipa": {
     "institution_ids": [
       "https://openalex.org/I201384688"
@@ -136915,6 +139152,12 @@
   "muhammad mahwiz khalil": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "muhammad mudassir jawaid": {
+    "institution_ids": [
+      "https://openalex.org/I100633361"
+    ],
+    "works_count": 2
   },
   "muhammad muqsit islam": {
     "institution_ids": [
@@ -137130,6 +139373,16 @@
     "works_count": 0
   },
   "muhammed karamuk": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "muhammed kawser ahmed": {
+    "institution_ids": [
+      "https://openalex.org/I33213144"
+    ],
+    "works_count": 14
+  },
+  "muhammet ali senturk": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -137456,6 +139709,12 @@
     ],
     "works_count": 4
   },
+  "murchana khusroo": {
+    "institution_ids": [
+      "https://openalex.org/I4210133150"
+    ],
+    "works_count": 9
+  },
   "murie botey": {
     "institution_ids": [
       "https://openalex.org/I9617848"
@@ -137509,6 +139768,10 @@
       "https://openalex.org/I4210113480"
     ],
     "works_count": 7
+  },
+  "murtaza anayat": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "murugan rajenthiran": {
     "institution_ids": [],
@@ -137902,6 +140165,12 @@
       "https://openalex.org/I157485424"
     ],
     "works_count": 5
+  },
+  "mywish anand": {
+    "institution_ids": [
+      "https://openalex.org/I94234084"
+    ],
+    "works_count": 2
   },
   "márton szendrő": {
     "institution_ids": [
@@ -138810,6 +141079,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "naina sahni": {
+    "institution_ids": [
+      "https://openalex.org/I909854389"
+    ],
+    "works_count": 2
+  },
   "naish ibrahim": {
     "institution_ids": [],
     "works_count": 0
@@ -139146,6 +141421,12 @@
       "https://openalex.org/I201448701"
     ],
     "works_count": 9
+  },
+  "naomi babii": {
+    "institution_ids": [
+      "https://openalex.org/I45683168"
+    ],
+    "works_count": 1
   },
   "naomi carl": {
     "institution_ids": [
@@ -139704,6 +141985,13 @@
     ],
     "works_count": 2
   },
+  "natello descormier": {
+    "institution_ids": [
+      "https://openalex.org/I142476485",
+      "https://openalex.org/I4210145102"
+    ],
+    "works_count": 1
+  },
   "natesha b v": {
     "institution_ids": [
       "https://openalex.org/I11880225"
@@ -140120,6 +142408,12 @@
     ],
     "works_count": 4
   },
+  "nathaniel newcomer": {
+    "institution_ids": [
+      "https://openalex.org/I100538780"
+    ],
+    "works_count": 1
+  },
   "nathaniel pearson": {
     "institution_ids": [
       "https://openalex.org/I155660961"
@@ -140173,6 +142467,12 @@
       "https://openalex.org/I2799899409"
     ],
     "works_count": 6
+  },
+  "natsuki kariya": {
+    "institution_ids": [
+      "https://openalex.org/I4210159520"
+    ],
+    "works_count": 11
   },
   "natsuki kurita": {
     "institution_ids": [
@@ -140307,6 +142607,12 @@
     ],
     "works_count": 1
   },
+  "naveen k. dhirwan": {
+    "institution_ids": [
+      "https://openalex.org/I189109744"
+    ],
+    "works_count": 1
+  },
   "naveen kadayinti": {
     "institution_ids": [
       "https://openalex.org/I4210152718"
@@ -140338,6 +142644,10 @@
     "works_count": 0
   },
   "naveen stewart": {
+    "institution_ids": [],
+    "works_count": 3
+  },
+  "naver cloud hyperclova x team": {
     "institution_ids": [],
     "works_count": 3
   },
@@ -140414,6 +142724,12 @@
       "https://openalex.org/I162827531"
     ],
     "works_count": 8
+  },
+  "nawaf ahmed": {
+    "institution_ids": [
+      "https://openalex.org/I76571253"
+    ],
+    "works_count": 31
   },
   "nawaf qureshi": {
     "institution_ids": [
@@ -141199,6 +143515,10 @@
     ],
     "works_count": 808
   },
+  "nguyen hoang tuong vy": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "nguyen kim hai bui": {
     "institution_ids": [
       "https://openalex.org/I106118109"
@@ -141350,6 +143670,14 @@
       "https://openalex.org/I3019441195"
     ],
     "works_count": 16
+  },
+  "nguyen-dan chi": {
+    "institution_ids": [
+      "https://openalex.org/I4405277486",
+      "https://openalex.org/I70349855",
+      "https://openalex.org/I94518387"
+    ],
+    "works_count": 1
   },
   "nha xuan truong": {
     "institution_ids": [
@@ -142363,6 +144691,13 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "nicola pio melillo": {
+    "institution_ids": [
+      "https://openalex.org/I4210149489",
+      "https://openalex.org/I71267560"
+    ],
+    "works_count": 2
+  },
   "nicola sessions": {
     "institution_ids": [],
     "works_count": 3
@@ -142465,6 +144800,12 @@
       "https://openalex.org/I5023651"
     ],
     "works_count": 9
+  },
+  "nicolas dormont": {
+    "institution_ids": [
+      "https://openalex.org/I165733156"
+    ],
+    "works_count": 1
   },
   "nicolas durrande": {
     "institution_ids": [
@@ -143169,6 +145510,10 @@
       "https://openalex.org/I4210127875"
     ],
     "works_count": 30
+  },
+  "niket girdhar": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "nikhil bhale": {
     "institution_ids": [],
@@ -144113,6 +146458,10 @@
     ],
     "works_count": 8
   },
+  "niloofar jafarnia": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "niloofar sharei": {
     "institution_ids": [
       "https://openalex.org/I103635307"
@@ -144826,6 +147175,12 @@
     ],
     "works_count": 25
   },
+  "nitin kishore sai samala": {
+    "institution_ids": [
+      "https://openalex.org/I1330693074"
+    ],
+    "works_count": 1
+  },
   "nitin nagesh kulkarni": {
     "institution_ids": [
       "https://openalex.org/I133738476"
@@ -145391,6 +147746,15 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "nour al hassanieh": {
+    "institution_ids": [
+      "https://openalex.org/I4210107338",
+      "https://openalex.org/I4387153999",
+      "https://openalex.org/I36672615",
+      "https://openalex.org/I57206974"
+    ],
+    "works_count": 4
+  },
   "nour bouajina": {
     "institution_ids": [
       "https://openalex.org/I1319490839"
@@ -145925,6 +148289,12 @@
       "https://openalex.org/I95457486"
     ],
     "works_count": 103
+  },
+  "o. perlman": {
+    "institution_ids": [
+      "https://openalex.org/I44461941"
+    ],
+    "works_count": 3
   },
   "o. r. akkol": {
     "institution_ids": [],
@@ -146589,6 +148959,10 @@
     ],
     "works_count": 2
   },
+  "olga varlakova": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "olga zaghen": {
     "institution_ids": [
       "https://openalex.org/I887064364"
@@ -146866,6 +149240,10 @@
     "works_count": 37
   },
   "olivia h. martin": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "olivia jezior": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -147314,6 +149692,10 @@
     ],
     "works_count": 32
   },
+  "omer keshet": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "omer lang": {
     "institution_ids": [
       "https://openalex.org/I36258959"
@@ -147629,6 +150011,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "openeta team": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "ophthalmology sdbench study group": {
     "institution_ids": [],
     "works_count": 0
@@ -147878,11 +150264,19 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "ortwin schenker": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "orville wright happi-tchakounte": {
     "institution_ids": [
       "https://openalex.org/I1331070479",
       "https://openalex.org/I4405261900"
     ],
+    "works_count": 1
+  },
+  "osagie osayande": {
+    "institution_ids": [],
     "works_count": 1
   },
   "osama abuelsorour": {
@@ -148038,6 +150432,13 @@
       "https://openalex.org/I154264771"
     ],
     "works_count": 87
+  },
+  "oscar manas": {
+    "institution_ids": [
+      "https://openalex.org/I4210164802",
+      "https://openalex.org/I70931966"
+    ],
+    "works_count": 15
   },
   "oscar martinez-bernal": {
     "institution_ids": [
@@ -148742,6 +151143,12 @@
     ],
     "works_count": 346
   },
+  "p. dos santos-lopes": {
+    "institution_ids": [
+      "https://openalex.org/I182534213"
+    ],
+    "works_count": 86
+  },
   "p. dunniece": {
     "institution_ids": [
       "https://openalex.org/I47508984"
@@ -148842,6 +151249,12 @@
     ],
     "works_count": 21
   },
+  "p. j. garsed": {
+    "institution_ids": [
+      "https://openalex.org/I241749"
+    ],
+    "works_count": 160
+  },
   "p. k. tsiopa": {
     "institution_ids": [
       "https://openalex.org/I173089394"
@@ -148914,6 +151327,12 @@
       "https://openalex.org/I875825670"
     ],
     "works_count": 155
+  },
+  "p. narayana bhat": {
+    "institution_ids": [
+      "https://openalex.org/I82495205"
+    ],
+    "works_count": 329
   },
   "p. nishad": {
     "institution_ids": [
@@ -149074,6 +151493,12 @@
       "https://openalex.org/I181714291"
     ],
     "works_count": 1
+  },
+  "p. w. majewski": {
+    "institution_ids": [
+      "https://openalex.org/I4654613"
+    ],
+    "works_count": 114
   },
   "p. wzietek": {
     "institution_ids": [
@@ -149329,6 +151754,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "padmanabh pande": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "padmanavo bhuiyan": {
     "institution_ids": [
       "https://openalex.org/I77501641"
@@ -149340,6 +151769,12 @@
       "https://openalex.org/I4405294079"
     ],
     "works_count": 10
+  },
+  "padraic odesse": {
+    "institution_ids": [
+      "https://openalex.org/I98251732"
+    ],
+    "works_count": 5
   },
   "padraig maderson": {
     "institution_ids": [],
@@ -149392,6 +151827,10 @@
   "pakorn nathong": {
     "institution_ids": [],
     "works_count": 3
+  },
+  "pal bozsik": {
+    "institution_ids": [],
+    "works_count": 8
   },
   "pal vivek akhileshwar": {
     "institution_ids": [
@@ -149755,6 +152194,10 @@
       "https://openalex.org/I2802656227"
     ],
     "works_count": 1
+  },
+  "paolo f. valdez": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "paolo maranzano (university of milano-bicca": {
     "institution_ids": [],
@@ -150865,6 +153308,12 @@
     ],
     "works_count": 1
   },
+  "pau pascual rovira": {
+    "institution_ids": [
+      "https://openalex.org/I83019370"
+    ],
+    "works_count": 1
+  },
   "pau redon munoz": {
     "institution_ids": [
       "https://openalex.org/I9617848"
@@ -151433,6 +153882,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "paul van liedekerke": {
+    "institution_ids": [
+      "https://openalex.org/I32597200"
+    ],
+    "works_count": 84
+  },
   "paul vankoughnett": {
     "institution_ids": [
       "https://openalex.org/I4210136689"
@@ -151520,6 +153975,10 @@
       "https://openalex.org/I879563668"
     ],
     "works_count": 155
+  },
+  "paula ferreira gonzalez": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "paula garrido-mellado": {
     "institution_ids": [
@@ -151863,6 +154322,12 @@
     ],
     "works_count": 718
   },
+  "pavel nichitenko": {
+    "institution_ids": [
+      "https://openalex.org/I172901346"
+    ],
+    "works_count": 1
+  },
   "pavel otlivanchik": {
     "institution_ids": [],
     "works_count": 1
@@ -151870,6 +154335,12 @@
   "pavel razumnyi": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "pavel rojtberg": {
+    "institution_ids": [
+      "https://openalex.org/I3019423309"
+    ],
+    "works_count": 26
   },
   "pavel samonil": {
     "institution_ids": [
@@ -152677,7 +155148,15 @@
     ],
     "works_count": 9
   },
+  "pengyu mo": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "pengyuan ran": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "pepe bonet": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -153121,6 +155600,14 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "peter van hintum": {
+    "institution_ids": [
+      "https://openalex.org/I35440088",
+      "https://openalex.org/I40036882",
+      "https://openalex.org/I4405257095"
+    ],
+    "works_count": 27
+  },
   "peter vancso": {
     "institution_ids": [
       "https://openalex.org/I4210132191",
@@ -153187,6 +155674,12 @@
       "https://openalex.org/I74801974"
     ],
     "works_count": 3
+  },
+  "petr koklev": {
+    "institution_ids": [
+      "https://openalex.org/I2801267580"
+    ],
+    "works_count": 7
   },
   "petr králíček": {
     "institution_ids": [],
@@ -153922,6 +156415,10 @@
     ],
     "works_count": 45
   },
+  "philippos chalkias": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "phillip a. reed": {
     "institution_ids": [
       "https://openalex.org/I2132711"
@@ -154000,6 +156497,12 @@
     ],
     "works_count": 1
   },
+  "phoenix jarosz": {
+    "institution_ids": [
+      "https://openalex.org/I204465549"
+    ],
+    "works_count": 1
+  },
   "phoenix wilson": {
     "institution_ids": [],
     "works_count": 0
@@ -154064,6 +156567,12 @@
     ],
     "works_count": 11
   },
+  "phuc d. a. nguyen": {
+    "institution_ids": [
+      "https://openalex.org/I99464096"
+    ],
+    "works_count": 15
+  },
   "phuc lai": {
     "institution_ids": [
       "https://openalex.org/I4210087596"
@@ -154081,6 +156590,13 @@
       "https://openalex.org/I123565023"
     ],
     "works_count": 1
+  },
+  "phuc truong hung nguyen": {
+    "institution_ids": [
+      "https://openalex.org/I3129492623",
+      "https://openalex.org/I4405277811"
+    ],
+    "works_count": 137
   },
   "phume ngampornsukswadi": {
     "institution_ids": [],
@@ -155429,6 +157945,12 @@
     ],
     "works_count": 1
   },
+  "prabeen kumar pattnayak": {
+    "institution_ids": [
+      "https://openalex.org/I59270414"
+    ],
+    "works_count": 7
+  },
   "prabhanjan kambadur": {
     "institution_ids": [
       "https://openalex.org/I1299907687"
@@ -155712,6 +158234,12 @@
   "pramukto mandal": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "pranath reddy": {
+    "institution_ids": [
+      "https://openalex.org/I33213144"
+    ],
+    "works_count": 11
   },
   "pranav azad": {
     "institution_ids": [
@@ -156296,6 +158824,12 @@
     ],
     "works_count": 1
   },
+  "prerak dhawan": {
+    "institution_ids": [
+      "https://openalex.org/I68956291"
+    ],
+    "works_count": 11
+  },
   "prerak srivastava": {
     "institution_ids": [
       "https://openalex.org/I4387154451"
@@ -156376,6 +158910,10 @@
   "prime intellect team": {
     "institution_ids": [],
     "works_count": 3
+  },
+  "primotion team": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "primus c kabuo": {
     "institution_ids": [
@@ -156940,6 +159478,12 @@
     ],
     "works_count": 15
   },
+  "putong kang": {
+    "institution_ids": [
+      "https://openalex.org/I111979921"
+    ],
+    "works_count": 16
+  },
   "putri a. van der linden": {
     "institution_ids": [
       "https://openalex.org/I887064364"
@@ -157325,6 +159869,10 @@
   "qianmian guo": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "qianmin yu": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "qianran ma": {
     "institution_ids": [
@@ -157908,6 +160456,12 @@
     ],
     "works_count": 1
   },
+  "qiuyou lian": {
+    "institution_ids": [
+      "https://openalex.org/I90610280"
+    ],
+    "works_count": 1
+  },
   "qiuzaicheng tian": {
     "institution_ids": [],
     "works_count": 0
@@ -158077,6 +160631,10 @@
     ],
     "works_count": 10
   },
+  "quan van on": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "quan van vi": {
     "institution_ids": [
       "https://openalex.org/I177233841"
@@ -158183,6 +160741,10 @@
   "quanyou lao": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "quanzhi kong": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "quazi adibur rahman adib": {
     "institution_ids": [
@@ -158528,6 +161090,10 @@
     ],
     "works_count": 43
   },
+  "r. d. karandashov": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "r. daniel prokaj": {
     "institution_ids": [
       "https://openalex.org/I123534392"
@@ -158783,6 +161349,13 @@
       "https://openalex.org/I859038795"
     ],
     "works_count": 502
+  },
+  "r. moneta": {
+    "institution_ids": [
+      "https://openalex.org/I116067653",
+      "https://openalex.org/I210167222"
+    ],
+    "works_count": 10
   },
   "r. mora-lopez": {
     "institution_ids": [],
@@ -160177,6 +162750,12 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "rajat bhattacharjee": {
+    "institution_ids": [
+      "https://openalex.org/I4405277624"
+    ],
+    "works_count": 15
+  },
   "rajdeep naha": {
     "institution_ids": [],
     "works_count": 1
@@ -160566,6 +163145,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "ramesh doddaiahb": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "ramesh kathayat": {
     "institution_ids": [
       "https://openalex.org/I155028946"
@@ -160882,6 +163465,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "ranchi wang": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "rand basha": {
     "institution_ids": [],
     "works_count": 0
@@ -161083,6 +163670,12 @@
       "https://openalex.org/I8087733"
     ],
     "works_count": 2
+  },
+  "raphael schumacher": {
+    "institution_ids": [
+      "https://openalex.org/I35440088"
+    ],
+    "works_count": 19
   },
   "raphael schwalb": {
     "institution_ids": [],
@@ -161638,6 +164231,10 @@
       "https://openalex.org/I97018004"
     ],
     "works_count": 18
+  },
+  "rayan pasha": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "rayan sharara": {
     "institution_ids": [
@@ -162539,6 +165136,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "renzhi tian": {
+    "institution_ids": [
+      "https://openalex.org/I98358874"
+    ],
+    "works_count": 3
+  },
   "renzo fukuda": {
     "institution_ids": [],
     "works_count": 0
@@ -163201,6 +165804,13 @@
     ],
     "works_count": 1725
   },
+  "richard ehrenborg": {
+    "institution_ids": [
+      "https://openalex.org/I143302722",
+      "https://openalex.org/I4092182"
+    ],
+    "works_count": 155
+  },
   "richard erber": {
     "institution_ids": [
       "https://openalex.org/I36258959"
@@ -163213,6 +165823,12 @@
       "https://openalex.org/I8087733"
     ],
     "works_count": 6
+  },
+  "richard froese": {
+    "institution_ids": [
+      "https://openalex.org/I141945490"
+    ],
+    "works_count": 57
   },
   "richard gervin": {
     "institution_ids": [
@@ -163467,6 +166083,12 @@
     ],
     "works_count": 25
   },
+  "ricky kim": {
+    "institution_ids": [
+      "https://openalex.org/I117965899"
+    ],
+    "works_count": 2
+  },
   "ricky ronquillo": {
     "institution_ids": [
       "https://openalex.org/I79576946"
@@ -163535,6 +166157,10 @@
     "works_count": 4
   },
   "ridwan shams khan": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "rie sakamaki": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -163715,6 +166341,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "rilun xia": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "rilyn r. han": {
     "institution_ids": [
       "https://openalex.org/I32971472"
@@ -163846,6 +166476,12 @@
   "rishabh gala": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "rishabh misra": {
+    "institution_ids": [
+      "https://openalex.org/I113979032"
+    ],
+    "works_count": 23
   },
   "rishabh mondal": {
     "institution_ids": [
@@ -166217,6 +168853,12 @@
     "institution_ids": [],
     "works_count": 3
   },
+  "rongwei quan": {
+    "institution_ids": [
+      "https://openalex.org/I2250653659"
+    ],
+    "works_count": 5
+  },
   "rongxun he": {
     "institution_ids": [],
     "works_count": 0
@@ -166472,6 +169114,12 @@
     "institution_ids": [],
     "works_count": 11
   },
+  "rosie zou": {
+    "institution_ids": [
+      "https://openalex.org/I151746483"
+    ],
+    "works_count": 3
+  },
   "rosita ji": {
     "institution_ids": [],
     "works_count": 0
@@ -166589,6 +169237,12 @@
     ],
     "works_count": 5
   },
+  "rowan sandvig": {
+    "institution_ids": [
+      "https://openalex.org/I204465549"
+    ],
+    "works_count": 1
+  },
   "rowan thomas mcallister": {
     "institution_ids": [
       "https://openalex.org/I4391768151"
@@ -166695,6 +169349,12 @@
   "roya amini-naieni": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "roya nejatbakhsh": {
+    "institution_ids": [
+      "https://openalex.org/I161106909"
+    ],
+    "works_count": 2
   },
   "roya pakzad": {
     "institution_ids": [],
@@ -167297,6 +169957,12 @@
     "institution_ids": [],
     "works_count": 4
   },
+  "rujeko chinomona": {
+    "institution_ids": [
+      "https://openalex.org/I1343871089"
+    ],
+    "works_count": 15
+  },
   "rujie xing": {
     "institution_ids": [
       "https://openalex.org/I30809798"
@@ -167376,6 +170042,12 @@
   "runchen lin": {
     "institution_ids": [
       "https://openalex.org/I191208505"
+    ],
+    "works_count": 1
+  },
+  "runchuan \"ricky\" feng": {
+    "institution_ids": [
+      "https://openalex.org/I97018004"
     ],
     "works_count": 1
   },
@@ -167474,6 +170146,10 @@
       "https://openalex.org/I4210128921"
     ],
     "works_count": 8
+  },
+  "runtong ding": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "runwei lu": {
     "institution_ids": [
@@ -168282,6 +170958,12 @@
     ],
     "works_count": 1
   },
+  "ryota futatsugi": {
+    "institution_ids": [
+      "https://openalex.org/I4210086899"
+    ],
+    "works_count": 2
+  },
   "ryota himeno": {
     "institution_ids": [
       "https://openalex.org/I60134161"
@@ -168521,6 +171203,13 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "s. blake allan": {
+    "institution_ids": [
+      "https://openalex.org/I157394403",
+      "https://openalex.org/I129774422"
+    ],
+    "works_count": 4
+  },
   "s. brudar": {
     "institution_ids": [],
     "works_count": 0
@@ -168577,6 +171266,12 @@
   "s. destyny ho": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "s. dreizler": {
+    "institution_ids": [
+      "https://openalex.org/I74656192"
+    ],
+    "works_count": 771
   },
   "s. e. d. clawson": {
     "institution_ids": [],
@@ -168811,6 +171506,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "s. mohammad hadi hedayatzadeh": {
+    "institution_ids": [
+      "https://openalex.org/I4210146419"
+    ],
+    "works_count": 11
+  },
   "s. n. artekha": {
     "institution_ids": [
       "https://openalex.org/I2800895607"
@@ -168838,6 +171539,10 @@
     "works_count": 51
   },
   "s. p. overall": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "s. p. poboroznyuk": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -169010,6 +171715,13 @@
   "s. wolf (institute of theoretical physics and astrophysics": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "s. zachariah-levert": {
+    "institution_ids": [
+      "https://openalex.org/I16391192",
+      "https://openalex.org/I2799807261"
+    ],
+    "works_count": 1
   },
   "s. zalma": {
     "institution_ids": [
@@ -169500,6 +172212,10 @@
     ],
     "works_count": 2
   },
+  "sadiq a. adedayo": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "sadiq o. macaulay": {
     "institution_ids": [
       "https://openalex.org/I129043915"
@@ -169923,6 +172639,12 @@
     ],
     "works_count": 12
   },
+  "sahil chachra": {
+    "institution_ids": [
+      "https://openalex.org/I83737708"
+    ],
+    "works_count": 3
+  },
   "sahil kommalapati": {
     "institution_ids": [
       "https://openalex.org/I86519309"
@@ -170138,6 +172860,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "sai sasank yadati": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "sai shankar narasimhan": {
     "institution_ids": [
       "https://openalex.org/I86519309"
@@ -170273,6 +172999,10 @@
       "https://openalex.org/I71920554"
     ],
     "works_count": 4
+  },
+  "saifelden mohamed ismail": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "saifuddin ahmed abdelgadir hamed": {
     "institution_ids": [],
@@ -171151,6 +173881,10 @@
     ],
     "works_count": 2
   },
+  "samarth pardhi": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "samarth raina": {
     "institution_ids": [
       "https://openalex.org/I119939252",
@@ -171163,6 +173897,10 @@
       "https://openalex.org/I226983648"
     ],
     "works_count": 6
+  },
+  "samatva kasat": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "samba dialimpa badji": {
     "institution_ids": [
@@ -171365,6 +174103,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "samir patro": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "samir sarieddine": {
     "institution_ids": [],
     "works_count": 1
@@ -171492,6 +174234,10 @@
     "institution_ids": [],
     "works_count": 5
   },
+  "samridh aggarwal": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "samridhi salwan": {
     "institution_ids": [],
     "works_count": 0
@@ -171525,6 +174271,10 @@
       "https://openalex.org/I219193219"
     ],
     "works_count": 1
+  },
+  "samson fraser": {
+    "institution_ids": [],
+    "works_count": 8
   },
   "samson komo": {
     "institution_ids": [
@@ -172220,6 +174970,10 @@
     ],
     "works_count": 1
   },
+  "sandesh darjee": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "sandesh kuikel": {
     "institution_ids": [
       "https://openalex.org/I155028946",
@@ -172400,6 +175154,10 @@
       "https://openalex.org/I157485424"
     ],
     "works_count": 17
+  },
+  "sangha ryu": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "sanghyeon jun": {
     "institution_ids": [
@@ -173062,6 +175820,12 @@
     ],
     "works_count": 1
   },
+  "saptaswa manna": {
+    "institution_ids": [
+      "https://openalex.org/I59270414"
+    ],
+    "works_count": 1
+  },
   "saqueb tanveer": {
     "institution_ids": [
       "https://openalex.org/I145894827"
@@ -173399,6 +176163,12 @@
     ],
     "works_count": 16
   },
+  "sarath yasodharan": {
+    "institution_ids": [
+      "https://openalex.org/I27804330"
+    ],
+    "works_count": 15
+  },
   "sarathkrishna swaminathan": {
     "institution_ids": [
       "https://openalex.org/I1341412227"
@@ -173545,6 +176315,12 @@
   "sarvesh dk": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "sarvesh kapre": {
+    "institution_ids": [
+      "https://openalex.org/I4405262393"
+    ],
+    "works_count": 120
   },
   "sarvesh madullapalli": {
     "institution_ids": [],
@@ -174660,6 +177436,12 @@
     ],
     "works_count": 4
   },
+  "sebastian e. schmittner": {
+    "institution_ids": [
+      "https://openalex.org/I180923762"
+    ],
+    "works_count": 9
+  },
   "sebastian eterovic": {
     "institution_ids": [
       "https://openalex.org/I129774422",
@@ -174768,6 +177550,10 @@
       "https://openalex.org/I83019370"
     ],
     "works_count": 10
+  },
+  "sebastian medina-vazquez": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "sebastian mengwall": {
     "institution_ids": [
@@ -175258,6 +178044,12 @@
     "institution_ids": [],
     "works_count": 3
   },
+  "selin atayeva": {
+    "institution_ids": [
+      "https://openalex.org/I241749"
+    ],
+    "works_count": 1
+  },
   "selin deniz akdogan": {
     "institution_ids": [],
     "works_count": 0
@@ -175273,6 +178065,10 @@
     "works_count": 1
   },
   "selly beyene": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "selma jawhari idrissi": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -175356,6 +178152,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "semyon s. borunov": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "sen hao kam": {
     "institution_ids": [],
     "works_count": 0
@@ -175393,6 +178193,12 @@
   "senbong gee": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "seng hak leng": {
+    "institution_ids": [
+      "https://openalex.org/I186365177"
+    ],
+    "works_count": 2
   },
   "senge zhang": {
     "institution_ids": [
@@ -175792,6 +178598,10 @@
     "institution_ids": [],
     "works_count": 4
   },
+  "sergei sleckskiy": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "sergei tilga": {
     "institution_ids": [
       "https://openalex.org/I19880235"
@@ -176053,6 +178863,10 @@
     ],
     "works_count": 66
   },
+  "sergio tinaharimanjaka": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "sergio turrado": {
     "institution_ids": [],
     "works_count": 0
@@ -176067,6 +178881,12 @@
   "serguey v. bogomolov": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "serhat har": {
+    "institution_ids": [
+      "https://openalex.org/I103703290"
+    ],
+    "works_count": 4
   },
   "serhii sukhorukov": {
     "institution_ids": [],
@@ -176231,6 +179051,10 @@
       "https://openalex.org/I120158604"
     ],
     "works_count": 102
+  },
+  "seunghee jwa": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "seunghyeop jeong": {
     "institution_ids": [
@@ -176699,6 +179523,14 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "shahlar meherrem": {
+    "institution_ids": [
+      "https://openalex.org/I59944920",
+      "https://openalex.org/I126595936",
+      "https://openalex.org/I4405285296"
+    ],
+    "works_count": 18
+  },
   "shahnawaz a. rather": {
     "institution_ids": [
       "https://openalex.org/I135388327"
@@ -176773,6 +179605,10 @@
       "https://openalex.org/I4210164149"
     ],
     "works_count": 5
+  },
+  "shai ardazi": {
+    "institution_ids": [],
+    "works_count": 2
   },
   "shai bagon": {
     "institution_ids": [
@@ -177709,6 +180545,12 @@
     ],
     "works_count": 1
   },
+  "shaul tolkowsky": {
+    "institution_ids": [
+      "https://openalex.org/I197251160"
+    ],
+    "works_count": 3
+  },
   "shauli ravfogel": {
     "institution_ids": [
       "https://openalex.org/I258800397",
@@ -177826,6 +180668,13 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "shawn hansen": {
+    "institution_ids": [
+      "https://openalex.org/I83019370",
+      "https://openalex.org/I4210106403"
+    ],
+    "works_count": 11
+  },
   "shawn hu": {
     "institution_ids": [
       "https://openalex.org/I4390039272",
@@ -177838,6 +180687,12 @@
       "https://openalex.org/I188538660"
     ],
     "works_count": 1
+  },
+  "shawn quek": {
+    "institution_ids": [
+      "https://openalex.org/I4210144008"
+    ],
+    "works_count": 5
   },
   "shawntel k. david": {
     "institution_ids": [
@@ -177874,6 +180729,12 @@
   "shayaan uddin": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "shayala yesmin": {
+    "institution_ids": [
+      "https://openalex.org/I63548447"
+    ],
+    "works_count": 3
   },
   "shayan amir": {
     "institution_ids": [
@@ -177976,6 +180837,10 @@
       "https://openalex.org/I142444530"
     ],
     "works_count": 20
+  },
+  "sheikh faez mahmud": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "sheikh khalid bin khalifa al nahyan": {
     "institution_ids": [],
@@ -178753,6 +181618,10 @@
     ],
     "works_count": 8
   },
+  "shern kai tan": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "sherry jiang": {
     "institution_ids": [
       "https://openalex.org/I86519309"
@@ -178920,6 +181789,12 @@
       "https://openalex.org/I133738476"
     ],
     "works_count": 3
+  },
+  "shifra reif": {
+    "institution_ids": [
+      "https://openalex.org/I13955877"
+    ],
+    "works_count": 16
   },
   "shigang ou": {
     "institution_ids": [
@@ -179210,6 +182085,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "shinena xiang": {
+    "institution_ids": [
+      "https://openalex.org/I151746483"
+    ],
+    "works_count": 1
+  },
   "shing hin lu": {
     "institution_ids": [],
     "works_count": 0
@@ -179302,6 +182183,13 @@
       "https://openalex.org/I197251160"
     ],
     "works_count": 1
+  },
+  "shira faigenbaum-golovin": {
+    "institution_ids": [
+      "https://openalex.org/I13955877",
+      "https://openalex.org/I170897317"
+    ],
+    "works_count": 38
   },
   "shira k. huizing lemstra": {
     "institution_ids": [
@@ -179406,6 +182294,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "shiv parsad": {
+    "institution_ids": [
+      "https://openalex.org/I4210112052"
+    ],
+    "works_count": 13
+  },
   "shiv vitaladevuni": {
     "institution_ids": [
       "https://openalex.org/I1311688040"
@@ -179505,6 +182399,12 @@
       "https://openalex.org/I1301507905"
     ],
     "works_count": 13
+  },
+  "shivani prabala": {
+    "institution_ids": [
+      "https://openalex.org/I27837315"
+    ],
+    "works_count": 3
   },
   "shivani samarla": {
     "institution_ids": [
@@ -179622,6 +182522,10 @@
     ],
     "works_count": 9
   },
+  "shivraj bhalekar": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "shivraj s. bhatti": {
     "institution_ids": [
       "https://openalex.org/I24603500",
@@ -179688,6 +182592,12 @@
       "https://openalex.org/I172675005"
     ],
     "works_count": 4
+  },
+  "shizhang fanga": {
+    "institution_ids": [
+      "https://openalex.org/I180726961"
+    ],
+    "works_count": 1
   },
   "shizhe cai": {
     "institution_ids": [
@@ -179984,6 +182894,10 @@
     ],
     "works_count": 2
   },
+  "shreshta shyamsundar": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "shreshth rai": {
     "institution_ids": [
       "https://openalex.org/I863896202"
@@ -180036,6 +182950,12 @@
   "shreyansh kansal": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "shreyansh swami": {
+    "institution_ids": [
+      "https://openalex.org/I204778367"
+    ],
+    "works_count": 3
   },
   "shreyansh tiwari": {
     "institution_ids": [
@@ -180389,6 +183309,12 @@
     ],
     "works_count": 1
   },
+  "shubham baid": {
+    "institution_ids": [
+      "https://openalex.org/I83737708"
+    ],
+    "works_count": 3
+  },
   "shubham barmase": {
     "institution_ids": [],
     "works_count": 7
@@ -180572,6 +183498,13 @@
       "https://openalex.org/I4210114444"
     ],
     "works_count": 41
+  },
+  "shuhang ji": {
+    "institution_ids": [
+      "https://openalex.org/I4405266026",
+      "https://openalex.org/I76130692"
+    ],
+    "works_count": 2
   },
   "shuhang xie": {
     "institution_ids": [
@@ -180770,6 +183703,10 @@
     ],
     "works_count": 1
   },
+  "shunta oi": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "shuntao yao": {
     "institution_ids": [
       "https://openalex.org/I99065089"
@@ -180873,6 +183810,10 @@
       "https://openalex.org/I99065089"
     ],
     "works_count": 1264
+  },
+  "shushawn saha": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "shusuke dochi": {
     "institution_ids": [
@@ -181252,6 +184193,12 @@
     ],
     "works_count": 14
   },
+  "siddhartha s. kausik": {
+    "institution_ids": [
+      "https://openalex.org/I4210118770"
+    ],
+    "works_count": 55
+  },
   "siddhartha sharan": {
     "institution_ids": [],
     "works_count": 1
@@ -181418,6 +184365,10 @@
   "siena van schaick": {
     "institution_ids": [],
     "works_count": 2
+  },
+  "sierra rowley": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "sietse b. reintsema": {
     "institution_ids": [
@@ -181600,6 +184551,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "silvia barnes": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "silvia espino": {
     "institution_ids": [
       "https://openalex.org/I80606768"
@@ -181631,6 +184586,10 @@
     "works_count": 12
   },
   "silvia spinato": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "silvia srebreva": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -181911,6 +184870,12 @@
       "https://openalex.org/I141568987"
     ],
     "works_count": 295
+  },
+  "simon blackhurst": {
+    "institution_ids": [
+      "https://openalex.org/I78577930"
+    ],
+    "works_count": 1
   },
   "simon bohi": {
     "institution_ids": [
@@ -182474,6 +185439,14 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "simone vigasio": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "simonee ezekiel m. mariquit": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "simonetta bodojra": {
     "institution_ids": [],
     "works_count": 1
@@ -182794,6 +185767,10 @@
       "https://openalex.org/I185261750"
     ],
     "works_count": 1
+  },
+  "siva rama krishna kottapallia": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "siva reddy": {
     "institution_ids": [
@@ -183189,6 +186166,10 @@
     ],
     "works_count": 6
   },
+  "sm maksudul alam": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "smarak kanjilal": {
     "institution_ids": [],
     "works_count": 3
@@ -183345,6 +186326,12 @@
   "sofia k. pontys": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "sofia kampouridou": {
+    "institution_ids": [
+      "https://openalex.org/I162714631"
+    ],
+    "works_count": 1
   },
   "sofia kostandian": {
     "institution_ids": [
@@ -183537,6 +186524,10 @@
     "works_count": 0
   },
   "soham raychaudhuri": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "soham santra": {
     "institution_ids": [],
     "works_count": 0
   },
@@ -183793,6 +186784,12 @@
       "https://openalex.org/I153267046"
     ],
     "works_count": 7
+  },
+  "sonia petschick": {
+    "institution_ids": [
+      "https://openalex.org/I167360494"
+    ],
+    "works_count": 1
   },
   "sonja ebey": {
     "institution_ids": [],
@@ -184259,6 +187256,10 @@
     ],
     "works_count": 4
   },
+  "souhil ouchene": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "soujanya datta": {
     "institution_ids": [
       "https://openalex.org/I16019930",
@@ -184688,6 +187689,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "sreedeepthi ramanath": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "sreehari harikesh": {
     "institution_ids": [],
     "works_count": 0
@@ -184793,6 +187798,12 @@
   "sreyas chaithanya": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "sreyas k": {
+    "institution_ids": [
+      "https://openalex.org/I4405272783"
+    ],
+    "works_count": 2
   },
   "sreyas venkataraman": {
     "institution_ids": [
@@ -184954,6 +187965,12 @@
       "https://openalex.org/I59553526"
     ],
     "works_count": 17
+  },
+  "srikrishna bangalore raghu": {
+    "institution_ids": [
+      "https://openalex.org/I188538660"
+    ],
+    "works_count": 3
   },
   "srinanditha kamath": {
     "institution_ids": [],
@@ -186044,6 +189061,10 @@
     ],
     "works_count": 3
   },
+  "stephen a. adeoye": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "stephen d. billings": {
     "institution_ids": [
       "https://openalex.org/I141945490"
@@ -186231,6 +189252,20 @@
       "https://openalex.org/I1311688040"
     ],
     "works_count": 12
+  },
+  "steve hawken": {
+    "institution_ids": [
+      "https://openalex.org/I4388482656",
+      "https://openalex.org/I153718931",
+      "https://openalex.org/I4210147079",
+      "https://openalex.org/I2799330578",
+      "https://openalex.org/I2800722420",
+      "https://openalex.org/I67031392",
+      "https://openalex.org/I4405273300",
+      "https://openalex.org/I4405290743",
+      "https://openalex.org/I282179226"
+    ],
+    "works_count": 226
   },
   "steve huntsman": {
     "institution_ids": [
@@ -186916,6 +189951,12 @@
     ],
     "works_count": 61
   },
+  "suh yoon jeon": {
+    "institution_ids": [
+      "https://openalex.org/I139264467"
+    ],
+    "works_count": 4
+  },
   "suhaas garre": {
     "institution_ids": [
       "https://openalex.org/I4210087915"
@@ -187001,6 +190042,10 @@
       "https://openalex.org/I4210144143"
     ],
     "works_count": 4
+  },
+  "suijie wan": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "suil hwang": {
     "institution_ids": [
@@ -187224,6 +190269,10 @@
       "https://openalex.org/I201384688"
     ],
     "works_count": 6
+  },
+  "suman mahaka": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "suman navaratnarajah": {
     "institution_ids": [
@@ -187587,6 +190636,13 @@
     ],
     "works_count": 1
   },
+  "suozhao ji": {
+    "institution_ids": [
+      "https://openalex.org/I4391767781",
+      "https://openalex.org/I82880672"
+    ],
+    "works_count": 3
+  },
   "supanart barnsongkit": {
     "institution_ids": [
       "https://openalex.org/I78577930"
@@ -187629,6 +190685,12 @@
   "supercdms collaboration": {
     "institution_ids": [],
     "works_count": 4
+  },
+  "supiryo datta": {
+    "institution_ids": [
+      "https://openalex.org/I219193219"
+    ],
+    "works_count": 1
   },
   "suprabh dhakal": {
     "institution_ids": [
@@ -188241,6 +191303,12 @@
   },
   "svetlana kurtsman": {
     "institution_ids": [],
+    "works_count": 1
+  },
+  "svetlana kuziakina": {
+    "institution_ids": [
+      "https://openalex.org/I4405257232"
+    ],
     "works_count": 1
   },
   "svetlana strunjas": {
@@ -189605,6 +192673,12 @@
     ],
     "works_count": 26
   },
+  "taichi endo": {
+    "institution_ids": [
+      "https://openalex.org/I131231118"
+    ],
+    "works_count": 6
+  },
   "taichi kamagami": {
     "institution_ids": [],
     "works_count": 1
@@ -189682,6 +192756,12 @@
   "taisei ukon": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "taishi yamaoka": {
+    "institution_ids": [
+      "https://openalex.org/I150744194"
+    ],
+    "works_count": 5
   },
   "taisia kameneva": {
     "institution_ids": [
@@ -189791,6 +192871,12 @@
       "https://openalex.org/I96036126"
     ],
     "works_count": 76
+  },
+  "takara kondo": {
+    "institution_ids": [
+      "https://openalex.org/I146516829"
+    ],
+    "works_count": 2
   },
   "takashi shimokawabe": {
     "institution_ids": [
@@ -190204,6 +193290,12 @@
     ],
     "works_count": 9
   },
+  "tan nhat tran": {
+    "institution_ids": [
+      "https://openalex.org/I123946342"
+    ],
+    "works_count": 22
+  },
   "tan phuong dong le": {
     "institution_ids": [
       "https://openalex.org/I3129492623",
@@ -190463,6 +193555,18 @@
       "https://openalex.org/I4210114444"
     ],
     "works_count": 20
+  },
+  "tannistha maiti": {
+    "institution_ids": [
+      "https://openalex.org/I876193797"
+    ],
+    "works_count": 24
+  },
+  "tansheng zhu": {
+    "institution_ids": [
+      "https://openalex.org/I99065089"
+    ],
+    "works_count": 3
   },
   "tanuj taneja": {
     "institution_ids": [],
@@ -191202,6 +194306,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "tehila pelled": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "teja emmey": {
     "institution_ids": [],
     "works_count": 1
@@ -191346,6 +194454,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "temurbek mirzayev": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "ten cheer quek": {
     "institution_ids": [
       "https://openalex.org/I4210116917",
@@ -191437,6 +194549,12 @@
       "https://openalex.org/I204722609"
     ],
     "works_count": 2
+  },
+  "teodor v. marinov": {
+    "institution_ids": [
+      "https://openalex.org/I1291425158"
+    ],
+    "works_count": 24
   },
   "teppei iwamoto": {
     "institution_ids": [
@@ -191557,6 +194675,12 @@
       "https://openalex.org/I4210119507"
     ],
     "works_count": 241
+  },
+  "teruhisa tsuda": {
+    "institution_ids": [
+      "https://openalex.org/I111428342"
+    ],
+    "works_count": 33
   },
   "teruhito iida": {
     "institution_ids": [
@@ -191961,6 +195085,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "the isolde collaboration": {
+    "institution_ids": [
+      "https://openalex.org/I67311998"
+    ],
+    "works_count": 13
+  },
   "the jdiscs collaboration": {
     "institution_ids": [],
     "works_count": 0
@@ -192333,6 +195463,13 @@
       "https://openalex.org/I1291425158"
     ],
     "works_count": 6
+  },
+  "thi bich ngoc dong": {
+    "institution_ids": [
+      "https://openalex.org/I3129492623",
+      "https://openalex.org/I4405277811"
+    ],
+    "works_count": 137
   },
   "thi thanh tu le": {
     "institution_ids": [
@@ -192766,6 +195903,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "thomas aubrun": {
+    "institution_ids": [
+      "https://openalex.org/I4210155862"
+    ],
+    "works_count": 1
+  },
   "thomas auligne": {
     "institution_ids": [
       "https://openalex.org/I2799356940"
@@ -193019,6 +196162,10 @@
     ],
     "works_count": 355
   },
+  "thomas julsgaard": {
+    "institution_ids": [],
+    "works_count": 4
+  },
   "thomas jung spier": {
     "institution_ids": [
       "https://openalex.org/I110200422"
@@ -193030,6 +196177,12 @@
       "https://openalex.org/I181369854"
     ],
     "works_count": 27
+  },
+  "thomas kornack": {
+    "institution_ids": [
+      "https://openalex.org/I4210165276"
+    ],
+    "works_count": 65
   },
   "thomas kraxner": {
     "institution_ids": [
@@ -193378,6 +196531,13 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "thomas vecchiato": {
+    "institution_ids": [
+      "https://openalex.org/I124055696",
+      "https://openalex.org/I4210100430"
+    ],
+    "works_count": 4
+  },
   "thomas verelst": {
     "institution_ids": [
       "https://openalex.org/I99464096"
@@ -193692,6 +196852,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "tianci yangfeng": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "tianen shen": {
     "institution_ids": [
       "https://openalex.org/I4210090328",
@@ -193895,6 +197059,13 @@
       "https://openalex.org/I30809798"
     ],
     "works_count": 1
+  },
+  "tianshang shang": {
+    "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I2800570007"
+    ],
+    "works_count": 11
   },
   "tianshun tan": {
     "institution_ids": [
@@ -194196,6 +197367,10 @@
       "https://openalex.org/I83467386"
     ],
     "works_count": 11
+  },
+  "tiesong jiang": {
+    "institution_ids": [],
+    "works_count": 2
   },
   "tieyan si": {
     "institution_ids": [
@@ -194793,6 +197968,19 @@
       "https://openalex.org/I75027704"
     ],
     "works_count": 53
+  },
+  "timothy t. duignan": {
+    "institution_ids": [
+      "https://openalex.org/I165143802",
+      "https://openalex.org/I4405290495"
+    ],
+    "works_count": 69
+  },
+  "timothy vasen": {
+    "institution_ids": [
+      "https://openalex.org/I2948394018"
+    ],
+    "works_count": 33
   },
   "timothy vitkin": {
     "institution_ids": [],
@@ -196720,6 +199908,10 @@
     "institution_ids": [],
     "works_count": 211
   },
+  "travis lelle": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "travis s. metcalfe": {
     "institution_ids": [
       "https://openalex.org/I1298453700"
@@ -196875,6 +200067,12 @@
   "tristan bishop": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "tristan boedts": {
+    "institution_ids": [
+      "https://openalex.org/I39555362"
+    ],
+    "works_count": 7
   },
   "tristan buckmaster": {
     "institution_ids": [
@@ -197554,6 +200752,17 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "tue minh truong": {
+    "institution_ids": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I154526488",
+      "https://openalex.org/I2279609970",
+      "https://openalex.org/I2800921988",
+      "https://openalex.org/I3018718406",
+      "https://openalex.org/I4387152542"
+    ],
+    "works_count": 10
+  },
   "tugba erpek": {
     "institution_ids": [
       "https://openalex.org/I859038795"
@@ -197579,6 +200788,12 @@
   "tuhin kanti sharma": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "tuhin subhra de": {
+    "institution_ids": [
+      "https://openalex.org/I145894827"
+    ],
+    "works_count": 4
   },
   "tuhin subhra mahato": {
     "institution_ids": [
@@ -198034,6 +201249,12 @@
     ],
     "works_count": 26
   },
+  "u. merino": {
+    "institution_ids": [
+      "https://openalex.org/I11944219"
+    ],
+    "works_count": 28
+  },
   "u. najar": {
     "institution_ids": [
       "https://openalex.org/I27804330"
@@ -198488,6 +201709,12 @@
     "institution_ids": [],
     "works_count": 17
   },
+  "upendra yanamandra seetharaman": {
+    "institution_ids": [
+      "https://openalex.org/I74973139"
+    ],
+    "works_count": 1
+  },
   "upneet singh": {
     "institution_ids": [
       "https://openalex.org/I1303444417",
@@ -198716,6 +201943,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "v. a. pimkina": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "v. b. martinez": {
     "institution_ids": [
       "https://openalex.org/I4210125355",
@@ -198738,6 +201969,12 @@
     ],
     "works_count": 75
   },
+  "v. capalbo": {
+    "institution_ids": [
+      "https://openalex.org/I861853513"
+    ],
+    "works_count": 35
+  },
   "v. cizkova": {
     "institution_ids": [
       "https://openalex.org/I193700539"
@@ -198758,6 +201995,10 @@
       "https://openalex.org/I118501908"
     ],
     "works_count": 1
+  },
+  "v. f. semichev": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "v. faramaz-gorka (department of astronomy and steward observatory": {
     "institution_ids": [],
@@ -198869,6 +202110,13 @@
       "https://openalex.org/I4405263767"
     ],
     "works_count": 20
+  },
+  "v. s. maduri": {
+    "institution_ids": [
+      "https://openalex.org/I221092938",
+      "https://openalex.org/I3133391162"
+    ],
+    "works_count": 9
   },
   "v. s. srividhya": {
     "institution_ids": [
@@ -199131,6 +202379,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "vaibhav silmana": {
+    "institution_ids": [
+      "https://openalex.org/I68891433"
+    ],
+    "works_count": 2
+  },
   "vaibhavi chidella": {
     "institution_ids": [],
     "works_count": 1
@@ -199158,6 +202412,10 @@
       "https://openalex.org/I134892692"
     ],
     "works_count": 1
+  },
+  "vaios konstantopoulos": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "vaishak girish kumar": {
     "institution_ids": [
@@ -199273,6 +202531,12 @@
   "valentin jay blanchard": {
     "institution_ids": [],
     "works_count": 3
+  },
+  "valentin kubler": {
+    "institution_ids": [
+      "https://openalex.org/I4210155862"
+    ],
+    "works_count": 1
   },
   "valentin nico": {
     "institution_ids": [],
@@ -200335,6 +203599,10 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "venkat anand reddy shoda": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "venkat chandar": {
     "institution_ids": [
       "https://openalex.org/I2799548008"
@@ -200356,6 +203624,12 @@
   "venkat n. vedam": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "venkata anoop suhas kumar morisetty": {
+    "institution_ids": [
+      "https://openalex.org/I78577930"
+    ],
+    "works_count": 1
   },
   "venkata bhuvan kosuru": {
     "institution_ids": [
@@ -201292,6 +204566,10 @@
     ],
     "works_count": 1
   },
+  "vihaan vajpeyi": {
+    "institution_ids": [],
+    "works_count": 4
+  },
   "vihan tiwari": {
     "institution_ids": [
       "https://openalex.org/I4405281906"
@@ -201459,6 +204737,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "viktor shchastnyi": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "viktor sumida": {
     "institution_ids": [
       "https://openalex.org/I122411786",
@@ -201588,6 +204870,12 @@
       "https://openalex.org/I4387152565"
     ],
     "works_count": 51
+  },
+  "vilton pinheiro": {
+    "institution_ids": [
+      "https://openalex.org/I126158947"
+    ],
+    "works_count": 28
   },
   "vim vanderbauwhede": {
     "institution_ids": [],
@@ -202347,6 +205635,10 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "vishnu s. chinta": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "vishnu tanpure": {
     "institution_ids": [
       "https://openalex.org/I878213199"
@@ -202837,6 +206129,12 @@
     ],
     "works_count": 8
   },
+  "vladimir pascalutsa": {
+    "institution_ids": [
+      "https://openalex.org/I197323543"
+    ],
+    "works_count": 172
+  },
   "vladimir poludnyakov": {
     "institution_ids": [],
     "works_count": 1
@@ -203130,6 +206428,10 @@
     "institution_ids": [],
     "works_count": 2
   },
+  "vova zakharov": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "vp binu": {
     "institution_ids": [
       "https://openalex.org/I20497027"
@@ -203224,6 +206526,12 @@
       "https://openalex.org/I27837315"
     ],
     "works_count": 2
+  },
+  "vu tuan dat pham": {
+    "institution_ids": [
+      "https://openalex.org/I94518387"
+    ],
+    "works_count": 3
   },
   "vu xuan hung": {
     "institution_ids": [
@@ -203666,6 +206974,10 @@
     "institution_ids": [],
     "works_count": 10
   },
+  "wanbing liao": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "wancai guo": {
     "institution_ids": [
       "https://openalex.org/I102208913",
@@ -203865,6 +207177,10 @@
       "https://openalex.org/I4210127055"
     ],
     "works_count": 15
+  },
+  "wanyuan guan": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "wanyun si": {
     "institution_ids": [],
@@ -204099,6 +207415,10 @@
     ],
     "works_count": 2
   },
+  "wei zer lim": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "wei zhu (tsinghua)": {
     "institution_ids": [],
     "works_count": 0
@@ -204294,6 +207614,10 @@
     ],
     "works_count": 6
   },
+  "wellington jonathan de souza rodrigues": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "wells hero": {
     "institution_ids": [
       "https://openalex.org/I91045830"
@@ -204485,6 +207809,10 @@
       "https://openalex.org/I4210099466"
     ],
     "works_count": 19
+  },
+  "wensheng you": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "wenshuai jie": {
     "institution_ids": [],
@@ -205273,6 +208601,12 @@
     ],
     "works_count": 7
   },
+  "willy arison andriambolamanana": {
+    "institution_ids": [
+      "https://openalex.org/I4210112059"
+    ],
+    "works_count": 1
+  },
   "willy ssengooba": {
     "institution_ids": [
       "https://openalex.org/I72227227"
@@ -205341,6 +208675,12 @@
   "winso chen": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "winston la": {
+    "institution_ids": [
+      "https://openalex.org/I4210129319"
+    ],
+    "works_count": 33
   },
   "winston zha": {
     "institution_ids": [],
@@ -205678,6 +209018,10 @@
     ],
     "works_count": 66
   },
+  "wu-xuan su": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "wudong shen": {
     "institution_ids": [
       "https://openalex.org/I19820366",
@@ -205948,6 +209292,12 @@
       "https://openalex.org/I4405254681"
     ],
     "works_count": 46
+  },
+  "xavier ramus": {
+    "institution_ids": [
+      "https://openalex.org/I138006243"
+    ],
+    "works_count": 2
   },
   "xavier schepler": {
     "institution_ids": [
@@ -206479,6 +209829,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "xiangbin wei": {
+    "institution_ids": [
+      "https://openalex.org/I180726961"
+    ],
+    "works_count": 1
+  },
   "xiangchen song": {
     "institution_ids": [
       "https://openalex.org/I24185976",
@@ -206682,6 +210038,12 @@
       "https://openalex.org/I4391768015"
     ],
     "works_count": 4
+  },
+  "xianjun sam zheng": {
+    "institution_ids": [
+      "https://openalex.org/I99065089"
+    ],
+    "works_count": 53
   },
   "xianling mu": {
     "institution_ids": [
@@ -207219,6 +210581,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "xiaoyi joye mao": {
+    "institution_ids": [],
+    "works_count": 1
+  },
   "xiaoyin sha": {
     "institution_ids": [
       "https://openalex.org/I87445476"
@@ -207289,6 +210655,12 @@
   "xijia lou": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "xijian deng": {
+    "institution_ids": [
+      "https://openalex.org/I87445476"
+    ],
+    "works_count": 3
   },
   "xijian ju": {
     "institution_ids": [
@@ -207489,6 +210861,12 @@
   "xin yang soo": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "xin-jia hou": {
+    "institution_ids": [
+      "https://openalex.org/I55022517"
+    ],
+    "works_count": 27
   },
   "xinag wei": {
     "institution_ids": [],
@@ -208362,6 +211740,10 @@
     ],
     "works_count": 2
   },
+  "xixi rao": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "xixiong tang": {
     "institution_ids": [],
     "works_count": 0
@@ -208472,6 +211854,10 @@
       "https://openalex.org/I87445476"
     ],
     "works_count": 17
+  },
+  "xuande wang": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "xuandong zhao": {
     "institution_ids": [
@@ -209205,6 +212591,10 @@
     ],
     "works_count": 4
   },
+  "yaman yesilnur": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "yamato hokari": {
     "institution_ids": [],
     "works_count": 0
@@ -209576,6 +212966,12 @@
     "institution_ids": [],
     "works_count": 1
   },
+  "yaniv leviathan": {
+    "institution_ids": [
+      "https://openalex.org/I1291425158"
+    ],
+    "works_count": 10
+  },
   "yaniv menasherov": {
     "institution_ids": [],
     "works_count": 0
@@ -209591,6 +212987,10 @@
       "https://openalex.org/I4405290045"
     ],
     "works_count": 12
+  },
+  "yanjian zou": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "yanjinghao xu": {
     "institution_ids": [
@@ -209877,6 +213277,219 @@
       "https://openalex.org/I4391767798"
     ],
     "works_count": 72
+  },
+  "yanze yuan": {
+    "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I76130692",
+      "https://openalex.org/I4210165038",
+      "https://openalex.org/I126520041",
+      "https://openalex.org/I200296433",
+      "https://openalex.org/I204983213",
+      "https://openalex.org/I20231570",
+      "https://openalex.org/I87445476",
+      "https://openalex.org/I2722730",
+      "https://openalex.org/I194450716",
+      "https://openalex.org/I180726961",
+      "https://openalex.org/I31683504",
+      "https://openalex.org/I4210130930",
+      "https://openalex.org/I82880672",
+      "https://openalex.org/I148099405",
+      "https://openalex.org/I158842170",
+      "https://openalex.org/I163340411",
+      "https://openalex.org/I47720641",
+      "https://openalex.org/I80947539",
+      "https://openalex.org/I92403157",
+      "https://openalex.org/I43337087",
+      "https://openalex.org/I180585399",
+      "https://openalex.org/I55654194",
+      "https://openalex.org/I143593769",
+      "https://openalex.org/I24943067",
+      "https://openalex.org/I88372448",
+      "https://openalex.org/I113940042",
+      "https://openalex.org/I134687103",
+      "https://openalex.org/I151727225",
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I21193070",
+      "https://openalex.org/I2801228662",
+      "https://openalex.org/I37461747",
+      "https://openalex.org/I4210124809",
+      "https://openalex.org/I4210125137",
+      "https://openalex.org/I4210141483",
+      "https://openalex.org/I4210159876",
+      "https://openalex.org/I4210160344",
+      "https://openalex.org/I4391767789",
+      "https://openalex.org/I75955062",
+      "https://openalex.org/I165932596",
+      "https://openalex.org/I148128674",
+      "https://openalex.org/I10660446",
+      "https://openalex.org/I114539943",
+      "https://openalex.org/I117532281",
+      "https://openalex.org/I134738993",
+      "https://openalex.org/I139660479",
+      "https://openalex.org/I139759216",
+      "https://openalex.org/I200769079",
+      "https://openalex.org/I22046295",
+      "https://openalex.org/I24185976",
+      "https://openalex.org/I2801051648",
+      "https://openalex.org/I34155123",
+      "https://openalex.org/I37796252",
+      "https://openalex.org/I38877650",
+      "https://openalex.org/I3923682",
+      "https://openalex.org/I41208885",
+      "https://openalex.org/I4210092888",
+      "https://openalex.org/I4210101301",
+      "https://openalex.org/I4210119234",
+      "https://openalex.org/I4210141476",
+      "https://openalex.org/I4210142484",
+      "https://openalex.org/I4210145761",
+      "https://openalex.org/I4210146008",
+      "https://openalex.org/I4210147887",
+      "https://openalex.org/I4210152006",
+      "https://openalex.org/I4210160793",
+      "https://openalex.org/I4210165339",
+      "https://openalex.org/I4391767653",
+      "https://openalex.org/I4391768267",
+      "https://openalex.org/I4405259713",
+      "https://openalex.org/I55712492",
+      "https://openalex.org/I75390827",
+      "https://openalex.org/I78978612",
+      "https://openalex.org/I83019370",
+      "https://openalex.org/I881766915",
+      "https://openalex.org/I89652312",
+      "https://openalex.org/I98285908",
+      "https://openalex.org/I123387679",
+      "https://openalex.org/I37802460",
+      "https://openalex.org/I4210102412",
+      "https://openalex.org/I4392738151",
+      "https://openalex.org/I100188998",
+      "https://openalex.org/I106079672",
+      "https://openalex.org/I107851509",
+      "https://openalex.org/I10899854",
+      "https://openalex.org/I114117164",
+      "https://openalex.org/I115592961",
+      "https://openalex.org/I116953780",
+      "https://openalex.org/I124644866",
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I132369690",
+      "https://openalex.org/I133868755",
+      "https://openalex.org/I135237710",
+      "https://openalex.org/I135714990",
+      "https://openalex.org/I135905480",
+      "https://openalex.org/I150468666",
+      "https://openalex.org/I154093214",
+      "https://openalex.org/I157773358",
+      "https://openalex.org/I159948400",
+      "https://openalex.org/I16365422",
+      "https://openalex.org/I168879160",
+      "https://openalex.org/I181326427",
+      "https://openalex.org/I183519381",
+      "https://openalex.org/I187400657",
+      "https://openalex.org/I197869895",
+      "https://openalex.org/I204512498",
+      "https://openalex.org/I205237279",
+      "https://openalex.org/I2250955327",
+      "https://openalex.org/I23632641",
+      "https://openalex.org/I27357992",
+      "https://openalex.org/I27781120",
+      "https://openalex.org/I2799293361",
+      "https://openalex.org/I2802148028",
+      "https://openalex.org/I2802624667",
+      "https://openalex.org/I2802939634",
+      "https://openalex.org/I3017480383",
+      "https://openalex.org/I3133055985",
+      "https://openalex.org/I31637741",
+      "https://openalex.org/I33213144",
+      "https://openalex.org/I34949971",
+      "https://openalex.org/I4210089584",
+      "https://openalex.org/I4210092495",
+      "https://openalex.org/I4210093194",
+      "https://openalex.org/I4210093964",
+      "https://openalex.org/I4210097978",
+      "https://openalex.org/I4210099069",
+      "https://openalex.org/I4210099329",
+      "https://openalex.org/I4210100934",
+      "https://openalex.org/I4210101660",
+      "https://openalex.org/I4210106108",
+      "https://openalex.org/I4210108244",
+      "https://openalex.org/I4210110024",
+      "https://openalex.org/I4210111013",
+      "https://openalex.org/I4210112150",
+      "https://openalex.org/I4210112820",
+      "https://openalex.org/I4210113795",
+      "https://openalex.org/I4210116117",
+      "https://openalex.org/I4210119098",
+      "https://openalex.org/I4210119392",
+      "https://openalex.org/I4210119648",
+      "https://openalex.org/I4210124606",
+      "https://openalex.org/I4210126304",
+      "https://openalex.org/I4210126517",
+      "https://openalex.org/I4210127646",
+      "https://openalex.org/I4210131271",
+      "https://openalex.org/I4210131919",
+      "https://openalex.org/I4210133534",
+      "https://openalex.org/I4210134251",
+      "https://openalex.org/I4210134523",
+      "https://openalex.org/I4210135723",
+      "https://openalex.org/I4210137180",
+      "https://openalex.org/I4210137199",
+      "https://openalex.org/I4210137355",
+      "https://openalex.org/I4210137700",
+      "https://openalex.org/I4210138501",
+      "https://openalex.org/I4210140493",
+      "https://openalex.org/I4210141942",
+      "https://openalex.org/I4210147708",
+      "https://openalex.org/I4210149132",
+      "https://openalex.org/I4210150858",
+      "https://openalex.org/I4210154954",
+      "https://openalex.org/I4210155088",
+      "https://openalex.org/I4210156066",
+      "https://openalex.org/I4210158097",
+      "https://openalex.org/I4210159257",
+      "https://openalex.org/I4210159575",
+      "https://openalex.org/I4210161896",
+      "https://openalex.org/I4210163952",
+      "https://openalex.org/I4210164580",
+      "https://openalex.org/I4210164804",
+      "https://openalex.org/I4385474403",
+      "https://openalex.org/I4390039307",
+      "https://openalex.org/I4391767650",
+      "https://openalex.org/I4391767693",
+      "https://openalex.org/I4391767704",
+      "https://openalex.org/I4391767757",
+      "https://openalex.org/I4391767758",
+      "https://openalex.org/I4391767812",
+      "https://openalex.org/I4391767941",
+      "https://openalex.org/I4391768004",
+      "https://openalex.org/I4391768043",
+      "https://openalex.org/I4391768097",
+      "https://openalex.org/I4391768132",
+      "https://openalex.org/I4391768155",
+      "https://openalex.org/I4391768273",
+      "https://openalex.org/I4405253843",
+      "https://openalex.org/I4405265946",
+      "https://openalex.org/I4405273316",
+      "https://openalex.org/I4405273327",
+      "https://openalex.org/I4405273710",
+      "https://openalex.org/I4405278484",
+      "https://openalex.org/I4405279923",
+      "https://openalex.org/I44673925",
+      "https://openalex.org/I47689461",
+      "https://openalex.org/I50632499",
+      "https://openalex.org/I5740404",
+      "https://openalex.org/I75059550",
+      "https://openalex.org/I91125648",
+      "https://openalex.org/I95457486",
+      "https://openalex.org/I96908189",
+      "https://openalex.org/I99065089"
+    ],
+    "works_count": 542
+  },
+  "yanzuo jiang": {
+    "institution_ids": [
+      "https://openalex.org/I183067930"
+    ],
+    "works_count": 5
   },
   "yao david kolegain": {
     "institution_ids": [],
@@ -210584,6 +214197,13 @@
     ],
     "works_count": 29
   },
+  "yawar siddiqui": {
+    "institution_ids": [
+      "https://openalex.org/I62916508",
+      "https://openalex.org/I4210114444"
+    ],
+    "works_count": 19
+  },
   "yawara ishida": {
     "institution_ids": [
       "https://openalex.org/I4405264993"
@@ -210599,6 +214219,258 @@
   "yaxi qu": {
     "institution_ids": [],
     "works_count": 0
+  },
+  "yaxing yu": {
+    "institution_ids": [
+      "https://openalex.org/I183519381",
+      "https://openalex.org/I200296433",
+      "https://openalex.org/I76130692",
+      "https://openalex.org/I129708740",
+      "https://openalex.org/I17747738",
+      "https://openalex.org/I114539943",
+      "https://openalex.org/I4210161528",
+      "https://openalex.org/I2802939634",
+      "https://openalex.org/I151075929",
+      "https://openalex.org/I24943067",
+      "https://openalex.org/I191208505",
+      "https://openalex.org/I3133055985",
+      "https://openalex.org/I83519826",
+      "https://openalex.org/I2800232565",
+      "https://openalex.org/I87780372",
+      "https://openalex.org/I4210153550",
+      "https://openalex.org/I99065089",
+      "https://openalex.org/I154099455",
+      "https://openalex.org/I2801228662",
+      "https://openalex.org/I4210148790",
+      "https://openalex.org/I4210158318",
+      "https://openalex.org/I101479585",
+      "https://openalex.org/I4210147433",
+      "https://openalex.org/I4210100868",
+      "https://openalex.org/I4210141683",
+      "https://openalex.org/I4210140680",
+      "https://openalex.org/I2802390878",
+      "https://openalex.org/I4210153519",
+      "https://openalex.org/I3923682",
+      "https://openalex.org/I4210121586",
+      "https://openalex.org/I4210122705",
+      "https://openalex.org/I4210128075",
+      "https://openalex.org/I4210163399",
+      "https://openalex.org/I82880672",
+      "https://openalex.org/I163151501",
+      "https://openalex.org/I191996457",
+      "https://openalex.org/I4210097509",
+      "https://openalex.org/I4210129459",
+      "https://openalex.org/I4210166576",
+      "https://openalex.org/I4210160531",
+      "https://openalex.org/I1294606314",
+      "https://openalex.org/I3017480383",
+      "https://openalex.org/I4210119028",
+      "https://openalex.org/I4210131174",
+      "https://openalex.org/I4210140813",
+      "https://openalex.org/I4210147332",
+      "https://openalex.org/I4210099373",
+      "https://openalex.org/I157773358",
+      "https://openalex.org/I4210086248",
+      "https://openalex.org/I4210087691",
+      "https://openalex.org/I4210105514",
+      "https://openalex.org/I4210141458",
+      "https://openalex.org/I53411278",
+      "https://openalex.org/I121691239",
+      "https://openalex.org/I111381250",
+      "https://openalex.org/I117331123",
+      "https://openalex.org/I148128674",
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210103957",
+      "https://openalex.org/I4210112065",
+      "https://openalex.org/I4210116517",
+      "https://openalex.org/I4210121761",
+      "https://openalex.org/I4210124971",
+      "https://openalex.org/I4210141161",
+      "https://openalex.org/I4210152119",
+      "https://openalex.org/I4210153274",
+      "https://openalex.org/I4210159575",
+      "https://openalex.org/I4210163933",
+      "https://openalex.org/I4210097945",
+      "https://openalex.org/I118783713",
+      "https://openalex.org/I4210092004",
+      "https://openalex.org/I108688024",
+      "https://openalex.org/I169071405",
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I24185976",
+      "https://openalex.org/I4210098734",
+      "https://openalex.org/I4210113011",
+      "https://openalex.org/I4210113495",
+      "https://openalex.org/I4210116071",
+      "https://openalex.org/I4210117763",
+      "https://openalex.org/I4210121744",
+      "https://openalex.org/I4210127074",
+      "https://openalex.org/I4210132375",
+      "https://openalex.org/I4210139110",
+      "https://openalex.org/I4210140800",
+      "https://openalex.org/I4210157729",
+      "https://openalex.org/I4210158774",
+      "https://openalex.org/I4210161896",
+      "https://openalex.org/I4210165038",
+      "https://openalex.org/I4391767906",
+      "https://openalex.org/I4405273316",
+      "https://openalex.org/I5740404",
+      "https://openalex.org/I80947539",
+      "https://openalex.org/I111950717",
+      "https://openalex.org/I151746483",
+      "https://openalex.org/I4210146387",
+      "https://openalex.org/I133868755",
+      "https://openalex.org/I14116566",
+      "https://openalex.org/I151893264",
+      "https://openalex.org/I158842170",
+      "https://openalex.org/I162868743",
+      "https://openalex.org/I176834541",
+      "https://openalex.org/I2801518579",
+      "https://openalex.org/I37461747",
+      "https://openalex.org/I4210088328",
+      "https://openalex.org/I4210095527",
+      "https://openalex.org/I4210099937",
+      "https://openalex.org/I4210100830",
+      "https://openalex.org/I4210102371",
+      "https://openalex.org/I4210102855",
+      "https://openalex.org/I4210106405",
+      "https://openalex.org/I4210110525",
+      "https://openalex.org/I4210115644",
+      "https://openalex.org/I4210115910",
+      "https://openalex.org/I4210125137",
+      "https://openalex.org/I4210130148",
+      "https://openalex.org/I4210132813",
+      "https://openalex.org/I4210133251",
+      "https://openalex.org/I4210137355",
+      "https://openalex.org/I4210138078",
+      "https://openalex.org/I4210158865",
+      "https://openalex.org/I4210159428",
+      "https://openalex.org/I4391767653",
+      "https://openalex.org/I4392738151",
+      "https://openalex.org/I4405260818",
+      "https://openalex.org/I4405261136",
+      "https://openalex.org/I4405277390",
+      "https://openalex.org/I47720641",
+      "https://openalex.org/I49934816",
+      "https://openalex.org/I58200834",
+      "https://openalex.org/I76214153",
+      "https://openalex.org/I91656880",
+      "https://openalex.org/I4210122157",
+      "https://openalex.org/I12411659",
+      "https://openalex.org/I4210120223",
+      "https://openalex.org/I106079672",
+      "https://openalex.org/I119203015",
+      "https://openalex.org/I12079687",
+      "https://openalex.org/I1293718874",
+      "https://openalex.org/I137506752",
+      "https://openalex.org/I141568987",
+      "https://openalex.org/I141649914",
+      "https://openalex.org/I159948400",
+      "https://openalex.org/I168719708",
+      "https://openalex.org/I177933477",
+      "https://openalex.org/I180726961",
+      "https://openalex.org/I192578869",
+      "https://openalex.org/I25254941",
+      "https://openalex.org/I27781120",
+      "https://openalex.org/I2799435774",
+      "https://openalex.org/I2799435780",
+      "https://openalex.org/I2799773085",
+      "https://openalex.org/I2801051648",
+      "https://openalex.org/I2801769982",
+      "https://openalex.org/I2802608112",
+      "https://openalex.org/I3018397418",
+      "https://openalex.org/I3020100970",
+      "https://openalex.org/I37574244",
+      "https://openalex.org/I37802460",
+      "https://openalex.org/I38877650",
+      "https://openalex.org/I39660569",
+      "https://openalex.org/I4210087327",
+      "https://openalex.org/I4210089228",
+      "https://openalex.org/I4210089514",
+      "https://openalex.org/I4210089584",
+      "https://openalex.org/I4210089761",
+      "https://openalex.org/I4210090615",
+      "https://openalex.org/I4210090625",
+      "https://openalex.org/I4210092099",
+      "https://openalex.org/I4210093460",
+      "https://openalex.org/I4210093739",
+      "https://openalex.org/I4210094218",
+      "https://openalex.org/I4210095659",
+      "https://openalex.org/I4210096354",
+      "https://openalex.org/I4210097354",
+      "https://openalex.org/I4210098580",
+      "https://openalex.org/I4210099512",
+      "https://openalex.org/I4210103620",
+      "https://openalex.org/I4210105138",
+      "https://openalex.org/I4210105400",
+      "https://openalex.org/I4210105567",
+      "https://openalex.org/I4210106451",
+      "https://openalex.org/I4210114604",
+      "https://openalex.org/I4210115928",
+      "https://openalex.org/I4210116869",
+      "https://openalex.org/I4210119648",
+      "https://openalex.org/I4210120929",
+      "https://openalex.org/I4210121023",
+      "https://openalex.org/I4210121447",
+      "https://openalex.org/I4210124531",
+      "https://openalex.org/I4210124907",
+      "https://openalex.org/I4210124931",
+      "https://openalex.org/I4210125099",
+      "https://openalex.org/I4210126517",
+      "https://openalex.org/I4210127460",
+      "https://openalex.org/I4210127501",
+      "https://openalex.org/I4210127938",
+      "https://openalex.org/I4210128921",
+      "https://openalex.org/I4210129222",
+      "https://openalex.org/I4210129955",
+      "https://openalex.org/I4210131061",
+      "https://openalex.org/I4210131149",
+      "https://openalex.org/I4210132047",
+      "https://openalex.org/I4210132950",
+      "https://openalex.org/I4210133270",
+      "https://openalex.org/I4210134189",
+      "https://openalex.org/I4210134617",
+      "https://openalex.org/I4210140515",
+      "https://openalex.org/I4210145761",
+      "https://openalex.org/I4210146008",
+      "https://openalex.org/I4210146612",
+      "https://openalex.org/I4210146956",
+      "https://openalex.org/I4210148548",
+      "https://openalex.org/I4210149540",
+      "https://openalex.org/I4210151171",
+      "https://openalex.org/I4210151861",
+      "https://openalex.org/I4210151987",
+      "https://openalex.org/I4210156562",
+      "https://openalex.org/I4210162045",
+      "https://openalex.org/I4210163492",
+      "https://openalex.org/I4210164024",
+      "https://openalex.org/I4210165441",
+      "https://openalex.org/I4391767655",
+      "https://openalex.org/I4391767679",
+      "https://openalex.org/I4391767787",
+      "https://openalex.org/I4391767941",
+      "https://openalex.org/I4391768041",
+      "https://openalex.org/I4391768116",
+      "https://openalex.org/I4391768195",
+      "https://openalex.org/I4391768270",
+      "https://openalex.org/I4400573310",
+      "https://openalex.org/I4401726874",
+      "https://openalex.org/I4405257659",
+      "https://openalex.org/I4405270164",
+      "https://openalex.org/I4405270397",
+      "https://openalex.org/I4405271368",
+      "https://openalex.org/I4405271954",
+      "https://openalex.org/I4405272909",
+      "https://openalex.org/I4405273091",
+      "https://openalex.org/I4405276944",
+      "https://openalex.org/I4405279728",
+      "https://openalex.org/I4405291947",
+      "https://openalex.org/I68171755",
+      "https://openalex.org/I881766915",
+      "https://openalex.org/I90610280",
+      "https://openalex.org/I9916479",
+      "https://openalex.org/I99464096"
+    ],
+    "works_count": 744
   },
   "yaxuan bo": {
     "institution_ids": [
@@ -213196,6 +217068,10 @@
     ],
     "works_count": 100
   },
+  "yinggao wang": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "yinghan yao": {
     "institution_ids": [
       "https://openalex.org/I102208913",
@@ -214427,6 +218303,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "yoray herzberg": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "yordan tsvetkov": {
     "institution_ids": [
       "https://openalex.org/I4210100054"
@@ -214492,6 +218372,13 @@
       "https://openalex.org/I4210093166"
     ],
     "works_count": 13
+  },
+  "yoshihiro ohnita": {
+    "institution_ids": [
+      "https://openalex.org/I317356780",
+      "https://openalex.org/I4405286023"
+    ],
+    "works_count": 85
   },
   "yoshihiro tsujii": {
     "institution_ids": [],
@@ -214716,6 +218603,10 @@
     "institution_ids": [],
     "works_count": 7
   },
+  "young-kyoon suha": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "youngbin pyo": {
     "institution_ids": [
       "https://openalex.org/I4210155313"
@@ -214782,6 +218673,12 @@
       "https://openalex.org/I4401726847"
     ],
     "works_count": 10
+  },
+  "youri ran": {
+    "institution_ids": [
+      "https://openalex.org/I865915315"
+    ],
+    "works_count": 3
   },
   "yourie weesie": {
     "institution_ids": [],
@@ -214855,6 +218752,10 @@
   "youssef hamdi zafan ibrahim": {
     "institution_ids": [],
     "works_count": 4
+  },
+  "youssef m. nouh": {
+    "institution_ids": [],
+    "works_count": 1
   },
   "youssef marzouk": {
     "institution_ids": [
@@ -215115,6 +219016,14 @@
       "https://openalex.org/I19880235"
     ],
     "works_count": 22
+  },
+  "yu. v. slyusarenko": {
+    "institution_ids": [
+      "https://openalex.org/I2799905109",
+      "https://openalex.org/I8765205",
+      "https://openalex.org/I98435010"
+    ],
+    "works_count": 74
   },
   "yu. yu. lunha": {
     "institution_ids": [],
@@ -215888,6 +219797,10 @@
     ],
     "works_count": 35
   },
+  "yulan hybrid team": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "yulia chernikova": {
     "institution_ids": [
       "https://openalex.org/I65322002"
@@ -216569,6 +220482,10 @@
     ],
     "works_count": 1
   },
+  "yuta kanzawa": {
+    "institution_ids": [],
+    "works_count": 2
+  },
   "yuta kozaki": {
     "institution_ids": [
       "https://openalex.org/I146399215"
@@ -216787,6 +220704,12 @@
       "https://openalex.org/I72253084"
     ],
     "works_count": 1
+  },
+  "yuya tsujimoto": {
+    "institution_ids": [
+      "https://openalex.org/I74801974"
+    ],
+    "works_count": 4
   },
   "yuyan wu (department of civil and environmental engineering": {
     "institution_ids": [],
@@ -217160,6 +221083,10 @@
     "institution_ids": [
       "https://openalex.org/I172675005"
     ],
+    "works_count": 1
+  },
+  "zachary schlosser": {
+    "institution_ids": [],
     "works_count": 1
   },
   "zachary stenglein": {
@@ -217550,6 +221477,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "zain aboobacker": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "zain azama": {
     "institution_ids": [],
     "works_count": 0
@@ -217833,6 +221764,10 @@
     ],
     "works_count": 8
   },
+  "zeda lu": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "zeding li": {
     "institution_ids": [],
     "works_count": 0
@@ -217958,6 +221893,10 @@
   "zemu zhu": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "zen leon-guerrero": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "zenan liu yi-ming ding": {
     "institution_ids": [],
@@ -218611,6 +222550,12 @@
       "https://openalex.org/I96908189"
     ],
     "works_count": 1
+  },
+  "zeynep bakanogullari": {
+    "institution_ids": [
+      "https://openalex.org/I4210115299"
+    ],
+    "works_count": 2
   },
   "zeynep senahan yildiz": {
     "institution_ids": [
@@ -219824,6 +223769,10 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "zhewen zou": {
+    "institution_ids": [],
+    "works_count": 0
+  },
   "zhexi peng": {
     "institution_ids": [
       "https://openalex.org/I76130692"
@@ -219836,6 +223785,12 @@
       "https://openalex.org/I47720641"
     ],
     "works_count": 2
+  },
+  "zhexin liang": {
+    "institution_ids": [
+      "https://openalex.org/I172675005"
+    ],
+    "works_count": 9
   },
   "zhexin lou": {
     "institution_ids": [],
@@ -220014,6 +223969,12 @@
       "https://openalex.org/I4210165038"
     ],
     "works_count": 282
+  },
+  "zhikai pan": {
+    "institution_ids": [
+      "https://openalex.org/I31746571"
+    ],
+    "works_count": 1
   },
   "zhikang ou": {
     "institution_ids": [],
@@ -220221,6 +224182,12 @@
     "institution_ids": [],
     "works_count": 0
   },
+  "zhiyuan guang": {
+    "institution_ids": [
+      "https://openalex.org/I205237279"
+    ],
+    "works_count": 1
+  },
   "zhizeng ye": {
     "institution_ids": [
       "https://openalex.org/I75059550"
@@ -220353,6 +224320,10 @@
   "zhouxiang mao": {
     "institution_ids": [],
     "works_count": 1
+  },
+  "zhouyang xie": {
+    "institution_ids": [],
+    "works_count": 4
   },
   "zhouyingcheng liao": {
     "institution_ids": [
@@ -221120,6 +225091,10 @@
       "https://openalex.org/I173089394"
     ],
     "works_count": 1
+  },
+  "zilyu ji": {
+    "institution_ids": [],
+    "works_count": 0
   },
   "zimin ran": {
     "institution_ids": [
@@ -222193,6 +226168,10 @@
     "works_count": 2
   },
   "zvika babo": {
+    "institution_ids": [],
+    "works_count": 0
+  },
+  "zvika guttman": {
     "institution_ids": [],
     "works_count": 0
   },
