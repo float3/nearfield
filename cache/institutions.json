@@ -735,6 +735,22 @@
     "lat": null,
     "lon": null
   },
+  "aff:.j. ding is with the department of computer science, blekinge institute of technology, 371 79 karlskrona, sweden": {
+    "display_name": "Blekinge Institute of Technology",
+    "ror": "https://ror.org/0093a8w51",
+    "country": "SE",
+    "city": "Karlskrona",
+    "lat": 56.16156005859375,
+    "lon": 15.586609840393066
+  },
+  "aff:.x. chen is with the national university of singapore, singapore": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:01{}^{1}0 cavendish laboratory - astrophysics group, university of cambridge, 19 jj thomson avenue, cambridge, cb3 0he, united kingdom": {
     "display_name": "University of Cambridge",
     "ror": "https://ror.org/013meh722",
@@ -862,6 +878,22 @@
     "city": "Cologne",
     "lat": 50.93333,
     "lon": 6.95
+  },
+  "aff:1st1^{\\rm st} institute of physics, university of cologne, zülpicher straße 77, 50937 cologne, germany": {
+    "display_name": "University of Cologne",
+    "ror": "https://ror.org/00rcxh774",
+    "country": "DE",
+    "city": "Cologne",
+    "lat": 50.93333,
+    "lon": 6.95
+  },
+  "aff:1uc berkeley 2university of tübingen, tübingen ai center 3tu munich, mcml": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:1{d.m.grimm,r.cordeiroferreira,g.cascavilla,w.j.a.m.vdnheuvel}@tilburguniversity.edu": {
     "display_name": "",
@@ -1647,6 +1679,14 @@
     "lat": 32.061668395996094,
     "lon": 118.77777862548828
   },
+  "aff:\\daggerschool of information science and engineering, southeast university, no. 2 seu road, nanjing 210096, china": {
+    "display_name": "Southeast University",
+    "ror": "https://ror.org/00cf0ab87",
+    "country": "BD",
+    "city": "Dhaka",
+    "lat": 23.7104,
+    "lon": 90.40744
+  },
   "aff:\\daggeruniversité de tours, université d’orléans, cnrs, idp umr 7013, 37200 tours, france": {
     "display_name": "Université d'Orléans",
     "ror": "https://ror.org/014zrew76",
@@ -1654,6 +1694,14 @@
     "city": "Orléans",
     "lat": 47.90248,
     "lon": 1.90407
+  },
+  "aff:\\ddaggerdepartment of signal processing and acoustics, aalto university, fi 00076 aalto, finland": {
+    "display_name": "Aalto University",
+    "ror": "https://ror.org/020hwjq30",
+    "country": "FI",
+    "city": "Espoo",
+    "lat": 60.2052001953125,
+    "lon": 24.65220069885254
   },
   "aff:\\ieeeauthorblocka\\ieeeauthorrefmark1institute for fundamentals and theory in electrical engineering, inffeldgasse 18/1, a-8010 graz": {
     "display_name": "",
@@ -2022,6 +2070,14 @@
     "city": "Moscow",
     "lat": 55.752220153808594,
     "lon": 37.61555862426758
+  },
+  "aff:a.˜bemporad is with the imt school for advanced studies": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:a.˜bernstein is with the department of informatics, university of zurich, zurich, switzerland": {
     "display_name": "University of Zurich",
@@ -2926,6 +2982,14 @@
     "city": "Beijing",
     "lat": 39.9075,
     "lon": 116.39723
+  },
+  "aff:affiliation: adepartment of mathematics, western washington university, bellingham, wa usa": {
+    "display_name": "Western Washington University",
+    "ror": "https://ror.org/05wn7r715",
+    "country": "US",
+    "city": "Bellingham",
+    "lat": 48.75955,
+    "lon": -122.48822
   },
   "aff:affiliation: ainstitute of applied mathematics and scientific computing, department of aerospace engineering, university of the bundeswehr munich, 85577 neubiberg, germany": {
     "display_name": "",
@@ -5199,6 +5263,14 @@
     "lat": 13.032898902893066,
     "lon": 77.50999450683594
   },
+  "aff:amity university, uttar pradesh, noida, 201301, india": {
+    "display_name": "Amity University",
+    "ror": "https://ror.org/02exxtn84",
+    "country": "AE",
+    "city": "Dubai",
+    "lat": 25.07725,
+    "lon": 55.30927
+  },
   "aff:amlab, university of amsterdam": {
     "display_name": "University of Amsterdam",
     "ror": "https://ror.org/04dkp9463",
@@ -5342,6 +5414,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:and courant institute of mathematical sciences, new york university": {
+    "display_name": "New York University",
+    "ror": "https://ror.org/0190ak572",
+    "country": "US",
+    "city": "New York",
+    "lat": 40.71427,
+    "lon": -74.00597
   },
   "aff:and department of mathematics, technion–iit": {
     "display_name": "",
@@ -6240,6 +6320,14 @@
     "lon": 26.72509
   },
   "aff:argelander-institut für astronomie (aifa), universität bonn, auf dem hügel 71, 53121 bonn, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:argelander-institut für astronomie der universität bonn, auf dem hügel 71, 53121 bonn, germany": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -7639,6 +7727,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:astronomical science program, the graduate university for advanced studies, sokendai, 2-21-1 osawa, mitaka, tokyo, 181-8588, japan": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:astronomisches rechen-institut": {
     "display_name": "",
     "ror": null,
@@ -8855,6 +8951,14 @@
     "lat": 50.68322,
     "lon": 10.91858
   },
+  "aff:augsburg center for innovative technologies, university of augsburg, 86135 augsburg, germany": {
+    "display_name": "University of Augsburg",
+    "ror": "https://ror.org/03p14d497",
+    "country": "DE",
+    "city": "Augsburg",
+    "lat": 48.37154,
+    "lon": 10.89851
+  },
   "aff:augsburg university, human-centered artificial intelligence, augsburg, germany": {
     "display_name": "Augsburg University",
     "ror": "https://ror.org/057ewhh68",
@@ -9447,6 +9551,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:barchbishop mitty high school, san jose, ca usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:barrera-anzaldodepartment of mathematics, instituto tecnológico autónomo de méxico, 01080 mexico city,mexico": {
     "display_name": "Instituto Tecnológico Autónomo de México",
     "ror": "https://ror.org/029md1766",
@@ -9670,6 +9782,14 @@
     "city": "Kano",
     "lat": 12.00012,
     "lon": 8.51672
+  },
+  "aff:bayes business school, city st george’s, university of london": {
+    "display_name": "University of London",
+    "ror": "https://ror.org/04cw6st05",
+    "country": "GB",
+    "city": "London",
+    "lat": 51.50853,
+    "lon": -0.12574
   },
   "aff:bbdepartment of mathematics, university of miami, coral gables, fl, usa": {
     "display_name": "University of Miami",
@@ -9918,6 +10038,14 @@
     "city": "Beijing",
     "lat": 39.9075,
     "lon": 116.39723
+  },
+  "aff:beijing key laboratory of intelligent software engineering": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:beijing key laboratory of software and hardware cooperative artificial intelligence systems": {
     "display_name": "",
@@ -10750,6 +10878,14 @@
     "city": "London",
     "lat": 51.50852966308594,
     "lon": -0.12574000656604767
+  },
+  "aff:birla institute of technology & science pilani, hyderabad campus, jawahar nagar, kapra mandal, telangana – 500078, india": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:birmingham city university, birmingham, united kingdom": {
     "display_name": "Birmingham City University",
@@ -11591,6 +11727,14 @@
     "lat": 47.49835,
     "lon": 19.04045
   },
+  "aff:budapest, hungary, and vienna center for experimental": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:budker institute of nuclear physics, novosibirsk, russia": {
     "display_name": "Budker Institute of Nuclear Physics",
     "ror": "https://ror.org/03e5eem51",
@@ -11838,6 +11982,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:cac, university of nova gorica, infn, trieste": {
+    "display_name": "University of Nova Gorica",
+    "ror": "https://ror.org/00mw0tw28",
+    "country": "SI",
+    "city": "Nova Gorica",
+    "lat": 45.95603942871094,
+    "lon": 13.648369789123535
   },
   "aff:cadi ayyad university, oukaimeden observatory, high energy physics, astrophysics and geoscience laboratory, faculty of sciences semlalia, marrakech, morocco": {
     "display_name": "Cadi Ayyad University",
@@ -13351,6 +13503,14 @@
     "lat": -22.90642,
     "lon": -43.18223
   },
+  "aff:cdepartment of mathematics, university of oregon, eugene, or usa": {
+    "display_name": "University of Oregon",
+    "ror": "https://ror.org/0293rh119",
+    "country": "US",
+    "city": "Eugene",
+    "lat": 44.05207,
+    "lon": -123.08675
+  },
   "aff:cea, cnrs, aim": {
     "display_name": "",
     "ror": null,
@@ -13543,6 +13703,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:center for advanced systems understanding (casus), conrad-schiedt-straße 20, 02826 görlitz, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:center for advanced systems understanding (casus), görlitz, germany": {
     "display_name": "",
     "ror": null,
@@ -13728,6 +13896,14 @@
     "lon": null
   },
   "aff:center for artificial intelligence in medicine and imaging (aimi)": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:center for artificial low dimensional electronic systems, institute for basic science (ibs), pohang 37673, republic of korea": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -15415,6 +15591,14 @@
     "lat": 52.52436828613281,
     "lon": 13.410530090332031
   },
+  "aff:center for image analysis (ogam), 2dept. of electrical and electronics engineering, 3dept. of computer engineering": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:center for immuno-oncology, national cancer institute, national institutes of health": {
     "display_name": "National Cancer Institute",
     "ror": "https://ror.org/04w2jh416",
@@ -15470,6 +15654,14 @@
     "city": "Bethesda",
     "lat": 39.001319885253906,
     "lon": -77.10456848144531
+  },
+  "aff:center for integrated nanostructure physics, institute for basic science (ibs), suwon 16419, republic of korea": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:center for integrated nanotechnologies, sandia national laboratories": {
     "display_name": "Center for Integrated Nanotechnologies",
@@ -16895,6 +17087,14 @@
     "lat": 36.34912872314453,
     "lon": 127.38493347167967
   },
+  "aff:center for van der waals quantum solids, institute for basic science (ibs), pohang 37673, republic of korea": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:center for wireless communications, university of oulu, finland": {
     "display_name": "Center for Wireless Communications",
     "ror": "https://ror.org/04b57z061",
@@ -18223,6 +18423,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:centre for gravitational astrophysics (cga), australian national university, building 38 science road, acton act 2601, australia": {
+    "display_name": "Australian National University",
+    "ror": "https://ror.org/019wvm592",
+    "country": "AU",
+    "city": "Canberra",
+    "lat": -35.28346,
+    "lon": 149.12807
+  },
   "aff:centre for gravitational astrophysics, college of science and medicine, australian national university, acton, australian capital territory 2601, australia": {
     "display_name": "Australian National University",
     "ror": "https://ror.org/019wvm592",
@@ -18334,6 +18542,14 @@
     "city": "Lund",
     "lat": 55.70584,
     "lon": 13.19321
+  },
+  "aff:centre for mathematical sciences, university of cambridge, wilberforce road": {
+    "display_name": "University of Cambridge",
+    "ror": "https://ror.org/013meh722",
+    "country": "GB",
+    "city": "Cambridge",
+    "lat": 52.2,
+    "lon": 0.11667
   },
   "aff:centre for microscopy and microanalysis, the university of queensland, brisbane, qld, australia": {
     "display_name": "Centre for Microscopy and Microanalysis",
@@ -18726,6 +18942,14 @@
     "city": "Hamburg",
     "lat": 53.55073,
     "lon": 9.99302
+  },
+  "aff:centre mathématique laurent schwartz, ecole polytechnique, france": {
+    "display_name": "École Polytechnique",
+    "ror": "https://ror.org/05hy3tk52",
+    "country": "FR",
+    "city": "Palaiseau",
+    "lat": 48.71828,
+    "lon": 2.2498
   },
   "aff:centre national de la recherche scientifique, france": {
     "display_name": "Centre National de la Recherche Scientifique",
@@ -20687,6 +20911,14 @@
     "lat": 48.78232,
     "lon": 9.17702
   },
+  "aff:christiane trettermathematical institute, university of bern": {
+    "display_name": "University of Bern",
+    "ror": "https://ror.org/02k7v4d05",
+    "country": "CH",
+    "city": "Bern",
+    "lat": 46.94809,
+    "lon": 7.44744
+  },
   "aff:christina lienstromberg: institute of analysis, dynamics and modeling, university of stuttgart, pfaffenwaldring 57, 70569 stuttgart, germany": {
     "display_name": "University of Stuttgart",
     "ror": "https://ror.org/04vnq7t77",
@@ -21359,6 +21591,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:cnrs & laboratoire jacques-louis lions, sorbonne université": {
+    "display_name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
+  },
   "aff:cnrs & sorbonne université, umr 7095, institut d’astrophysique de paris, 98 bis boulevard arago, f-75014 paris, france": {
     "display_name": "Institut d'Astrophysique de Paris",
     "ror": "https://ror.org/022bnxw24",
@@ -21439,7 +21679,23 @@
     "lat": null,
     "lon": null
   },
+  "aff:cnrs, amis, consortium-hn ariane, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:cnrs, bordeaux inp, imb, university of bordeaux": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:cnrs, consortium-hn ariane, france": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -21464,6 +21720,14 @@
     "lon": null
   },
   "aff:cnrs, imb umr 5584, f-21000 dijon, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:cnrs, imt umr 5219, f-31062 toulouse, france and cnrs, lasol umi 2001, unam, mexico": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -22030,6 +22294,14 @@
     "city": "Dubai",
     "lat": 25.07725,
     "lon": 55.30927
+  },
+  "aff:college of engineering, chubu university, kasugai, aichi 487-8501, japan": {
+    "display_name": "Chubu University",
+    "ror": "https://ror.org/02sps0775",
+    "country": "JP",
+    "city": "Kasugai",
+    "lat": 35.24761962890625,
+    "lon": 136.9722900390625
   },
   "aff:college of engineering, south china agricultural university, guangzhou, china": {
     "display_name": "South China Agricultural University",
@@ -22624,6 +22896,14 @@
     "lon": 17.10674
   },
   "aff:comenius university in bratislava, department of nuclear physics and biophysics, mlynska dolina f1, bratislava, 842 48 slovak republic": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:comenius university in bratislava, slovakia": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -23815,6 +24095,14 @@
     "lat": 38.02931,
     "lon": -78.47668
   },
+  "aff:corresponding author. institute of economics": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:corresponding author. institute of mathematics, university of würzburg, würzburg, 97074, germany": {
     "display_name": "University of Würzburg",
     "ror": "https://ror.org/00fbnyb24",
@@ -23870,6 +24158,14 @@
     "city": "Zurich",
     "lat": 47.36667,
     "lon": 8.55
+  },
+  "aff:corvinus university of budapest, fővám tér 8": {
+    "display_name": "Corvinus University of Budapest",
+    "ror": "https://ror.org/01vxfm326",
+    "country": "HU",
+    "city": "Budapest",
+    "lat": 47.49835,
+    "lon": 19.04045
   },
   "aff:cosmic dawn center (dawn)": {
     "display_name": "",
@@ -24134,6 +24430,14 @@
     "city": "Nancy",
     "lat": 48.68439,
     "lon": 6.18496
+  },
+  "aff:cri, mines paris, psl university": {
+    "display_name": "Centre de Recherche en Informatique",
+    "ror": "https://ror.org/020cdve92",
+    "country": "FR",
+    "city": "Fontainebleau",
+    "lat": 48.40908,
+    "lon": 2.70177
   },
   "aff:criion ggmbh (collaborative research institute intelligent oncology)": {
     "display_name": "",
@@ -24663,6 +24967,14 @@
     "lat": 43.70643,
     "lon": -79.39864
   },
+  "aff:d. addona, v. leone, l. lorenzi: plesso di matematica, dipartimento di scienze matematiche, fisiche e informatiche, università degli studi di parma, parco area delle scienze 53/a, 43124 parma, italy": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:d. hug: department of mathematics, karlsruhe institute of technology, karlsruhe, germany": {
     "display_name": "Karlsruhe Institute of Technology",
     "ror": "https://ror.org/04t3en479",
@@ -24671,6 +24983,14 @@
     "lat": 49.00937,
     "lon": 8.40444
   },
+  "aff:d. kalajfaculty of natural sciences and mathematics, university of montenegro": {
+    "display_name": "University of Montenegro",
+    "ror": "https://ror.org/02drrjp49",
+    "country": "ME",
+    "city": "Podgorica",
+    "lat": 42.44110870361328,
+    "lon": 19.26361083984375
+  },
   "aff:d. langr is with the department of computer systems, faculty of information technology, czech technical university in prague, thákurova 9, 160 00, praha, czech republic ( )": {
     "display_name": "Czech Technical University in Prague",
     "ror": "https://ror.org/03kqpb082",
@@ -24678,6 +24998,14 @@
     "city": "Prague",
     "lat": 50.08804,
     "lon": 14.42076
+  },
+  "aff:d. mitrovićfaculty of natural sciences and mathematics, university of montenegro": {
+    "display_name": "University of Montenegro",
+    "ror": "https://ror.org/02drrjp49",
+    "country": "ME",
+    "city": "Podgorica",
+    "lat": 42.44110870361328,
+    "lon": 19.26361083984375
   },
   "aff:d. paccagnan is with the department of computing, imperial college london, london, uk d.paccagnan@imperial.ac.uk": {
     "display_name": "Imperial College London",
@@ -24735,6 +25063,14 @@
     "lat": 44.64269,
     "lon": -63.57688
   },
+  "aff:dalhousie university, halifax, ns, canada†jointly supervised this work": {
+    "display_name": "Dalhousie University",
+    "ror": "https://ror.org/01e6qks80",
+    "country": "CA",
+    "city": "Halifax",
+    "lat": 44.64269,
+    "lon": -63.57688
+  },
   "aff:dalian institute of chemical physics, chinese academy of sciences, 116023 dalian, china": {
     "display_name": "Dalian Institute of Chemical Physics",
     "ror": "https://ror.org/00prkya54",
@@ -24774,6 +25110,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:damien gaboriau, cnrs, unité de mathématiques pures et appliquées, ens de lyon, 46, allée d’italie, f-69364 lyon cedex 7": {
+    "display_name": "Unité de Mathématiques Pures et Appliquées",
+    "ror": "https://ror.org/05n21n105",
+    "country": "FR",
+    "city": "Lyon",
+    "lat": 45.74846,
+    "lon": 4.84671
   },
   "aff:damo academy, alibaba group, hangzhou, china": {
     "display_name": "",
@@ -25334,6 +25678,22 @@
     "city": "Beijing",
     "lat": 39.9075,
     "lon": 116.39723
+  },
+  "aff:ddepartment of mathematics and statistics, siena university, loudonville, ny usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:de paris, 91120 palaiseau, france; laboratoire jacques-louis lions, sorbonne université, 75005 paris, france": {
+    "display_name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
   },
   "aff:de vinci research center, de vinci higher education, paris, france": {
     "display_name": "",
@@ -26823,6 +27183,14 @@
     "lat": 55.77044,
     "lon": 12.50378
   },
+  "aff:department of applied mathematics and statistics": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of applied mathematics and statistics and mathematical institute for data science, johns hopkins university, baltimore, md 21218, usa": {
     "display_name": "Johns Hopkins University",
     "ror": "https://ror.org/00za53h95",
@@ -26832,6 +27200,14 @@
     "lon": -76.61219
   },
   "aff:department of applied mathematics and statistics, johns hopkins university, baltimore, md 21218, usa": {
+    "display_name": "Johns Hopkins University",
+    "ror": "https://ror.org/00za53h95",
+    "country": "US",
+    "city": "Baltimore",
+    "lat": 39.29038,
+    "lon": -76.61219
+  },
+  "aff:department of applied mathematics and statistics, johns hopkins university, baltimore, md, usa": {
     "display_name": "Johns Hopkins University",
     "ror": "https://ror.org/00za53h95",
     "country": "US",
@@ -27031,6 +27407,14 @@
     "lat": 43.4668,
     "lon": -80.51639
   },
+  "aff:department of applied mechanics and biomedical engineering, indian institute of technology madras, chennai 600 036, india": {
+    "display_name": "Indian Institute of Technology Madras",
+    "ror": "https://ror.org/03v0r5n49",
+    "country": "IN",
+    "city": "Chennai",
+    "lat": 13.08784,
+    "lon": 80.27847
+  },
   "aff:department of applied physical sciences, university of north carolina at chapel hill, chapel hill, nc, 27599, usa": {
     "display_name": "University of North Carolina at Chapel Hill",
     "ror": "https://ror.org/0130frc33",
@@ -27048,6 +27432,14 @@
     "lon": null
   },
   "aff:department of applied physics and applied mathematics, columbia university, new york, ny, usa": {
+    "display_name": "Columbia University",
+    "ror": "https://ror.org/00hj8s172",
+    "country": "US",
+    "city": "New York",
+    "lat": 40.71427,
+    "lon": -74.00597
+  },
+  "aff:department of applied physics and applied mathematics, columbia university, new york, us": {
     "display_name": "Columbia University",
     "ror": "https://ror.org/00hj8s172",
     "country": "US",
@@ -32935,6 +33327,14 @@
     "lat": 26.28864,
     "lon": 50.11396
   },
+  "aff:department of chemistry, louisiana state university, baton rouge, la 70803, usa": {
+    "display_name": "Louisiana State University",
+    "ror": "https://ror.org/05ect4e57",
+    "country": "US",
+    "city": "Baton Rouge",
+    "lat": 30.44332,
+    "lon": -91.18747
+  },
   "aff:department of chemistry, massachusetts institute of technology": {
     "display_name": "Massachusetts Institute of Technology",
     "ror": "https://ror.org/042nb2s44",
@@ -33070,6 +33470,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:department of chemistry, technical university of denmark, kongens lyngby, 2800, denmark": {
+    "display_name": "Technical University of Denmark",
+    "ror": "https://ror.org/04qtj9h94",
+    "country": "DK",
+    "city": "Kongens Lyngby",
+    "lat": 55.77044,
+    "lon": 12.50378
   },
   "aff:department of chemistry, temple university, usa": {
     "display_name": "Temple University",
@@ -33374,6 +33782,14 @@
     "city": "Montreal",
     "lat": 45.50884,
     "lon": -73.58781
+  },
+  "aff:department of civil engineering, university of siegen": {
+    "display_name": "University of Siegen",
+    "ror": "https://ror.org/02azyry73",
+    "country": "DE",
+    "city": "Siegen",
+    "lat": 50.87480926513672,
+    "lon": 8.024310111999512
   },
   "aff:department of civil environmental": {
     "display_name": "",
@@ -33711,6 +34127,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:department of computer and information science": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of computer and information science, university of konstanz": {
     "display_name": "University of Konstanz",
     "ror": "https://ror.org/0546hnb39",
@@ -33951,6 +34375,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:department of computer science and engineering, bangladesh university of engineering and technology, bangladesh": {
+    "display_name": "Bangladesh University of Engineering and Technology",
+    "ror": "https://ror.org/05a1qpv97",
+    "country": "BD",
+    "city": "Dhaka",
+    "lat": 23.7104,
+    "lon": 90.40744
+  },
   "aff:department of computer science and engineering, chalmers university of technology and university of gothenburg, gothenburg, sweden": {
     "display_name": "",
     "ror": null,
@@ -34142,6 +34574,14 @@
     "city": "Cambridge",
     "lat": 52.2,
     "lon": 0.11667
+  },
+  "aff:department of computer science, aalto university": {
+    "display_name": "Aalto University",
+    "ror": "https://ror.org/020hwjq30",
+    "country": "FI",
+    "city": "Espoo",
+    "lat": 60.2052001953125,
+    "lon": 24.65220069885254
   },
   "aff:department of computer science, aalto university, espoo, finland": {
     "display_name": "Aalto University",
@@ -35151,6 +35591,14 @@
     "lat": 52.39886,
     "lon": 13.06566
   },
+  "aff:department of computer science, university of saskatchewan, saskatoon, sk, canada": {
+    "display_name": "University of Saskatchewan",
+    "ror": "https://ror.org/010x8gc63",
+    "country": "CA",
+    "city": "Saskatoon",
+    "lat": 52.13238,
+    "lon": -106.66892
+  },
   "aff:department of computer science, university of stuttgart": {
     "display_name": "University of Stuttgart",
     "ror": "https://ror.org/04vnq7t77",
@@ -36143,6 +36591,14 @@
     "lat": 33.6,
     "lon": 130.41667
   },
+  "aff:department of earth and planetary sciences, faculty of science, the university of hong kong, hong kong sar, china": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of earth and planetary sciences, institute of science tokyo, meguro, tokyo, 152-8551, japan": {
     "display_name": "Institute of Science Tokyo",
     "ror": "https://ror.org/05dqf9946",
@@ -36742,6 +37198,14 @@
     "city": "Ann Arbor",
     "lat": 42.27756,
     "lon": -83.74088
+  },
+  "aff:department of economics, university of north carolina at chapel hill,chapel hill, nc 27599, usanfrancis@unc.edu hansen@unc.edu‡school of economics, xiamen university, xiamen 361005, china": {
+    "display_name": "University of North Carolina at Chapel Hill",
+    "ror": "https://ror.org/0130frc33",
+    "country": "US",
+    "city": "Chapel Hill",
+    "lat": 35.9132,
+    "lon": -79.05584
   },
   "aff:department of economics, university of verona": {
     "display_name": "University of Verona",
@@ -37391,6 +37855,14 @@
     "lat": 49.44287109375,
     "lon": 11.862669944763184
   },
+  "aff:department of electrical engineering, national ilan university, no. 1, section 1, shennong rd, siyuan village, yilan city, yilan 260007, taiwan": {
+    "display_name": "National Ilan University",
+    "ror": "https://ror.org/01npf0s58",
+    "country": "TW",
+    "city": "Yilan",
+    "lat": 24.757,
+    "lon": 121.753
+  },
   "aff:department of electrical engineering, national ilan university, yilan 260007, taiwan": {
     "display_name": "National Ilan University",
     "ror": "https://ror.org/01npf0s58",
@@ -37502,6 +37974,14 @@
     "city": "Pavia",
     "lat": 45.19205,
     "lon": 9.15917
+  },
+  "aff:department of electrical, electronic and information engineering, university of bologna": {
+    "display_name": "University of Bologna",
+    "ror": "https://ror.org/01111rn36",
+    "country": "IT",
+    "city": "Bologna",
+    "lat": 44.49381,
+    "lon": 11.33875
   },
   "aff:department of electrical, electronic and information engineering, university of bologna, bologna, italy. {andrea.tramaloni, s.baroncini, giuseppe.notarstefano}@unibo.it": {
     "display_name": "University of Bologna",
@@ -37816,6 +38296,14 @@
     "lon": 12.50378
   },
   "aff:department of energy conversion and storage, technical university of denmark, kgs. lyngby, denmark": {
+    "display_name": "Technical University of Denmark",
+    "ror": "https://ror.org/04qtj9h94",
+    "country": "DK",
+    "city": "Kongens Lyngby",
+    "lat": 55.77044,
+    "lon": 12.50378
+  },
+  "aff:department of energy conversion and storage, technical university of denmark, kongens lyngby, 2800, denmark": {
     "display_name": "Technical University of Denmark",
     "ror": "https://ror.org/04qtj9h94",
     "country": "DK",
@@ -39135,6 +39623,14 @@
     "lat": 47.36667,
     "lon": 8.55
   },
+  "aff:department of information technology and electrical engineering, eth zurich8092 zurich, switzerland": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of information technology and electrical engineering, eth zürich - swiss federal institute of technology zürich, 8092 zürich, switzerland": {
     "display_name": "",
     "ror": null,
@@ -39335,6 +39831,14 @@
     "lat": -4.32758,
     "lon": 15.31357
   },
+  "aff:department of international business, prague, czech republic": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of ion physics and applied physics, university of innsbruck, a-6020 innsbruck, austria": {
     "display_name": "",
     "ror": null,
@@ -39495,6 +39999,14 @@
     "lat": 45.69601058959961,
     "lon": 9.66720962524414
   },
+  "aff:department of management, information and production engineering, university of bergamo, viale g. marconi 5, dalmine, 24044, italy": {
+    "display_name": "University of Bergamo",
+    "ror": "https://ror.org/02mbd5571",
+    "country": "IT",
+    "city": "Bergamo",
+    "lat": 45.69601058959961,
+    "lon": 9.66720962524414
+  },
   "aff:department of marine environment and engineering, national sun yat-sen university, kaohsiung, 80424, taiwan": {
     "display_name": "National Sun Yat-sen University",
     "ror": "https://ror.org/00mjawt10",
@@ -39574,6 +40086,14 @@
     "city": "Ithaca",
     "lat": 42.44063,
     "lon": -76.49661
+  },
+  "aff:department of materials science and engineering, johns hopkins university, baltimore, md 21218, usa": {
+    "display_name": "Johns Hopkins University",
+    "ror": "https://ror.org/00za53h95",
+    "country": "US",
+    "city": "Baltimore",
+    "lat": 39.29038,
+    "lon": -76.61219
   },
   "aff:department of materials science and engineering, massachusetts institute of technology, 02139 cambridge, massachusetts, united states of america": {
     "display_name": "Massachusetts Institute of Technology",
@@ -39999,6 +40519,14 @@
     "lat": 55.752220153808594,
     "lon": 37.61555862426758
   },
+  "aff:department of mathematical sciences, chalmers university of technology & university of gothenburg, chalmers tvärgata 3, 412 96 göteborg, sweden": {
+    "display_name": "Department of Mathematical Sciences",
+    "ror": "https://ror.org/02xkdev90",
+    "country": "RU",
+    "city": "Moscow",
+    "lat": 55.752220153808594,
+    "lon": 37.61555862426758
+  },
   "aff:department of mathematical sciences, chalmers university of technology and the university of gothenburg, se-412 96 gothenburg, sweden": {
     "display_name": "Department of Mathematical Sciences",
     "ror": "https://ror.org/02xkdev90",
@@ -40392,6 +40920,14 @@
     "lon": 9.11917
   },
   "aff:department of mathematics and computer science, university of catania, catania, italy": {
+    "display_name": "University of Catania",
+    "ror": "https://ror.org/03a64bh57",
+    "country": "IT",
+    "city": "Catania",
+    "lat": 37.49223,
+    "lon": 15.07041
+  },
+  "aff:department of mathematics and computer science, university of catania, italy": {
     "display_name": "University of Catania",
     "ror": "https://ror.org/03a64bh57",
     "country": "IT",
@@ -41175,6 +41711,14 @@
     "lat": 22.27832,
     "lon": 114.17469
   },
+  "aff:department of mathematics, computer science and geosciences, university of trieste, italy": {
+    "display_name": "University of Trieste",
+    "ror": "https://ror.org/02n742c10",
+    "country": "IT",
+    "city": "Trieste",
+    "lat": 45.64953,
+    "lon": 13.77678
+  },
   "aff:department of mathematics, computer science and physics, university of udine, via delle scienze 206, 33100 udine, italy": {
     "display_name": "University of Udine",
     "ror": "https://ror.org/05ht0mh31",
@@ -41791,6 +42335,14 @@
     "lat": 39.29038,
     "lon": -76.61219
   },
+  "aff:department of mathematics, johns hopkins university, baltimore, usa": {
+    "display_name": "Johns Hopkins University",
+    "ror": "https://ror.org/00za53h95",
+    "country": "US",
+    "city": "Baltimore",
+    "lat": 39.29038,
+    "lon": -76.61219
+  },
   "aff:department of mathematics, julius-maximilians university of wuerzburg, 97074, wuerzburg, germany": {
     "display_name": "",
     "ror": null,
@@ -42207,6 +42759,14 @@
     "lat": 22.54554,
     "lon": 114.0683
   },
+  "aff:department of mathematics, southern university of science and technology (sustech), 1088 xueyuan rd, nanshan district, shenzhen, guangdong, china, 518055": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of mathematics, southern university of science and technology, xueyuan avenue 1088, 518055 shenzhen, guangdong, china": {
     "display_name": "Southern University of Science and Technology",
     "ror": "https://ror.org/049tv2d57",
@@ -42238,6 +42798,14 @@
     "city": "Chicago",
     "lat": 41.85003,
     "lon": -87.65005
+  },
+  "aff:department of mathematics, stockholm university": {
+    "display_name": "Stockholm University",
+    "ror": "https://ror.org/05f0yaq80",
+    "country": "SE",
+    "city": "Stockholm",
+    "lat": 59.32938,
+    "lon": 18.06871
   },
   "aff:department of mathematics, stockholm university, se-106 91 stockholm, sweden": {
     "display_name": "Stockholm University",
@@ -42350,6 +42918,14 @@
     "city": "College Station",
     "lat": 30.62798,
     "lon": -96.33441
+  },
+  "aff:department of mathematics, the chinese university of hong kong, hong kong, china": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:department of mathematics, the hong kong university of science and technology": {
     "display_name": "",
@@ -42863,6 +43439,14 @@
     "lat": 46.62472,
     "lon": 14.30528
   },
+  "aff:department of mathematics, university of klagenfurt, universitaetstr. 65–67, klagenfurt, 9020, austria": {
+    "display_name": "University of Klagenfurt",
+    "ror": "https://ror.org/05q9m0937",
+    "country": "AT",
+    "city": "Klagenfurt",
+    "lat": 46.62472,
+    "lon": 14.30528
+  },
   "aff:department of mathematics, university of klagenfurt, universitätsstraße 65-67, klagenfurt, 9020, austria": {
     "display_name": "University of Klagenfurt",
     "ror": "https://ror.org/05q9m0937",
@@ -42903,6 +43487,14 @@
     "lat": 22.20056,
     "lon": 113.54611
   },
+  "aff:department of mathematics, university of manchester, manchester m13 9pl, united kingdom": {
+    "display_name": "University of Manchester",
+    "ror": "https://ror.org/027m9bs27",
+    "country": "GB",
+    "city": "Manchester",
+    "lat": 53.48095,
+    "lon": -2.23743
+  },
   "aff:department of mathematics, university of manchester, manchester, m13 9pl, united kingdom": {
     "display_name": "University of Manchester",
     "ror": "https://ror.org/027m9bs27",
@@ -42942,6 +43534,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:department of mathematics, university of michigan": {
+    "display_name": "University of Michigan",
+    "ror": "https://ror.org/00jmfr291",
+    "country": "US",
+    "city": "Ann Arbor",
+    "lat": 42.27756,
+    "lon": -83.74088
   },
   "aff:department of mathematics, university of michigan, ann arbor, mi, 48109, usa": {
     "display_name": "University of Michigan",
@@ -46383,6 +46983,14 @@
     "lat": 44.45830154418945,
     "lon": -93.1615982055664
   },
+  "aff:department of physics and astronomy, center for materials theory, rutgers university, piscataway, new jersey 08854, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:department of physics and astronomy, chalmers university of": {
     "display_name": "",
     "ror": null,
@@ -47312,6 +47920,14 @@
     "lon": null
   },
   "aff:department of physics and astronomy, rutgers university, frelinghuysen rd, piscataway, 08854, new jersey, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:department of physics and astronomy, rutgers university, piscataway, new jersey 08854, usa": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -49767,6 +50383,14 @@
     "lat": 24.968280792236328,
     "lon": 121.19288635253906
   },
+  "aff:department of physics and center for quantum frontiers of research and technology (qfort), national cheng kung university, 701, tainan, taiwan": {
+    "display_name": "National Cheng Kung University",
+    "ror": "https://ror.org/01b8kcc49",
+    "country": "TW",
+    "city": "Tainan",
+    "lat": 22.99083,
+    "lon": 120.21333
+  },
   "aff:department of physics and center for quantum frontiers of research and technology (qfort), national cheng kung university, tainan 70101, taiwan": {
     "display_name": "National Cheng Kung University",
     "ror": "https://ror.org/01b8kcc49",
@@ -51368,6 +51992,14 @@
     "lon": 8.55
   },
   "aff:department of physics, eth zürich, 8093 zürich, switzerland": {
+    "display_name": "ETH Zurich",
+    "ror": "https://ror.org/05a28rw58",
+    "country": "CH",
+    "city": "Zurich",
+    "lat": 47.36667,
+    "lon": 8.55
+  },
+  "aff:department of physics, eth zürich, otto stern weg 1, 8093 zürich, switzerland": {
     "display_name": "ETH Zurich",
     "ror": "https://ror.org/05a28rw58",
     "country": "CH",
@@ -53167,6 +53799,22 @@
     "lat": 24.082599639892575,
     "lon": 120.55840301513672
   },
+  "aff:department of physics, national changhua university of education, no. 1, jinde rd, fuxing village, changhua city, changhua, 50007, taiwan": {
+    "display_name": "National Changhua University of Education",
+    "ror": "https://ror.org/005gkfa10",
+    "country": "TW",
+    "city": "Changhua",
+    "lat": 24.082599639892575,
+    "lon": 120.55840301513672
+  },
+  "aff:department of physics, national cheng kung university, no.1": {
+    "display_name": "National Cheng Kung University",
+    "ror": "https://ror.org/01b8kcc49",
+    "country": "TW",
+    "city": "Tainan",
+    "lat": 22.99083,
+    "lon": 120.21333
+  },
   "aff:department of physics, national cheng kung university, tainan 701, taiwan": {
     "display_name": "National Cheng Kung University",
     "ror": "https://ror.org/01b8kcc49",
@@ -54150,6 +54798,14 @@
     "city": "Kyiv",
     "lat": 50.45466,
     "lon": 30.5238
+  },
+  "aff:department of physics, technical university munich, james-franck-straße 1, 85748 garching, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:department of physics, technical university of denmark, dk-2800 kongens lyngby, denmark": {
     "display_name": "Technical University of Denmark",
@@ -55144,6 +55800,14 @@
     "lon": null
   },
   "aff:department of physics, university of california, berkeley, berkeley, ca 94720, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:department of physics, university of california, berkeley, ca 94720, usa": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -57095,6 +57759,14 @@
     "lat": 41.30815,
     "lon": -72.92816
   },
+  "aff:department of physics, yeshiva university, new york, new york 10016, usa": {
+    "display_name": "Yeshiva University",
+    "ror": "https://ror.org/045x93337",
+    "country": "US",
+    "city": "New York",
+    "lat": 40.71427,
+    "lon": -74.00597
+  },
   "aff:department of physics, yeshiva university, new york, usa": {
     "display_name": "Yeshiva University",
     "ror": "https://ror.org/045x93337",
@@ -57520,6 +58192,14 @@
     "lon": 6.14569
   },
   "aff:department of quantum matter physics, university of geneva, 24 quai ernest-ansermet, 1211 geneva, switzerland": {
+    "display_name": "University of Geneva",
+    "ror": "https://ror.org/01swzsf04",
+    "country": "CH",
+    "city": "Geneva",
+    "lat": 46.20222,
+    "lon": 6.14569
+  },
+  "aff:department of quantum matter physics, university of geneva, quai ernest-ansermet 24, 1211 geneva, switzerland": {
     "display_name": "University of Geneva",
     "ror": "https://ror.org/01swzsf04",
     "country": "CH",
@@ -59423,6 +60103,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:departments of physics and astronomy, le conte hall, university of california, berkeley, ca 94720, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:departments of physics and astronomy, university of california, berkeley, berkeley, ca, usa": {
     "display_name": "",
     "ror": null,
@@ -59614,6 +60302,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:dept. of comp. sci. & techn., tsinghua-bosch joint center for ml, tsinghua university": {
+    "display_name": "Tsinghua University",
+    "ror": "https://ror.org/03cve4549",
+    "country": "CN",
+    "city": "Beijing",
+    "lat": 39.9075,
+    "lon": 116.39723
   },
   "aff:dept. of computer science & munich data science institute, technical university of munich": {
     "display_name": "Technical University of Munich",
@@ -60398,6 +61094,14 @@
     "city": "Heidelberg",
     "lat": 49.40768,
     "lon": 8.69079
+  },
+  "aff:dibrugarh university, dibrugarh 786004, india": {
+    "display_name": "Dibrugarh University",
+    "ror": "https://ror.org/045kfbt16",
+    "country": "IN",
+    "city": "Dibrugarh",
+    "lat": 27.47989,
+    "lon": 94.90837
   },
   "aff:dief, university of modena and reggio emilia, 41125 modena, italy": {
     "display_name": "University of Modena and Reggio Emilia",
@@ -62319,7 +63023,23 @@
     "lat": null,
     "lon": null
   },
+  "aff:dipartimento di matematica “giuseppe peano”, università di torino": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:dipartimento di matematica “giuseppe peano”, università di torino, 10123 torino, italy": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:dipartimento di matematica “guido castelnuovo”, sapienza università di roma": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -62926,6 +63646,22 @@
     "city": "Abu Dhabi",
     "lat": 24.45118,
     "lon": 54.39696
+  },
+  "aff:division of condensed matter physics and materials science, brookhaven national laboratory, upton, new york 11973, usa": {
+    "display_name": "Brookhaven National Laboratory",
+    "ror": "https://ror.org/02ex6cf31",
+    "country": "US",
+    "city": "Upton",
+    "lat": 40.86954,
+    "lon": -72.88677
+  },
+  "aff:division of condensed matter physics and materials science, brookhaven national laboratory, upton, new york 11973-5000, usa": {
+    "display_name": "Brookhaven National Laboratory",
+    "ror": "https://ror.org/02ex6cf31",
+    "country": "US",
+    "city": "Upton",
+    "lat": 40.86954,
+    "lon": -72.88677
   },
   "aff:division of electronics and nanoscale engineering, school of engineering, university of glasgow, glasgow, united kingdom": {
     "display_name": "University of Glasgow",
@@ -63999,6 +64735,14 @@
     "lat": 53.33306121826172,
     "lon": -6.248889923095703
   },
+  "aff:dublin institute for advanced studies, 31 fitzwilliam place, d02 xf86 dublin, ireland": {
+    "display_name": "Dublin Institute For Advanced Studies",
+    "ror": "https://ror.org/051sx6d27",
+    "country": "IE",
+    "city": "Dublin",
+    "lat": 53.33306121826172,
+    "lon": -6.248889923095703
+  },
   "aff:dublin institute for advanced studies, 31 fitzwilliam place, dublin, d02 xf86, ireland": {
     "display_name": "Dublin Institute For Advanced Studies",
     "ror": "https://ror.org/051sx6d27",
@@ -64430,6 +65174,14 @@
     "city": "Trois-Rivières",
     "lat": 46.34515,
     "lon": -72.5477
+  },
+  "aff:département de mathématiques, cnrs, école polytechnique, institut polytechnique": {
+    "display_name": "École Polytechnique",
+    "ror": "https://ror.org/05hy3tk52",
+    "country": "FR",
+    "city": "Palaiseau",
+    "lat": 48.71828,
+    "lon": 2.2498
   },
   "aff:département de mathématiques, université de fribourg": {
     "display_name": "",
@@ -64919,6 +65671,14 @@
     "lat": 24.45118,
     "lon": 54.39696
   },
+  "aff:ecap, friedrich-alexander university": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:ecap, friedrich-alexander-universität erlangen-nürnberg, nikolaus-fiebiger-str. 2, 91058 erlangen, germany": {
     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
     "ror": "https://ror.org/00f7hpc57",
@@ -64926,6 +65686,14 @@
     "city": "Erlangen",
     "lat": 49.59099,
     "lon": 11.00783
+  },
+  "aff:ece department, princeton university, princeton, nj 08544, usa": {
+    "display_name": "Princeton University",
+    "ror": "https://ror.org/00hx57361",
+    "country": "US",
+    "city": "Princeton",
+    "lat": 40.34872,
+    "lon": -74.65905
   },
   "aff:ecoaustria – institute for economic research, vienna, austria": {
     "display_name": "",
@@ -64974,6 +65742,14 @@
     "city": "Bergamo",
     "lat": 45.69601058959961,
     "lon": 9.66720962524414
+  },
+  "aff:economics, university of vienna, oskar-morgenstern-platz 1": {
+    "display_name": "University of Vienna",
+    "ror": "https://ror.org/03prydq77",
+    "country": "AT",
+    "city": "Vienna",
+    "lat": 48.20849,
+    "lon": 16.37208
   },
   "aff:econophysics lab, institut louis bachelier, 28 pl. de la bourse, palais brongniart, 75002 paris, france": {
     "display_name": "Institut Louis Bachelier",
@@ -65879,6 +66655,14 @@
     "lat": 40.34872,
     "lon": -74.65905
   },
+  "aff:engineering, sharif university of technology, tehran, iran": {
+    "display_name": "Sharif University of Technology",
+    "ror": "https://ror.org/024c2fq17",
+    "country": "IR",
+    "city": "Tehran",
+    "lat": 35.69439,
+    "lon": 51.42151
+  },
   "aff:engineering, university of padua, italy": {
     "display_name": "University of Padua",
     "ror": "https://ror.org/00240q980",
@@ -65952,6 +66736,14 @@
     "lon": 2.13333
   },
   "aff:ensam institute of technology": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:ensam, hassan ii university of casablanca, 150 nile boulevard, casablanca 20670": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -66039,6 +66831,14 @@
     "lat": 50.36463,
     "lon": 8.73859
   },
+  "aff:epomona college, claremont, ca usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:equal contribution core contributorproject page: https://nvlabs.github.io/sana/robot": {
     "display_name": "",
     "ror": null,
@@ -66102,6 +66902,14 @@
     "city": "Cape Town",
     "lat": -33.92584,
     "lon": 18.42322
+  },
+  "aff:eric, université lyon 2, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:erich schmid institute of materials science, austrian academy of sciences, leoben 8700, austria": {
     "display_name": "Erich Schmid Institute of Materials Science",
@@ -66552,6 +67360,14 @@
     "lon": null
   },
   "aff:eth zürich stanford university massachusetts institute of technology": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:eth zürich university of zurich zhaw zurich university of applied sciences": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -67239,6 +68055,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:experimental physics v, center for electronic correlations and magnetism, institute of physics, university of augsburg, 86159 augsburg, germany": {
+    "display_name": "Institute of Physics",
+    "ror": "https://ror.org/03c59nw07",
+    "country": "HR",
+    "city": "Zagreb",
+    "lat": 45.81444,
+    "lon": 15.97798
+  },
   "aff:experimental physics v, center for electronic correlations and magnetism, university of augsburg, 86159 augsburg, germany": {
     "display_name": "University of Augsburg",
     "ror": "https://ror.org/03p14d497",
@@ -67431,6 +68255,14 @@
     "lat": 40.4165,
     "lon": -3.70256
   },
+  "aff:f. maggidepartment of mathematics, the university of texas at austin, 2515 speedway, stop c1200, austin tx 78712-1202, united states of america": {
+    "display_name": "The University of Texas at Austin",
+    "ror": "https://ror.org/00hj54h04",
+    "country": "US",
+    "city": "Austin",
+    "lat": 30.26715,
+    "lon": -97.74306
+  },
   "aff:f. moreno-mora and s. streif are with the professorship of automatic control and system dynamics, chemnitz university of technology, 09107 chemnitz, germany ( ; stefan.streif@etit.tu-chemnitz.de)": {
     "display_name": "Chemnitz University of Technology",
     "ror": "https://ror.org/00a208s56",
@@ -67542,6 +68374,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:fachbereich mathematik, universität hamburg": {
+    "display_name": "Universität Hamburg",
+    "ror": "https://ror.org/00g30e956",
+    "country": "DE",
+    "city": "Hamburg",
+    "lat": 53.55073,
+    "lon": 9.99302
   },
   "aff:fachbereich mathematik, universität hamburg, bundesstr. 55, 20146 hamburg, germany. email addresses: thomas.schmidt.math@uni-hamburg.de, jule.schuett@uni-hamburg.de": {
     "display_name": "Universität Hamburg",
@@ -67983,6 +68823,14 @@
     "lat": 46.05108,
     "lon": 14.50513
   },
+  "aff:faculty of computer and information science, university of ljubljana, slovenia": {
+    "display_name": "University of Ljubljana",
+    "ror": "https://ror.org/05njb9z20",
+    "country": "SI",
+    "city": "Ljubljana",
+    "lat": 46.05108,
+    "lon": 14.50513
+  },
   "aff:faculty of computer and information science, university of ljubljana, večna pot 113, 1000 ljubljana, slovenia": {
     "display_name": "University of Ljubljana",
     "ror": "https://ror.org/05njb9z20",
@@ -68191,6 +69039,14 @@
     "lat": 45.75,
     "lon": 126.6500015258789
   },
+  "aff:faculty of computing, harbin institute of technology, harbin, china": {
+    "display_name": "Harbin Institute of Technology",
+    "ror": "https://ror.org/01yqg2h08",
+    "country": "CN",
+    "city": "Harbin",
+    "lat": 45.75,
+    "lon": 126.6500015258789
+  },
   "aff:faculty of design, informatics and business": {
     "display_name": "Faculty of Design",
     "ror": "https://ror.org/04bw0hg47",
@@ -68198,6 +69054,14 @@
     "city": "Ljubljana",
     "lat": 46.05108,
     "lon": 14.50513
+  },
+  "aff:faculty of economics and administration, university of pardubice, studentská 95, 532˜10 pardubice, czech republic. , orcid: 0000-0002-4661-5444": {
+    "display_name": "University of Pardubice",
+    "ror": "https://ror.org/01chzd453",
+    "country": "CZ",
+    "city": "Pardubice",
+    "lat": 50.04075,
+    "lon": 15.77659
   },
   "aff:faculty of economics and business administration, university of duisburg-essen, universitätsstraße 12, d–45117 essen, germany": {
     "display_name": "University of Duisburg-Essen",
@@ -68775,6 +69639,14 @@
     "lat": 49.19522,
     "lon": 16.60796
   },
+  "aff:faculty of informatics, tu wien": {
+    "display_name": "TU Wien",
+    "ror": "https://ror.org/04d836q62",
+    "country": "AT",
+    "city": "Vienna",
+    "lat": 48.20849,
+    "lon": 16.37208
+  },
   "aff:faculty of informatics, università della svizzera italiana": {
     "display_name": "Università della Svizzera italiana",
     "ror": "https://ror.org/03c4atk17",
@@ -68790,6 +69662,14 @@
     "city": "Lugano",
     "lat": 46.01008,
     "lon": 8.96004
+  },
+  "aff:faculty of information science and computing, university of macau, macau sar, china": {
+    "display_name": "University of Macau",
+    "ror": "https://ror.org/01r4q9n85",
+    "country": "MO",
+    "city": "Macao",
+    "lat": 22.20056,
+    "lon": 113.54611
   },
   "aff:faculty of information studies in novo mesto, ljubljanska cesta 30, 8000 novo mesto, slovenia": {
     "display_name": "",
@@ -69239,6 +70119,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:faculty of mathematics and physics, prague, czech republic": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:faculty of mathematics and physics, university of": {
     "display_name": "",
     "ror": null,
@@ -69455,6 +70343,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:faculty of mathematics, physics and informatics": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:faculty of mathematics, physics, and informatics, comenius university, bratislava, slovakia": {
     "display_name": "",
     "ror": null,
@@ -69470,6 +70366,14 @@
     "city": "Bochum",
     "lat": 51.48165,
     "lon": 7.21648
+  },
+  "aff:faculty of mathematics, technion – israel institute of technology": {
+    "display_name": "Technion – Israel Institute of Technology",
+    "ror": "https://ror.org/03qryx823",
+    "country": "IL",
+    "city": "Haifa",
+    "lat": 32.81303,
+    "lon": 34.99928
   },
   "aff:faculty of mathematics, technische universität dresden": {
     "display_name": "Technische Universität Dresden",
@@ -69638,6 +70542,14 @@
     "city": "Zagreb",
     "lat": 45.81444,
     "lon": 15.97798
+  },
+  "aff:faculty of mechanical engineering and mechanics, ningbo university": {
+    "display_name": "Ningbo University",
+    "ror": "https://ror.org/03et85d35",
+    "country": "CN",
+    "city": "Ningbo",
+    "lat": 29.87819,
+    "lon": 121.54945
   },
   "aff:faculty of mechanical engineering, brno university of technology, brno, czech republic": {
     "display_name": "Brno University of Technology",
@@ -70335,6 +71247,14 @@
     "lat": 29.878189086914062,
     "lon": 121.54945373535156
   },
+  "aff:faculty of science and technology, keio university, 3-14-1 hiyoshi, kohoku-ku, yokohama, kanagawa 223-8522, japan": {
+    "display_name": "Keio University",
+    "ror": "https://ror.org/02kn6nx58",
+    "country": "JP",
+    "city": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.69171
+  },
   "aff:faculty of science and technology, norwegian university of life sciences, 1432 ås, norway": {
     "display_name": "Norwegian University of Life Sciences",
     "ror": "https://ror.org/04a1mvv97",
@@ -70798,6 +71718,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:fdepartment of mathematics and statistics, williams college, williamstown, ma usa": {
+    "display_name": "Williams College",
+    "ror": "https://ror.org/04avkmd49",
+    "country": "US",
+    "city": "Williamstown",
+    "lat": 42.71202,
+    "lon": -73.20372
   },
   "aff:federal institute for materials research and testing, berlin, germany": {
     "display_name": "Federal Institute For Materials Research and Testing",
@@ -72479,6 +73407,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:friedrich-alexander-universität erlangen-nürnberg, 91054 erlangen, germany": {
+    "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+    "ror": "https://ror.org/00f7hpc57",
+    "country": "DE",
+    "city": "Erlangen",
+    "lat": 49.59099,
+    "lon": 11.00783
+  },
   "aff:friedrich-alexander-universität erlangen-nürnberg, 91058 erlangen, germany": {
     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
     "ror": "https://ror.org/00f7hpc57",
@@ -73206,6 +74142,14 @@
     "city": "London",
     "lat": 51.50853,
     "lon": -0.12574
+  },
+  "aff:gdepartment of mathematics, massachusetts institute of technology, cambridge, ma usa": {
+    "display_name": "Massachusetts Institute of Technology",
+    "ror": "https://ror.org/042nb2s44",
+    "country": "US",
+    "city": "Cambridge",
+    "lat": 42.3751,
+    "lon": -71.10561
   },
   "aff:geballe laboratory for advanced materials, departments of physics and applied physics, stanford university, stanford, california 94305, usa": {
     "display_name": "Stanford University",
@@ -74735,6 +75679,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:graduate school of science, division of particle and astrophysical science, nagoya university, furocho, chikusa-ku, nagoya, aichi 464-8602, japan": {
+    "display_name": "Nagoya University",
+    "ror": "https://ror.org/04chrp450",
+    "country": "JP",
+    "city": "Nagoya",
+    "lat": 35.18147,
+    "lon": 136.90641
+  },
   "aff:graduate school of science, nagoya city university": {
     "display_name": "Nagoya City University",
     "ror": "https://ror.org/04wn7wc95",
@@ -74774,6 +75726,14 @@
     "city": "Nagoya",
     "lat": 35.18147,
     "lon": 136.90641
+  },
+  "aff:graduate school of science, osaka metropolitan university, sugimoto, sumiyoshi, osaka 558-8585, japan": {
+    "display_name": "Osaka Metropolitan University",
+    "ror": "https://ror.org/01hvx5h04",
+    "country": "JP",
+    "city": "Osaka",
+    "lat": 34.69379,
+    "lon": 135.50107
   },
   "aff:graduate school of science, the university of osaka": {
     "display_name": "The University of Osaka",
@@ -74880,6 +75840,14 @@
     "lon": 13.399539947509766
   },
   "aff:gran sasso science institute, i-67100 l’aquila, italy": {
+    "display_name": "Gran Sasso Science Institute",
+    "ror": "https://ror.org/043qcb444",
+    "country": "IT",
+    "city": "L’Aquila",
+    "lat": 42.35055160522461,
+    "lon": 13.399539947509766
+  },
+  "aff:gran sasso science institute, i-67100 l’aquila, italy, and, infn - laboratori nazionali del gran sasso, i-67100 assergi, l’aquila, italy": {
     "display_name": "Gran Sasso Science Institute",
     "ror": "https://ror.org/043qcb444",
     "country": "IT",
@@ -76463,6 +77431,14 @@
     "lat": 10.823019981384276,
     "lon": 106.62964630126952
   },
+  "aff:hdepartment of mathematics, university of california, los angeles, ca usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:health research institute of santiago de compostela": {
     "display_name": "",
     "ror": null,
@@ -76526,6 +77502,14 @@
     "city": "Karlsruhe",
     "lat": 49.009368896484375,
     "lon": 8.404439926147461
+  },
+  "aff:hedps, center for applied physics and technology, and college of engineering, peking university, beijing, 100871, china": {
+    "display_name": "Peking University",
+    "ror": "https://ror.org/02v51f717",
+    "country": "CN",
+    "city": "Beijing",
+    "lat": 39.9075,
+    "lon": 116.39723
   },
   "aff:hefei national laboratory, hefei 230088, china": {
     "display_name": "",
@@ -78703,6 +79687,14 @@
     "lat": 38.71667,
     "lon": -9.13333
   },
+  "aff:ibisc, université paris-saclay, 23": {
+    "display_name": "Université Paris-Saclay",
+    "ror": "https://ror.org/03xjwb503",
+    "country": "FR",
+    "city": "Gif-sur-Yvette",
+    "lat": 48.68333,
+    "lon": 2.13333
+  },
   "aff:icahn school of medicine at mount sinai": {
     "display_name": "Icahn School of Medicine at Mount Sinai",
     "ror": "https://ror.org/04a9tmd77",
@@ -78968,6 +79960,14 @@
     "lon": null
   },
   "aff:ific - instituto de física corpuscular (csic - universitat de valència), c/catedrático josé beltrán, 2, 46980 paterna, valencia, spain": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:ific, university of valencia": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -79879,6 +80879,14 @@
     "lat": 22.71792,
     "lon": 75.8333
   },
+  "aff:indian institute of technology indore, indore 453552, india": {
+    "display_name": "Indian Institute of Technology Indore",
+    "ror": "https://ror.org/01hhf7w52",
+    "country": "IN",
+    "city": "Indore",
+    "lat": 22.71792,
+    "lon": 75.8333
+  },
   "aff:indian institute of technology indore, madhya pradesh, india, (akashpanda@iitbbs.ac.in)": {
     "display_name": "Indian Institute of Technology Indore",
     "ror": "https://ror.org/01hhf7w52",
@@ -79912,6 +80920,14 @@
     "lon": 80.34975
   },
   "aff:indian institute of technology kanpur, kalyanpur, kanpur–208016": {
+    "display_name": "Indian Institute of Technology Kanpur",
+    "ror": "https://ror.org/05pjsgx75",
+    "country": "IN",
+    "city": "Kanpur",
+    "lat": 26.46523,
+    "lon": 80.34975
+  },
+  "aff:indian institute of technology kanpur, kanpur 208016, india": {
     "display_name": "Indian Institute of Technology Kanpur",
     "ror": "https://ror.org/05pjsgx75",
     "country": "IN",
@@ -81719,6 +82735,14 @@
     "lat": 48.69572,
     "lon": 2.18727
   },
+  "aff:institut des textes et manuscrits modernes, umr 8132, université de poitiers, france": {
+    "display_name": "Institut des Textes et Manuscrits Modernes",
+    "ror": "https://ror.org/00x1d4q78",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
+  },
   "aff:institut du développement et des ressources en informatique scientifique, cnrs uar851, orsay, france": {
     "display_name": "Institut du développement et des ressources en informatique scientifique",
     "ror": "https://ror.org/02jz7m443",
@@ -82246,6 +83270,14 @@
     "city": "Orsay",
     "lat": 48.69572,
     "lon": 2.18727
+  },
+  "aff:institut für algebra, technische universität dresden, 01062 dresden, germany": {
+    "display_name": "Technische Universität Dresden",
+    "ror": "https://ror.org/042aqky30",
+    "country": "DE",
+    "city": "Dresden",
+    "lat": 51.05089,
+    "lon": 13.73832
   },
   "aff:institut für algebra, technische universität dresden, dresden, germany": {
     "display_name": "Technische Universität Dresden",
@@ -84007,6 +85039,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:institute for advanced research, nagoya university, furo-cho chikusa-ku, nagoya 464-8601, japan": {
+    "display_name": "Nagoya University",
+    "ror": "https://ror.org/04chrp450",
+    "country": "JP",
+    "city": "Nagoya",
+    "lat": 35.18147,
+    "lon": 136.90641
+  },
   "aff:institute for advanced research, nagoya university, furo-cho, chikusa-ku, nagoya, aichi 464-8601, japan": {
     "display_name": "Nagoya University",
     "ror": "https://ror.org/04chrp450",
@@ -84096,6 +85136,14 @@
     "lon": 120.16142
   },
   "aff:institute for advanced study, 1 einstein drive": {
+    "display_name": "Institute for Advanced Study",
+    "ror": "https://ror.org/05fj6by70",
+    "country": "DE",
+    "city": "Delmenhorst",
+    "lat": 53.05110168457031,
+    "lon": 8.63090991973877
+  },
+  "aff:institute for advanced study, beijing normal-hong kong baptist university, zhuhai, china": {
     "display_name": "Institute for Advanced Study",
     "ror": "https://ror.org/05fj6by70",
     "country": "DE",
@@ -85624,6 +86672,14 @@
     "lon": 139.69171
   },
   "aff:institute for cosmic ray research, university of tokyo, 5-1-5, kashiwa-no-ha, kashiwa, chiba 277-8582, japan": {
+    "display_name": "Institute for Cosmic Ray Research",
+    "ror": "https://ror.org/008td3p62",
+    "country": "JP",
+    "city": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.69171
+  },
+  "aff:institute for cosmic ray research, university of tokyo, kashiwa, chiba 277-8582, japan": {
     "display_name": "Institute for Cosmic Ray Research",
     "ror": "https://ror.org/008td3p62",
     "country": "JP",
@@ -87319,6 +88375,14 @@
     "lat": 49.00937,
     "lon": 8.40444
   },
+  "aff:institute for quantum matter and department of physics and astronomy, johns hopkins university, baltimore, md 21218, usa": {
+    "display_name": "Johns Hopkins University",
+    "ror": "https://ror.org/00za53h95",
+    "country": "US",
+    "city": "Baltimore",
+    "lat": 39.29038,
+    "lon": -76.61219
+  },
   "aff:institute for quantum optics and quantum information of the austrian academy of sciences, 6020 innsbruck, austria": {
     "display_name": "",
     "ror": null,
@@ -87807,6 +88871,14 @@
     "lat": 47.06733,
     "lon": 15.44197
   },
+  "aff:institute for theoretical physics and delta institute for theoretical physics, university of amsterdam, science park 904, 1098 xh amsterdam, the netherlands": {
+    "display_name": "University of Amsterdam",
+    "ror": "https://ror.org/04dkp9463",
+    "country": "NL",
+    "city": "Amsterdam",
+    "lat": 52.37403,
+    "lon": 4.88969
+  },
   "aff:institute for theoretical physics and halle-berlin-regensburg cluster of excellence cce, university of regensburg, 93040 regensburg, germany": {
     "display_name": "University of Regensburg",
     "ror": "https://ror.org/01eezs655",
@@ -88088,6 +89160,14 @@
     "lon": 8.55
   },
   "aff:institute for theoretical physics, school of physics, south china normal university, guangzhou 510006, china": {
+    "display_name": "Institute for Theoretical Physics",
+    "ror": "https://ror.org/025en1p25",
+    "country": "CH",
+    "city": "Zurich",
+    "lat": 47.36667,
+    "lon": 8.55
+  },
+  "aff:institute for theoretical physics, tu dresden": {
     "display_name": "Institute for Theoretical Physics",
     "ror": "https://ror.org/025en1p25",
     "country": "CH",
@@ -88639,6 +89719,14 @@
     "lat": 59.94914245605469,
     "lon": 30.34500503540039
   },
+  "aff:institute of applied mathematics & mechanics, national academy of sciences of ukraine": {
+    "display_name": "National Academy of Sciences of Ukraine",
+    "ror": "https://ror.org/00je4t102",
+    "country": "UA",
+    "city": "Kyiv",
+    "lat": 50.45466,
+    "lon": 30.5238
+  },
   "aff:institute of applied mathematics (ifam) and cluster of": {
     "display_name": "",
     "ror": null,
@@ -88702,6 +89790,14 @@
     "city": "Brno",
     "lat": 49.20172119140625,
     "lon": 16.603378295898438
+  },
+  "aff:institute of applied physics": {
+    "display_name": "Institute of Applied Physics",
+    "ror": "https://ror.org/05nnv1197",
+    "country": "RU",
+    "city": "Nizhny Novgorod",
+    "lat": 56.32867,
+    "lon": 44.00205
   },
   "aff:institute of applied physics and computational mathematics, beijing 100088, china": {
     "display_name": "Institute of Applied Physics and Computational Mathematics",
@@ -88920,6 +90016,14 @@
     "lon": 121.45806121826172
   },
   "aff:institute of artificial intelligence, technische universität dresden, dresden, germany": {
+    "display_name": "Technische Universität Dresden",
+    "ror": "https://ror.org/042aqky30",
+    "country": "DE",
+    "city": "Dresden",
+    "lat": 51.05089,
+    "lon": 13.73832
+  },
+  "aff:institute of artificial intelligence, technische universität dresden, helmholtzstraße 10, 01069 dresden, germany": {
     "display_name": "Technische Universität Dresden",
     "ror": "https://ror.org/042aqky30",
     "country": "DE",
@@ -89231,6 +90335,14 @@
     "lat": 40.81056,
     "lon": 111.65222
   },
+  "aff:institute of astronomy space and earth science, p177, cit road, scheme-7m, kolkata, 700054, india": {
+    "display_name": "Institute of Astronomy Space and Earth Science",
+    "ror": "https://ror.org/04wzvk041",
+    "country": "IN",
+    "city": "Kolkata",
+    "lat": 22.56263,
+    "lon": 88.36304
+  },
   "aff:institute of astronomy – faculty of physics, astronomy and informatics – nicolaus copernicus university, grudziądzka": {
     "display_name": "",
     "ror": null,
@@ -89368,6 +90480,14 @@
     "lon": 37.61781
   },
   "aff:institute of astronomy, ku leuven, celestijnenlaan 200d, b-3001 leuven, belgium": {
+    "display_name": "Institute of Astronomy",
+    "ror": "https://ror.org/01whksa54",
+    "country": "RU",
+    "city": "Moscow",
+    "lat": 55.75204,
+    "lon": 37.61781
+  },
+  "aff:institute of astronomy, ku leuven, celestijnenlaan 200d, b-3001, leuven, belgium": {
     "display_name": "Institute of Astronomy",
     "ror": "https://ror.org/01whksa54",
     "country": "RU",
@@ -89759,6 +90879,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:institute of astrophysics, national taiwan university, taipei 106319, taiwan": {
+    "display_name": "National Taiwan University",
+    "ror": "https://ror.org/05bqach95",
+    "country": "TW",
+    "city": "Taipei",
+    "lat": 25.05306,
+    "lon": 121.52639
+  },
   "aff:institute of astrophysics, pontificia universidad católica de chile, av. vicuña mackenna 4860, 7820436 macul, santiago, chile": {
     "display_name": "Pontificia Universidad Católica de Chile",
     "ror": "https://ror.org/04teye511",
@@ -90046,6 +91174,14 @@
     "city": "Campinas",
     "lat": -22.90556,
     "lon": -47.06083
+  },
+  "aff:institute of chemistry, chemnitz university of technology, straße der nationen 62, chemnitz, d-09111, saxony, germany": {
+    "display_name": "Institute of Chemistry",
+    "ror": "https://ror.org/048y1rc66",
+    "country": "CN",
+    "city": "Beijing",
+    "lat": 39.9075,
+    "lon": 116.39723
   },
   "aff:institute of chemistry, johannes gutenberg university mainz, germany": {
     "display_name": "Institute of Chemistry",
@@ -92263,6 +93399,14 @@
     "lat": 28.4601,
     "lon": 77.02635
   },
+  "aff:institute of mathematics, physics and mechanics": {
+    "display_name": "Institute of Mathematics, Physics, and Mechanics",
+    "ror": "https://ror.org/01eb3qa50",
+    "country": "SI",
+    "city": "Ljubljana",
+    "lat": 46.05108,
+    "lon": 14.50513
+  },
   "aff:institute of mathematics, physics and mechanics, jadranska 19, si-1000 ljubljana, slovenia": {
     "display_name": "Institute of Mathematics",
     "ror": "https://ror.org/05qshcp02",
@@ -94176,6 +95320,14 @@
     "lon": 15.97798
   },
   "aff:institute of physics, polish academy of sciences, warsaw, poland": {
+    "display_name": "Institute of Physics",
+    "ror": "https://ror.org/03c59nw07",
+    "country": "HR",
+    "city": "Zagreb",
+    "lat": 45.81444,
+    "lon": 15.97798
+  },
+  "aff:institute of physics, sachivalaya marg, bhubaneswar 751005, india": {
     "display_name": "Institute of Physics",
     "ror": "https://ror.org/03c59nw07",
     "country": "HR",
@@ -97343,6 +98495,14 @@
     "lat": -23.5475,
     "lon": -46.63611
   },
+  "aff:instituto de astronomia, universidad nacional autónoma de méxico, apdo. postal 70264, ciudad de mexico 04510, mexico": {
+    "display_name": "Universidad Nacional Autónoma de México",
+    "ror": "https://ror.org/01tmp8f25",
+    "country": "MX",
+    "city": "Mexico City",
+    "lat": 19.42847,
+    "lon": -99.12766
+  },
   "aff:instituto de astronomía (ia), universidad nacional autónoma de méxico, apdo. postal 106, c.p., 22800 ensenada, baja california, méxico": {
     "display_name": "Universidad Nacional Autónoma de México",
     "ror": "https://ror.org/01tmp8f25",
@@ -99879,6 +101039,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:international centre for radio astronomy research, curtin university, bentley, wa, australia": {
+    "display_name": "International Centre for Radio Astronomy Research",
+    "ror": "https://ror.org/05sd1pp77",
+    "country": "AU",
+    "city": "Crawley",
+    "lat": -31.98418,
+    "lon": 115.81603
+  },
   "aff:international centre for radio astronomy research, curtin university, gpo box u1987, bentley, wa 6845, australia": {
     "display_name": "International Centre for Radio Astronomy Research",
     "ror": "https://ror.org/05sd1pp77",
@@ -100575,6 +101743,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:irfu, cea, université paris-saclay, bât 141, 91191 gif-sur-yvette, france": {
+    "display_name": "Université Paris-Saclay",
+    "ror": "https://ror.org/03xjwb503",
+    "country": "FR",
+    "city": "Gif-sur-Yvette",
+    "lat": 48.68333,
+    "lon": 2.13333
+  },
   "aff:irfu, cea, université paris-saclay, f-91191": {
     "display_name": "Université Paris-Saclay",
     "ror": "https://ror.org/03xjwb503",
@@ -100711,6 +101887,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:isis facility, rutherford appleton laboratory, chilton, didcot ox11 0qx, united kingdom": {
+    "display_name": "Rutherford Appleton Laboratory",
+    "ror": "https://ror.org/03gq8fr08",
+    "country": "GB",
+    "city": "Didcot",
+    "lat": 51.60928,
+    "lon": -1.24214
+  },
   "aff:isis facility, rutherford appleton laboratory, harwell oxford, didcot, oxfordshire, uk": {
     "display_name": "Rutherford Appleton Laboratory",
     "ror": "https://ror.org/03gq8fr08",
@@ -100744,6 +101928,14 @@
     "lon": -1.2421400547027588
   },
   "aff:isis neutron and muon source, science and technology facilities council, rutherford appleton laboratory": {
+    "display_name": "ISIS Neutron and Muon Source",
+    "ror": "https://ror.org/01t8fg661",
+    "country": null,
+    "city": "Didcot",
+    "lat": 51.60927963256836,
+    "lon": -1.2421400547027588
+  },
+  "aff:isis neutron and muon source, stfc rutherford appleton laboratory, ox11 0qx, didcot, united kingdom": {
     "display_name": "ISIS Neutron and Muon Source",
     "ror": "https://ror.org/01t8fg661",
     "country": null,
@@ -102935,6 +104127,14 @@
     "lat": 46.05107879638672,
     "lon": 14.50512981414795
   },
+  "aff:jožef stefan institute, ljubljana, and university of ljubljana, slovenia": {
+    "display_name": "Jožef Stefan Institute",
+    "ror": "https://ror.org/05060sz93",
+    "country": "SI",
+    "city": "Ljubljana",
+    "lat": 46.05107879638672,
+    "lon": 14.50512981414795
+  },
   "aff:jožef stefan institute, ljubljana, slovenia": {
     "display_name": "Jožef Stefan Institute",
     "ror": "https://ror.org/05060sz93",
@@ -103016,6 +104216,14 @@
     "lon": null
   },
   "aff:julius-maximilians-universität würzburg, fakultät für physik und astronomie, institut für theoretische physik und astrophysik, lehrstuhl für astronomie, emil-fischer-straße 31, 97074 würzburg, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:julius-maximilians-universität würzburg, institut für mathematik, emil-fischer-str. 40, 97074 würzburg, germany": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -103254,6 +104462,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:k. moller, l. jürgens, m. seegert, and j. betz are with the professorship of autonomous vehicle systems, tum school of engineering and design, technical university of munich, 85748 garching, germany; munich institute of robotics and machine intelligence (mirmi)": {
+    "display_name": "Technical University of Munich",
+    "ror": "https://ror.org/02kkvpp62",
+    "country": "DE",
+    "city": "Munich",
+    "lat": 48.13743,
+    "lon": 11.57549
   },
   "aff:k. n. toosi university of technology, tehran, iran": {
     "display_name": "K. N. Toosi University of Technology",
@@ -104999,6 +106215,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:keck center for quantum magnetism, rutgers university, piscataway, new jersey 08854, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:keele university, keele, staffordshire, st5 5bg, uk": {
     "display_name": "Keele University",
     "ror": "https://ror.org/00340yn33",
@@ -106110,6 +107334,14 @@
     "city": "Nagoya",
     "lat": 35.18147,
     "lon": 136.90641
+  },
+  "aff:kobayashi-maskawa institute for the origin of particles and the universe (kmi), furo-cho, chikusa-ku, nagoya, aichi 464-8601, japan": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:kobayashi-maskawa institute for the origin of particles and the universe (kmi), nagoya university, furo-cho, chikusa-ku, nagoya, aichi 464-8602, japan": {
     "display_name": "Nagoya University",
@@ -107671,6 +108903,14 @@
     "lat": 48.85341,
     "lon": 2.3488
   },
+  "aff:laboratoire l2ti, university sorbonne paris nord, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:laboratoire lagrange, cnrs, observatoire de la côte d’azur, boulevard de l’observatoire, cs 34229, 06304 nice cedex 4, france": {
     "display_name": "Observatoire de la Côte d’Azur",
     "ror": "https://ror.org/039fj2469",
@@ -107710,6 +108950,14 @@
     "city": "Nice",
     "lat": 43.70313,
     "lon": 7.26608
+  },
+  "aff:laboratoire lagrange, univ. côte d’azur, cnrs, oca, nice, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:laboratoire lagrange, universitećote d’azur, cnrs, observatoire de la cote d’azur, 06304 nice, france": {
     "display_name": "Université Côte d'Azur",
@@ -108390,6 +109638,14 @@
     "city": "Zurich",
     "lat": 47.36667,
     "lon": 8.55
+  },
+  "aff:laboratory for space research, faculty of science, the university of hong kong, hong kong sar, china": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:laboratory for statistical monitoring and intelligent governance of common prosperity, china": {
     "display_name": "",
@@ -109110,6 +110366,14 @@
     "city": "Karlsruhe",
     "lat": 49.00937,
     "lon": 8.40444
+  },
+  "aff:lattice, umr 8094, université sorbonne nouvelle, france": {
+    "display_name": "Université Sorbonne Nouvelle",
+    "ror": "https://ror.org/03z6jp965",
+    "country": "FR",
+    "city": "Paris",
+    "lat": 48.85341,
+    "lon": 2.3488
   },
   "aff:law & tech lab, maastricht university, maastricht, the netherlands": {
     "display_name": "Maastricht University",
@@ -110303,6 +111567,14 @@
     "lat": 53.0,
     "lon": -2.23333
   },
+  "aff:leonie kayseruniversity of bern, switzerland": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:lerma, observatoire de paris, psl research university, cnrs": {
     "display_name": "Observatoire de Paris",
     "ror": "https://ror.org/029nkcm90",
@@ -110544,6 +111816,14 @@
     "lon": null
   },
   "aff:liacs, leiden university, leiden, the netherlands": {
+    "display_name": "Leiden University",
+    "ror": "https://ror.org/027bh9e22",
+    "country": "NL",
+    "city": "Leiden",
+    "lat": 52.15833,
+    "lon": 4.49306
+  },
+  "aff:liacs, leiden university, netherlands": {
     "display_name": "Leiden University",
     "ror": "https://ror.org/027bh9e22",
     "country": "NL",
@@ -110958,6 +112238,14 @@
     "city": "Paris",
     "lat": 48.85341,
     "lon": 2.3488
+  },
+  "aff:lirmm, univ montpellier, cnrs": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:lirmm, university of montpellier": {
     "display_name": "",
@@ -113031,6 +114319,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:manuela verdonckuniversity of oxford, uk": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:mar.quest|marburg center for quantum materials and sustainable technologies, 35032 marburg, germany": {
     "display_name": "",
     "ror": null,
@@ -113262,6 +114558,14 @@
     "city": "Stuttgart",
     "lat": 48.782318115234375,
     "lon": 9.177020072937012
+  },
+  "aff:masaryk institute of advanced studies, prague, czech republic": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:masaryk memorial cancer institute, brno, czech republic": {
     "display_name": "Masaryk Memorial Cancer Institute",
@@ -114087,6 +115391,14 @@
     "lat": 34.14778,
     "lon": -118.14452
   },
+  "aff:mathematics department, montana technological university, usa": {
+    "display_name": "Montana Technological University",
+    "ror": "https://ror.org/03ttqt747",
+    "country": "US",
+    "city": "Butte",
+    "lat": 46.00382,
+    "lon": -112.53474
+  },
   "aff:mathematics department, purdue university, west lafayette, in 47907, usa": {
     "display_name": "",
     "ror": null,
@@ -114110,6 +115422,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:mathematics department, university of montana, usa": {
+    "display_name": "University of Montana",
+    "ror": "https://ror.org/0078xmk34",
+    "country": "US",
+    "city": "Missoula",
+    "lat": 46.87215,
+    "lon": -113.994
   },
   "aff:mathematics department, yale university, 219 prospect street, new haven, ct 06520, usa": {
     "display_name": "Yale University",
@@ -114374,6 +115694,14 @@
     "city": "Shenzhen",
     "lat": 22.54554,
     "lon": 114.0683
+  },
+  "aff:matthew j. colbrookdepartment of applied mathematics and theoretical physics": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:matthew rosenzweig, department of mathematical sciences, carnegie mellon university, 7127 wean hall, 5000 forbes avenue, pittsburgh, pa 15213, usa": {
     "display_name": "Department of Mathematical Sciences",
@@ -115023,6 +116351,14 @@
     "lat": 52.12773132324219,
     "lon": 11.629159927368164
   },
+  "aff:max planck institute for dynamics of complex technical systems, sandtorstr. 1, magdeburg, 39106, germany": {
+    "display_name": "Max Planck Institute for Dynamics of Complex Technical Systems",
+    "ror": "https://ror.org/030h7k016",
+    "country": "DE",
+    "city": "Magdeburg",
+    "lat": 52.12773132324219,
+    "lon": 11.629159927368164
+  },
   "aff:max planck institute for dynamics of complex technical systems, sandtorstraße 1, 39106 magdeburg, germany": {
     "display_name": "Max Planck Institute for Dynamics of Complex Technical Systems",
     "ror": "https://ror.org/030h7k016",
@@ -115446,6 +116782,14 @@
     "city": "Bonn",
     "lat": 50.734378814697266,
     "lon": 7.095489978790283
+  },
+  "aff:max planck institute for mathematics - bonn": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:max planck institute for mathematics in the sciences": {
     "display_name": "Max Planck Institute for Mathematics in the Sciences",
@@ -117087,6 +118431,22 @@
     "lat": null,
     "lon": null
   },
+  "aff:max-planck-institut für mathematik, bonn": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:max-planck-institut für mathematik, vivatsgasse 7, 53111 bonn, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:max-planck-institut für physik (werner-heisenberg-institut)": {
     "display_name": "Max Planck Institute for Physics",
     "ror": "https://ror.org/0079jjr10",
@@ -117192,6 +118552,14 @@
     "lon": null
   },
   "aff:max-planck-institut für quantenoptik, hans-kopfermann-straße 1, 85748 garching, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:max-planck-institut für quantenoptik, hans-kopfermann-straße 1, d-85748 garching, germany": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -118135,6 +119503,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:metropolitan university prague": {
+    "display_name": "Metropolitan University Prague",
+    "ror": "https://ror.org/01zdaff53",
+    "country": "CZ",
+    "city": "Prague",
+    "lat": 50.08803939819336,
+    "lon": 14.42076015472412
+  },
   "aff:metropolitan university, oslo, norway": {
     "display_name": "Metropolitan University",
     "ror": "https://ror.org/00ewfne71",
@@ -118310,6 +119686,14 @@
     "city": "Ankara",
     "lat": 39.91987,
     "lon": 32.85427
+  },
+  "aff:middle east technical university (metu), ankara, türkiye": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:mift department, university of messina, via f.s. d’alcontres 31, messina, 98166, italy": {
     "display_name": "University of Messina",
@@ -119095,6 +120479,14 @@
     "lat": 51.44083,
     "lon": 5.47778
   },
+  "aff:moldova state universityvladimir andrunachievici institute of mathematics and computer scienceacademiei 5, chi": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:molecular biophysics and integrated bioimaging division, lawrence berkeley national laboratory, 1 cyclotron road, berkeley, 94720, california, usa, ror:02jbv0t02": {
     "display_name": "Lawrence Berkeley National Laboratory",
     "ror": "https://ror.org/02jbv0t02",
@@ -119207,6 +120599,14 @@
     "lat": 45.67965,
     "lon": -111.03856
   },
+  "aff:montanuniversitaet leoben": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:montefiore institute, university of liège, belgium": {
     "display_name": "University of Liège",
     "ror": "https://ror.org/00afp2z80",
@@ -119224,6 +120624,14 @@
     "lon": -77.1584243774414
   },
   "aff:montréal, c.p. 6128 succ. centre-ville, montreal (québec), h3c 3j7, canada": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:morocco and university of wuppertal, school of mathematics and natural sciences, gaußstraße 20, 42119 wuppertal, germany, ikram.elhaskouki@gmail.com": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -119792,6 +121200,14 @@
     "lon": null
   },
   "aff:munich center for quantum science and technology (mcqst), schellingstraße 4, 80799 munich, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:munich center for quantum science and technology (mcqst), schellingstraße 4, d-80799 munich, germany": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -120504,6 +121920,14 @@
     "lon": 140.11667
   },
   "aff:nantes université, imt-atlantique, cnrs, subatech, nantes, france": {
+    "display_name": "Nantes Université",
+    "ror": "https://ror.org/03gnr7b55",
+    "country": "FR",
+    "city": "Nantes",
+    "lat": 47.21725,
+    "lon": -1.55336
+  },
+  "aff:nantes université, école centrale nantes, cnrs, inria, ls2n, umr 6004": {
     "display_name": "Nantes Université",
     "ror": "https://ror.org/03gnr7b55",
     "country": "FR",
@@ -121727,6 +123151,14 @@
     "lat": 30.43826,
     "lon": -84.28073
   },
+  "aff:national high magnetic field laboratory, los alamos national laboratory, los alamos, nm 87545, usa": {
+    "display_name": "National High Magnetic Field Laboratory",
+    "ror": "https://ror.org/03s53g630",
+    "country": "US",
+    "city": "Tallahassee",
+    "lat": 30.43826,
+    "lon": -84.28073
+  },
   "aff:national high magnetic field laboratory, tallahassee, florida 32310, usa": {
     "display_name": "National High Magnetic Field Laboratory",
     "ror": "https://ror.org/03s53g630",
@@ -122126,6 +123558,14 @@
     "city": "Changsha",
     "lat": 28.19874,
     "lon": 112.97087
+  },
+  "aff:national key laboratory of computational physics, institute of applied physics and computational mathematics, beijing, 100088, china": {
+    "display_name": "Institute of Applied Physics and Computational Mathematics",
+    "ror": "https://ror.org/03sxpbt26",
+    "country": "CN",
+    "city": "Beijing",
+    "lat": 39.9075,
+    "lon": 116.39723
   },
   "aff:national key laboratory of dark matter physics, school of physics and astronomy, shanghai jiao tong university, shanghai 200240, china": {
     "display_name": "Shanghai Jiao Tong University",
@@ -122895,6 +124335,14 @@
     "lat": 36.01036071777344,
     "lon": -84.26963806152344
   },
+  "aff:neutron scattering division, oak ridge national laboratory, oak ridge, tn 37830, usa": {
+    "display_name": "Oak Ridge National Laboratory",
+    "ror": "https://ror.org/01qz5mb56",
+    "country": "US",
+    "city": "Oak Ridge",
+    "lat": 36.01036071777344,
+    "lon": -84.26963806152344
+  },
   "aff:neutron scattering division, oak ridge national laboratory, oak ridge, tn 37831, usa": {
     "display_name": "Oak Ridge National Laboratory",
     "ror": "https://ror.org/01qz5mb56",
@@ -123022,6 +124470,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:new laboratory of pattern recognition (nlpr), state key laboratory of multimodal artificial intelligencesystems (mais), institute of automation, chinese academy of sciences, beijing, china": {
+    "display_name": "Institute of Automation",
+    "ror": "https://ror.org/056qj1t15",
+    "country": "DE",
+    "city": "Dresden",
+    "lat": 51.05089,
+    "lon": 13.73832
   },
   "aff:new mexico institute of mining and technology, 801 leroy place, socorro, nm 87801, usa": {
     "display_name": "New Mexico Institute of Mining and Technology",
@@ -123999,6 +125455,22 @@
     "lat": 18.1978,
     "lon": 120.5957
   },
+  "aff:northwestern university, cepr and nber": {
+    "display_name": "Northwestern University",
+    "ror": "https://ror.org/00m6w7z96",
+    "country": "PH",
+    "city": "Laoag",
+    "lat": 18.1978,
+    "lon": 120.5957
+  },
+  "aff:northwestern university, department of mathematics, lunt hall, 2033 sheridan road, evanston, il 60208, usa": {
+    "display_name": "Northwestern University",
+    "ror": "https://ror.org/00m6w7z96",
+    "country": "PH",
+    "city": "Laoag",
+    "lat": 18.1978,
+    "lon": 120.5957
+  },
   "aff:northwestern university, evanston, il 60201, usa": {
     "display_name": "Northwestern University",
     "ror": "https://ror.org/00m6w7z96",
@@ -124935,6 +126407,14 @@
     "lat": 30.26715,
     "lon": -97.74306
   },
+  "aff:oden institute for computational engineering and sciences, university of texas at austin, 201 e 24th st, 78712 austin, texas, usa": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:oden institute for computational engineering and sciences, university of texas at austin, 201 e. 24th street, austin, 78712, texas, united states": {
     "display_name": "",
     "ror": null,
@@ -125103,6 +126583,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:olga lukina, mathematical institute, leiden university, p.o. box 9512": {
+    "display_name": "Leiden University",
+    "ror": "https://ror.org/027bh9e22",
+    "country": "NL",
+    "city": "Leiden",
+    "lat": 52.15833,
+    "lon": 4.49306
+  },
   "aff:oliver bäumchenuniversity of bayreuth, experimental physics v": {
     "display_name": "",
     "ror": null,
@@ -125128,6 +126616,14 @@
     "lon": 2.2498
   },
   "aff:omid.amini@universite-paris-saclay.fr": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:on leave from: instituto de matemáticas, universidad nacional autónoma de méxico unam, mexico tenochtitlan": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -125744,6 +127240,14 @@
     "lon": 8.75439
   },
   "aff:padova neuroscience center": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:padova neuroscience center, university of padova, italy": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -128151,6 +129655,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:princeton university, 2university of toronto, 3stanford university, 4imperial college": {
+    "display_name": "Princeton University",
+    "ror": "https://ror.org/00hx57361",
+    "country": "US",
+    "city": "Princeton",
+    "lat": 40.34872,
+    "lon": -74.65905
+  },
   "aff:princeton university, department of astrophysics, 4 ivy lane, princeton, nj, 08544, usa": {
     "display_name": "Princeton University",
     "ror": "https://ror.org/00hx57361",
@@ -128408,6 +129920,14 @@
     "lon": null
   },
   "aff:protection of laboratory animals (bf3r)german federal institute for risk assessment (bfr)": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:psi center for neutron and muon sciences cnm, 5232 villigen, switzerland": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -128967,6 +130487,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:quantum center, eth zürich, 8093 zürich, switzerland": {
+    "display_name": "ETH Zurich",
+    "ror": "https://ror.org/05a28rw58",
+    "country": "CH",
+    "city": "Zurich",
+    "lat": 47.36667,
+    "lon": 8.55
+  },
   "aff:quantum center, eth zürich, ch-8093 zürich, switzerland": {
     "display_name": "ETH Zurich",
     "ror": "https://ror.org/05a28rw58",
@@ -129238,6 +130766,14 @@
     "city": "Brisbane",
     "lat": -27.46794,
     "lon": 153.02809
+  },
+  "aff:queen’s university belfast": {
+    "display_name": "Queen's University Belfast",
+    "ror": "https://ror.org/00hswnk62",
+    "country": "GB",
+    "city": "Belfast",
+    "lat": 54.59682,
+    "lon": -5.92541
   },
   "aff:queen’s university, 99 university avenue, kingston, on, canada, k7l 3n6": {
     "display_name": "Queens University",
@@ -130047,6 +131583,14 @@
     "lat": 50.8357,
     "lon": 12.92922
   },
+  "aff:research center for materials, architectures and integration of nanomembranes (main), chemnitz university of technology, rosenbergstraße 6, chemnitz, d-09126, saxony, germany": {
+    "display_name": "Chemnitz University of Technology",
+    "ror": "https://ror.org/00a208s56",
+    "country": "DE",
+    "city": "Chemnitz",
+    "lat": 50.8357,
+    "lon": 12.92922
+  },
   "aff:research center for materials, architectures and integration of nanostructures (main), chemnitz university of technology, chemnitz, germany": {
     "display_name": "Chemnitz University of Technology",
     "ror": "https://ror.org/00a208s56",
@@ -130583,6 +132127,14 @@
     "lat": 48.20849,
     "lon": 16.37208
   },
+  "aff:research network data science, university of vienna, vienna, austria{flaviano.de.santis,sebastian.luederssen,patrick.indri": {
+    "display_name": "University of Vienna",
+    "ror": "https://ror.org/03prydq77",
+    "country": "AT",
+    "city": "Vienna",
+    "lat": 48.20849,
+    "lon": 16.37208
+  },
   "aff:research platform mmm – “mathematics-magnetism-materials”, c/o faculty of mathematics, university of vienna, oskar-morgenstern-platz 1, a-1090 wien, austria": {
     "display_name": "University of Vienna",
     "ror": "https://ror.org/03prydq77",
@@ -130936,6 +132488,22 @@
     "lon": 16.37208
   },
   "aff:rice advanced materials institute, rice university, 77005, houston, texas, usa": {
+    "display_name": "Rice University",
+    "ror": "https://ror.org/008zs3103",
+    "country": "US",
+    "city": "Houston",
+    "lat": 29.76328,
+    "lon": -95.36327
+  },
+  "aff:rice center for quantum materials and advanced materials institute, rice university, houston, texas 77005, usa": {
+    "display_name": "Rice University",
+    "ror": "https://ror.org/008zs3103",
+    "country": "US",
+    "city": "Houston",
+    "lat": 29.76328,
+    "lon": -95.36327
+  },
+  "aff:rice center for quantum materials and advanced materials institute, rice university, houston, tx 77005, usa": {
     "display_name": "Rice University",
     "ror": "https://ror.org/008zs3103",
     "country": "US",
@@ -132223,6 +133791,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:s. contiinstitut für angewandte mathematik, universität bonn, 53115 bonn, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:s. kan is with singapore management university, singapore": {
     "display_name": "",
     "ror": null,
@@ -132488,6 +134064,14 @@
     "lon": 121.45806
   },
   "aff:saha institute of nuclear physics, a ci of homi bhabha national institute, kolkata 700064, west bengal, india": {
+    "display_name": "Saha Institute of Nuclear Physics",
+    "ror": "https://ror.org/0491yz035",
+    "country": "IN",
+    "city": "Kolkata",
+    "lat": 22.56263,
+    "lon": 88.36304
+  },
+  "aff:saha institute of nuclear physics, a ci of homi bhabha national institute, kolkata, india": {
     "display_name": "Saha Institute of Nuclear Physics",
     "ror": "https://ror.org/0491yz035",
     "country": "IN",
@@ -134231,6 +135815,14 @@
     "lat": 30.29365,
     "lon": 120.16142
   },
+  "aff:school of computer science, carleton university, ottawa, canada": {
+    "display_name": "Carleton University",
+    "ror": "https://ror.org/02qtvee93",
+    "country": "CA",
+    "city": "Ottawa",
+    "lat": 45.411170959472656,
+    "lon": -75.6981201171875
+  },
   "aff:school of computer science, northwestern polytechnical university, china": {
     "display_name": "Northwestern Polytechnical University",
     "ror": "https://ror.org/01y0j0j86",
@@ -134495,6 +136087,14 @@
     "lat": 1.28967,
     "lon": 103.85007
   },
+  "aff:school of computing, national university of singapore, singapore, singapore": {
+    "display_name": "National University of Singapore",
+    "ror": "https://ror.org/01tgyzw49",
+    "country": "SG",
+    "city": "Singapore",
+    "lat": 1.28967,
+    "lon": 103.85007
+  },
   "aff:school of computing, newcastle university, uk": {
     "display_name": "Newcastle University",
     "ror": "https://ror.org/01kj2bm70",
@@ -134608,6 +136208,14 @@
     "lon": 76.9492416381836
   },
   "aff:school of data science, the chinese university of hong kong (shenzhen)": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:school of data science, the chinese university of hong kong, shenzhen, shenzhen, china": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -134846,6 +136454,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:school of electrical engineering and computer science, the university of queensland": {
+    "display_name": "The University of Queensland",
+    "ror": "https://ror.org/00rqy9422",
+    "country": "AU",
+    "city": "Brisbane",
+    "lat": -27.46794,
+    "lon": 153.02809
   },
   "aff:school of electrical engineering and computer science, tu berlin, berlin, germany": {
     "display_name": "",
@@ -135302,6 +136918,14 @@
     "city": "Kaifeng",
     "lat": 34.7986,
     "lon": 114.30742
+  },
+  "aff:school of information science and technology, shanghaitech university, shanghai, china": {
+    "display_name": "ShanghaiTech University",
+    "ror": "https://ror.org/030bhh786",
+    "country": "CN",
+    "city": "Shanghai",
+    "lat": 31.22222,
+    "lon": 121.45806
   },
   "aff:school of information science and technology, university of science and technology of china": {
     "display_name": "University of Science and Technology of China",
@@ -135863,6 +137487,14 @@
     "lat": 51.23536,
     "lon": -0.57427
   },
+  "aff:school of mathematics and center for nonlinear studies, northwest university, xi’an 710127, pr china": {
+    "display_name": "Northwest University",
+    "ror": "https://ror.org/00z3td547",
+    "country": "CN",
+    "city": "Xi'an",
+    "lat": 34.25833,
+    "lon": 108.92861
+  },
   "aff:school of mathematics and computational science, xiangtan university, xiangtan, hunan province, 411105, p. r. china": {
     "display_name": "Xiangtan University",
     "ror": "https://ror.org/00xsfaz62",
@@ -136047,6 +137679,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:school of mathematics and statistics & hubei key laboratory of engineering modeling and scientific computing, huazhong university of science and technology, wuhan 430074, china. haibolee1729@gmail.com": {
+    "display_name": "Huazhong University of Science and Technology",
+    "ror": "https://ror.org/00p991c53",
+    "country": "CN",
+    "city": "Wuhan",
+    "lat": 30.58333,
+    "lon": 114.26667
+  },
   "aff:school of mathematics and statistics & key laboratory of nonlinear analysis and applications": {
     "display_name": "",
     "ror": null,
@@ -136135,6 +137775,14 @@
     "lat": 23.11667,
     "lon": 113.25
   },
+  "aff:school of mathematics and statistics, guangzhou nanfang college, guangzhou, china": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:school of mathematics and statistics, guilin university of technology, guilin 541004, china": {
     "display_name": "Guilin University of Technology",
     "ror": "https://ror.org/03z391397",
@@ -136214,6 +137862,14 @@
     "city": "Dublin",
     "lat": 53.33306,
     "lon": -6.24889
+  },
+  "aff:school of mathematics and statistics, university of canterbury": {
+    "display_name": "University of Canterbury",
+    "ror": "https://ror.org/03y7q9t39",
+    "country": "NZ",
+    "city": "Christchurch",
+    "lat": -43.53333,
+    "lon": 172.63333
   },
   "aff:school of mathematics and statistics, university of canterbury, new zealand": {
     "display_name": "University of Canterbury",
@@ -136647,6 +138303,14 @@
     "lat": 32.39722,
     "lon": 119.43583
   },
+  "aff:school of mathmatical sciences": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:school of mechanical engineering": {
     "display_name": "",
     "ror": null,
@@ -136902,6 +138566,14 @@
     "city": "Hobart",
     "lat": -42.87936,
     "lon": 147.32941
+  },
+  "aff:school of ocean & civil engineering, shanghai jiao tong university, shanghai 200240, china": {
+    "display_name": "Shanghai Jiao Tong University",
+    "ror": "https://ror.org/0220qvk04",
+    "country": "CN",
+    "city": "Shanghai",
+    "lat": 31.22222,
+    "lon": 121.45806
   },
   "aff:school of ocean and earth science": {
     "display_name": "",
@@ -138839,6 +140511,14 @@
     "lat": 53.33306,
     "lon": -6.24889
   },
+  "aff:school of physics, university college dublin, dublin 4, belfield, ireland": {
+    "display_name": "University College Dublin",
+    "ror": "https://ror.org/05m7pjf47",
+    "country": "IE",
+    "city": "Dublin",
+    "lat": 53.33306,
+    "lon": -6.24889
+  },
   "aff:school of physics, university college dublin, o’brien center for science north, belfield, dublin 4, ireland": {
     "display_name": "University College Dublin",
     "ror": "https://ror.org/05m7pjf47",
@@ -139774,6 +141454,14 @@
     "city": "Vienna",
     "lat": 48.20849,
     "lon": 16.37208
+  },
+  "aff:semiconductor physics, chemnitz university of technology, reichenhainer straße 70, chemnitz, d-09126, saxony, germany": {
+    "display_name": "Chemnitz University of Technology",
+    "ror": "https://ror.org/00a208s56",
+    "country": "DE",
+    "city": "Chemnitz",
+    "lat": 50.8357,
+    "lon": 12.92922
   },
   "aff:semilab semiconductor physincs laboratory co. ltd., prielle kornélia u. 2., h-1117 budapest, hungary": {
     "display_name": "",
@@ -141422,6 +143110,14 @@
     "city": "Washington",
     "lat": 38.89511,
     "lon": -77.03637
+  },
+  "aff:snt, sedan, university of luxembourg": {
+    "display_name": "University of Luxembourg",
+    "ror": "https://ror.org/036x5ad56",
+    "country": "LU",
+    "city": "Luxembourg",
+    "lat": 49.60982,
+    "lon": 6.13268
   },
   "aff:snt, university of luxembourg, luxembourg, luxembourg": {
     "display_name": "University of Luxembourg",
@@ -145103,6 +146799,14 @@
     "lat": 37.29111,
     "lon": 127.00889
   },
+  "aff:sungkyunkwan university, suwon 16419, republic of korea": {
+    "display_name": "Sungkyunkwan University",
+    "ror": "https://ror.org/04q78tk20",
+    "country": "KR",
+    "city": "Suwon",
+    "lat": 37.29111,
+    "lon": 127.00889
+  },
   "aff:sungkyunkwan university, suwon, korea": {
     "display_name": "Sungkyunkwan University",
     "ror": "https://ror.org/04q78tk20",
@@ -146007,6 +147711,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:t.˜tatarenko is with the department of control theory and": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:ta ( ), ea and js are with the institute of computer engineering, heidelberg university, heidelberg, germany": {
     "display_name": "Heidelberg University",
     "ror": "https://ror.org/038t36y30",
@@ -146664,6 +148376,14 @@
     "lon": null
   },
   "aff:technical university of munich munich center for machine learning fraunhofer ivihttps://tum-vision.github.io/orthoslam": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:technical university of munich munich center for machine learning{kotv, foxp, sank}@zhaw.ch {mateo.demayo, nouri.hilscher, cremers}@tum.de": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -147415,6 +149135,14 @@
     "lat": 52.26594,
     "lon": 10.52673
   },
+  "aff:technische universität chemnitz, reichenhainer straße 41, 09126 chemnitz, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:technische universität chemnitz, straße der nationen 62, d-09111 chemnitz, germany": {
     "display_name": "",
     "ror": null,
@@ -148111,6 +149839,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:the arctic university of norway, uit, campus": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:the astrophysics and space technologies research centre, school of mathematical and physical sciences, macquarie university, nsw, australia": {
     "display_name": "Macquarie University",
     "ror": "https://ror.org/01sf06y89",
@@ -148199,6 +149935,14 @@
     "lat": 44.79935073852539,
     "lon": 10.326180458068848
   },
+  "aff:the authors are with the department of electrical": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:the authors are with the department of engineering, university of perugia, 06125 perugia, italy {alberto.dionigi, gabriele.costante}@unipg.it": {
     "display_name": "University of Perugia",
     "ror": "https://ror.org/00x27da85",
@@ -148238,6 +149982,14 @@
     "city": "Daejeon",
     "lat": 36.34913,
     "lon": 127.38493
+  },
+  "aff:the authors are with the department of mechanical engineering, politecnico di milano, 20156 milan, italy. (corresponding author: davide possenti, .)": {
+    "display_name": "Politecnico di Milano",
+    "ror": "https://ror.org/01nffqt88",
+    "country": "IT",
+    "city": "Milan",
+    "lat": 45.46427,
+    "lon": 9.18951
   },
   "aff:the authors are with the distributed electrical systems laboratory, swiss federal institute of technology of lausanne, 1015 lausanne, switzerland, {wenyu.liu, mario.paolone}@epfl.ch": {
     "display_name": "",
@@ -148912,6 +150664,14 @@
     "lon": 139.69171
   },
   "aff:the institute of mathematical sciences (imsc), chennai 600113, india": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:the institute of mathematical sciences, cit campus, taramani, chennai 600113, india": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -149983,6 +151743,14 @@
     "lat": 35.88808,
     "lon": -106.30697
   },
+  "aff:theoretical division and cnls, los alamos national laboratory, los alamos, new mexico 87545, usa": {
+    "display_name": "Los Alamos National Laboratory",
+    "ror": "https://ror.org/01e41cf67",
+    "country": "US",
+    "city": "Los Alamos",
+    "lat": 35.88808,
+    "lon": -106.30697
+  },
   "aff:theoretical division, los alamos national laboratory": {
     "display_name": "Los Alamos National Laboratory",
     "ror": "https://ror.org/01e41cf67",
@@ -150088,6 +151856,14 @@
     "lon": -122.2727508544922
   },
   "aff:theoretical physics iii, center for electronic correlations and magnetism, institute of physics, university of augsburg, 86135 augsburg, germany": {
+    "display_name": "Institute of Physics",
+    "ror": "https://ror.org/03c59nw07",
+    "country": "HR",
+    "city": "Zagreb",
+    "lat": 45.81444,
+    "lon": 15.97798
+  },
+  "aff:theoretical physics iii, center for electronic correlations and magnetism, institute of physics, university of augsburg, 86159 augsburg, germany": {
     "display_name": "Institute of Physics",
     "ror": "https://ror.org/03c59nw07",
     "country": "HR",
@@ -150527,6 +152303,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:ticlab, international university of rabat, rabat, 11100, morocco": {
+    "display_name": "International University of Rabat",
+    "ror": "https://ror.org/01t9czq80",
+    "country": "MA",
+    "city": "Salé",
+    "lat": 33.98527908325195,
+    "lon": -6.723610877990723
+  },
   "aff:tik centre for technology, innovation and culture, university of oslo (uio), oslo, norway": {
     "display_name": "",
     "ror": null,
@@ -150574,6 +152358,14 @@
     "city": "Ilmenau",
     "lat": 50.68322,
     "lon": 10.91858
+  },
+  "aff:tkm, karlsruhe institute of technology, 76131 karlsruhe, germany": {
+    "display_name": "Karlsruhe Institute of Technology",
+    "ror": "https://ror.org/04t3en479",
+    "country": "DE",
+    "city": "Karlsruhe",
+    "lat": 49.00937,
+    "lon": 8.40444
   },
   "aff:tobb university of economics and technology, ankara, türkiye": {
     "display_name": "TOBB University of Economics and Technology",
@@ -151455,6 +153247,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:tud dresden university of technology, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:tufts university, 419 boston avenue, medford, ma 02155, usa": {
     "display_name": "Tufts University",
     "ror": "https://ror.org/05wvpxv85",
@@ -151560,6 +153360,14 @@
     "lon": 11.57549
   },
   "aff:tum school of computation, information and technology, technical university of munich, garching, germany": {
+    "display_name": "Technical University of Munich",
+    "ror": "https://ror.org/02kkvpp62",
+    "country": "DE",
+    "city": "Munich",
+    "lat": 48.13743,
+    "lon": 11.57549
+  },
+  "aff:tum school of computation, information and technology, technical university of munich, germany": {
     "display_name": "Technical University of Munich",
     "ror": "https://ror.org/02kkvpp62",
     "country": "DE",
@@ -152479,6 +154287,14 @@
     "lat": 50.61669,
     "lon": 3.16664
   },
+  "aff:univ angers, cnrs, larema, sfr mathstic, f-49000 angers, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:univ lyon, univ lyon1, ens de lyon, cnrs, centre de recherche astrophysique de lyon umr5574, 69230 saint-genis-laval, france": {
     "display_name": "",
     "ror": null,
@@ -153358,6 +155174,14 @@
     "city": "Barcelona",
     "lat": 41.38879,
     "lon": 2.15899
+  },
+  "aff:universitatea “alexandru ioan cuza”, iaşi, romania": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:universitats-sternwarte, ludwig-maximilians-universitat munchen, 81679 munchen, germany": {
     "display_name": "Ludwig-Maximilians-Universität München",
@@ -155023,6 +156847,14 @@
     "lat": 49.24966,
     "lon": -123.11934
   },
+  "aff:university of british columbia, vancouver, bc, canada": {
+    "display_name": "University of British Columbia",
+    "ror": "https://ror.org/03rmrcq20",
+    "country": "CA",
+    "city": "Vancouver",
+    "lat": 49.24966,
+    "lon": -123.11934
+  },
   "aff:university of british columbia, vancouver, canada": {
     "display_name": "University of British Columbia",
     "ror": "https://ror.org/03rmrcq20",
@@ -155519,6 +157351,14 @@
     "lat": 34.42083,
     "lon": -119.69819
   },
+  "aff:university of california, santa barbara, anisq’oyo - isla vista, california": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:university of california, santa cruz": {
     "display_name": "University of California, Santa Cruz",
     "ror": "https://ror.org/03s65by71",
@@ -155944,6 +157784,14 @@
     "lon": 116.39723
   },
   "aff:university of chinese academy of sciences, nanjing 211135, people’s republic of china": {
+    "display_name": "University of Chinese Academy of Sciences",
+    "ror": "https://ror.org/05qbk4x57",
+    "country": "CN",
+    "city": "Beijing",
+    "lat": 39.9075,
+    "lon": 116.39723
+  },
+  "aff:university of chinese academy of sciences, nanjing, china": {
     "display_name": "University of Chinese Academy of Sciences",
     "ror": "https://ror.org/05qbk4x57",
     "country": "CN",
@@ -157863,6 +159711,14 @@
     "lat": 47.66033,
     "lon": 9.17582
   },
+  "aff:university of konstanz, germany. sven.kosub@uni-konstanz.de": {
+    "display_name": "University of Konstanz",
+    "ror": "https://ror.org/0546hnb39",
+    "country": "DE",
+    "city": "Konstanz",
+    "lat": 47.66033,
+    "lon": 9.17582
+  },
   "aff:university of konstanz, konstanz, germany": {
     "display_name": "University of Konstanz",
     "ror": "https://ror.org/0546hnb39",
@@ -158271,6 +160127,30 @@
     "lat": 51.77058,
     "lon": 19.47395
   },
+  "aff:university of lorraine, cnrs, cran, umr 7039, metz, f-57000 france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:university of lorraine, cnrs, inria, loria": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:university of lorraine, cran, cnrs, umr 7039, metz, f-57000, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:university of lucerne": {
     "display_name": "University of Lucerne",
     "ror": "https://ror.org/00kgrkn83",
@@ -158318,6 +160198,14 @@
     "city": "Luxembourg",
     "lat": 49.60982,
     "lon": 6.13268
+  },
+  "aff:university of lyon 1, ens de lyon, cnrs, lyon, france": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:university of lübeck": {
     "display_name": "University of Lübeck",
@@ -159143,6 +161031,14 @@
     "lat": 45.94541,
     "lon": -66.66558
   },
+  "aff:university of new brunswick, fredericton, new brunswick, e3b 5a3, canada": {
+    "display_name": "University of New Brunswick",
+    "ror": "https://ror.org/05nkf0n29",
+    "country": "CA",
+    "city": "Fredericton",
+    "lat": 45.94541,
+    "lon": -66.66558
+  },
   "aff:university of new mexico, department of physics and astronomy": {
     "display_name": "University of New Mexico",
     "ror": "https://ror.org/05fs6jp91",
@@ -159294,6 +161190,14 @@
     "city": "Notre Dame",
     "lat": 41.70019,
     "lon": -86.23793
+  },
+  "aff:university of nottingham": {
+    "display_name": "University of Nottingham",
+    "ror": "https://ror.org/01ee9ar58",
+    "country": "GB",
+    "city": "Nottingham",
+    "lat": 52.9536,
+    "lon": -1.15047
   },
   "aff:university of nottingham, school of physics and astronomy, nottingham ng7 2rd, uk": {
     "display_name": "University of Nottingham",
@@ -160255,6 +162159,14 @@
     "lat": 48.11109,
     "lon": -1.67431
   },
+  "aff:university of rijeka, radmile matejcic 2, 51000 rijeka, croatia": {
+    "display_name": "University of Rijeka",
+    "ror": "https://ror.org/05r8dqr10",
+    "country": "HR",
+    "city": "Rijeka",
+    "lat": 45.32673,
+    "lon": 14.44241
+  },
   "aff:university of rochester": {
     "display_name": "University of Rochester",
     "ror": "https://ror.org/022kthw22",
@@ -160360,6 +162272,14 @@
     "lon": 18.17244
   },
   "aff:university of salerno, fisciano (sa), italy": {
+    "display_name": "University of Salerno",
+    "ror": "https://ror.org/0192m2k53",
+    "country": "IT",
+    "city": "Fisciano",
+    "lat": 40.77175,
+    "lon": 14.79454
+  },
+  "aff:university of salerno, italy": {
     "display_name": "University of Salerno",
     "ror": "https://ror.org/0192m2k53",
     "country": "IT",
@@ -160838,6 +162758,14 @@
     "city": "Los Angeles",
     "lat": 34.05223,
     "lon": -118.24368
+  },
+  "aff:university of southern california carnegie mellon university university of tennessee, knoxville": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:university of southern california rutgers university rice university": {
     "display_name": "",
@@ -162607,6 +164535,14 @@
     "lat": 48.20849,
     "lon": 16.37208
   },
+  "aff:university of vienna, faculty of physics, vienna, austria": {
+    "display_name": "University of Vienna",
+    "ror": "https://ror.org/03prydq77",
+    "country": "AT",
+    "city": "Vienna",
+    "lat": 48.20849,
+    "lon": 16.37208
+  },
   "aff:university of vienna, faculty of physics, währingerstrasse 17, 1090 vienna, austria": {
     "display_name": "University of Vienna",
     "ror": "https://ror.org/03prydq77",
@@ -163223,6 +165159,30 @@
     "lat": 51.25627136230469,
     "lon": 7.148159980773926
   },
+  "aff:university of wuppertal, school of mathematics and natural sciences, gaußstraße 20, 42119 wuppertal and fraunhofer ieg, fraunhofer research institution for energy infrastructures and geotechnologies ieg, 03046 cottbus, germany, gernandt@uni-wuppertal.de": {
+    "display_name": "University of Wuppertal",
+    "ror": "https://ror.org/00613ak93",
+    "country": "DE",
+    "city": "Wuppertal",
+    "lat": 51.25627136230469,
+    "lon": 7.148159980773926
+  },
+  "aff:university of wuppertal, school of mathematics and natural sciences, gaußstraße 20, 42119 wuppertal, germany, bjacob@uni-wuppertal.de": {
+    "display_name": "University of Wuppertal",
+    "ror": "https://ror.org/00613ak93",
+    "country": "DE",
+    "city": "Wuppertal",
+    "lat": 51.25627136230469,
+    "lon": 7.148159980773926
+  },
+  "aff:university of wuppertal, school of mathematics and natural sciences, gaußstraße 20, 42119 wuppertal, germany, elghazi@uni-wuppertal.de": {
+    "display_name": "University of Wuppertal",
+    "ror": "https://ror.org/00613ak93",
+    "country": "DE",
+    "city": "Wuppertal",
+    "lat": 51.25627136230469,
+    "lon": 7.148159980773926
+  },
   "aff:university of wuppertal, schumpeter school of business and economics": {
     "display_name": "University of Wuppertal",
     "ror": "https://ror.org/00613ak93",
@@ -163455,7 +165415,23 @@
     "lat": 48.85341,
     "lon": 2.3488
   },
+  "aff:university park": {
+    "display_name": "University of Maryland, College Park",
+    "ror": "https://ror.org/047s2c258",
+    "country": "US",
+    "city": "College Park",
+    "lat": 38.98067,
+    "lon": -76.93692
+  },
   "aff:university park, nottingham, ng7 2rd, uk": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:university road, tainan city 70101, taiwan": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -164023,6 +165999,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:università di brescia, dicatam, via branze 43, brescia, 25123, italy": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:università di catania, dipartimento di fisica e astronomia “ettore majorana“, catania, italy": {
     "display_name": "",
     "ror": null,
@@ -164182,6 +166166,14 @@
     "city": null,
     "lat": null,
     "lon": null
+  },
+  "aff:università di roma ‘tor vergata’": {
+    "display_name": "University of Rome Tor Vergata",
+    "ror": "https://ror.org/02p77k626",
+    "country": "IT",
+    "city": "Rome",
+    "lat": 41.89193,
+    "lon": 12.51133
   },
   "aff:università di roma “tor vergata”, dipartimento di fisica, roma, italy": {
     "display_name": "",
@@ -165008,6 +167000,14 @@
     "lon": 6.95
   },
   "aff:universität zu köln, i. physikalisches institut, zülpicher str. 77, d-40937 köln, germany": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:universität zu köln, köln, germany": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -170263,6 +172263,14 @@
     "lat": 45.75,
     "lon": 126.6500015258789
   },
+  "aff:yachay tech university, urcuquí, ecuador": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:yale cancer center, yale university, new haven, 06511, ct, usa": {
     "display_name": "Yale Cancer Center",
     "ror": "https://ror.org/03j7sze86",
@@ -170839,6 +172847,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:yves cornulier, cnrs, laboratoire de mathématiques jean leray": {
+    "display_name": "Laboratoire de Mathématiques Jean Leray",
+    "ror": "https://ror.org/04g1hjn96",
+    "country": "FR",
+    "city": "Nantes",
+    "lat": 47.21725,
+    "lon": -1.55336
+  },
   "aff:z. bing is also with the school of intelligence science and technology, nanjing university (suzhou campus), china": {
     "display_name": "",
     "ror": null,
@@ -171255,7 +173271,23 @@
     "lat": null,
     "lon": null
   },
+  "aff:zhongguancun academy, beijing, china": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
   "aff:zhongguancun institute of artificial intelligence": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:zhongguancun institute of artificial intelligence, beijing, china": {
     "display_name": "",
     "ror": null,
     "country": null,
@@ -171607,6 +173639,14 @@
     "lat": null,
     "lon": null
   },
+  "aff:∗ institute for applied and numerical mathematics, karlsruhe institute of technology, englerstr. 2, 76131 karlsruhe, germany": {
+    "display_name": "Karlsruhe Institute of Technology",
+    "ror": "https://ror.org/04t3en479",
+    "country": "DE",
+    "city": "Karlsruhe",
+    "lat": 49.00937,
+    "lon": 8.40444
+  },
   "aff:∗ leiden institute of advanced computer science (liacs)": {
     "display_name": "",
     "ror": null,
@@ -171622,6 +173662,14 @@
     "city": "Munich",
     "lat": 48.13743,
     "lon": 11.57549
+  },
+  "aff:∗\\astdepartment of electrical engineering, chalmers university of technology, se 41296 gothenburg, sweden": {
+    "display_name": "Chalmers University of Technology",
+    "ror": "https://ror.org/040wg7k59",
+    "country": "SE",
+    "city": "Gothenburg",
+    "lat": 57.70716,
+    "lon": 11.96679
   },
   "aff:∗\\asttu berlin, germany †\\daggergoethe-universität frankfurt, germany ‡\\ddaggeruniversity of vienna, austria §\\lx@sectionsigntu darmstadt, germany": {
     "display_name": "",
@@ -171750,6 +173798,30 @@
     "city": "Atlanta",
     "lat": 33.749,
     "lon": -84.38798
+  },
+  "aff:𝑻\\hskip 1.00006pt{}^{{\\color[rgb]{0.1328,0.5469,0.1328}\\boldsymbol{t}}} tongji university": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:𝒀\\hskip 1.00006pt{}^{{\\color[rgb]{0,0.207,0.418}\\boldsymbol{y}}} yale university": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
+  },
+  "aff:𝒁\\hskip 1.00006pt{}^{{\\color[rgb]{0,0.3984,0.8008}\\boldsymbol{z}}} zhejiang university": {
+    "display_name": "",
+    "ror": null,
+    "country": null,
+    "city": null,
+    "lat": null,
+    "lon": null
   },
   "aff:𝕃4{\\mathbb{l}}^{4} collaboration &\\& doctoral college for the statistical physics of complex systems, leipzig-lorraine-lviv-coventry, europe": {
     "display_name": "",
@@ -178686,6 +180758,14 @@
     "city": "Lewes",
     "lat": 38.77456,
     "lon": -75.13935
+  },
+  "https://openalex.org/I4405289309": {
+    "display_name": "Kymenlaakso University of Applied Sciences",
+    "ror": "https://ror.org/01mgp7r83",
+    "country": "FI",
+    "city": "Kotka",
+    "lat": 60.4664,
+    "lon": 26.94582
   },
   "https://openalex.org/I4405289368": {
     "display_name": "Acceleration Consortium",
